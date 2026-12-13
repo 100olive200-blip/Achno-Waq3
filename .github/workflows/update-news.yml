@@ -28,8 +28,8 @@ jobs:
             echo "No news changes to commit"
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "adam"
+          git config user.email "adam.fariz@um5r.ac.ma"
           git add public/data/news.json
           git commit -m "Update Moroccan news feed"
           git push
