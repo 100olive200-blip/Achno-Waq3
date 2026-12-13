@@ -182,3 +182,45 @@
     border-right-color: var(--border);
   }
 }
+
+.app-shell { position: relative; width: 100%; height: 100vh; height: 100svh; overflow: hidden; background: #0b1117; }
+.top-controls { position: absolute; z-index: 500; top: 16px; left: 16px; display: flex; align-items: center; gap: 8px; }
+.brand-pill, .search-box, .filter-rail, .topic-chip, .national-button, .map-caption, .update-stamp { border: 1px solid rgba(169,193,206,.13); background: rgba(12,20,27,.82); box-shadow: 0 12px 36px rgba(0,0,0,.22); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.brand-pill { display: flex; height: 48px; align-items: center; gap: 9px; padding: 6px 12px 6px 7px; border-radius: 999px; }
+.brand-mark { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 50%; color: #07120f; background: #64d6a5; font: 800 19px/1 'Cairo',Tahoma,sans-serif; }
+.brand-name { display: flex; flex-direction: column; line-height: 1.05; }
+.brand-name strong { color: #f4f8fa; font-size: 13px; }
+.brand-name span { margin-top: 3px; color: #91a9b5; font: 600 11px/1 'Cairo',Tahoma,sans-serif; }
+.search-box { display: flex; width: min(280px,32vw); height: 48px; align-items: center; gap: 8px; padding: 0 12px; border-radius: 999px; color: #91a9b5; }
+.search-icon { font-size: 20px; transform: rotate(-20deg); }
+.search-box input { width: 100%; min-width: 0; border: 0; outline: 0; color: #edf5f8; background: transparent; font-size: 12px; }
+.search-box input::placeholder { color: #7f969f; }
+.clear-search { border: 0; color: #91a9b5; background: transparent; cursor: pointer; font-size: 18px; }
+.filter-rail { position: absolute; z-index: 500; top: 72px; left: 16px; display: flex; width: max-content; max-width: calc(100vw - var(--mo-drawer-w, 420px) - 32px); align-items: center; gap: 4px; overflow-x: auto; overflow-y: hidden; padding: 5px; border-radius: 999px; overscroll-behavior-inline: contain; scrollbar-width: none; }
+.filter-rail::-webkit-scrollbar { display: none; }
+.filter-rail::-webkit-scrollbar { height: 3px; }
+.filter-rail::-webkit-scrollbar-thumb { border-radius: 999px; background: rgba(230,213,176,.22); }
+.topic-chip, .national-button { height: 34px; flex: 0 0 auto; border-radius: 999px; color: #b0bdc4; cursor: pointer; font-size: 11px; font-weight: 700; }
+.topic-chip { display: inline-flex; align-items: center; gap: 5px; padding: 0 7px 0 9px; }
+.topic-chip:hover, .national-button:hover { color: #eef5f7; border-color: rgba(100,214,165,.35); }
+.topic-chip.is-selected { border-color: #64d6a5; color: #092016; background: #64d6a5; box-shadow: 0 0 18px rgba(100,214,165,.18); }
+.topic-count { display: grid; min-width: 20px; height: 20px; place-items: center; border-radius: 999px; color: #dce8ec; background: rgba(255,255,255,.08); font-size: 9px; font-variant-numeric: tabular-nums; }
+.topic-chip.is-selected .topic-count { color: #092016; background: rgba(255,255,255,.38); }
+.national-button { display: inline-flex; align-items: center; gap: 7px; padding: 0 8px 0 11px; }
+.national-button.is-active { border-color: #ff9e62; color: #ffe4d1; background: rgba(255,125,70,.16); }
+.national-dot, .live-indicator { width: 7px; height: 7px; border-radius: 50%; background: #ff8059; box-shadow: 0 0 10px rgba(255,128,89,.65); }
+.national-count { display: grid; min-width: 20px; height: 20px; place-items: center; border-radius: 999px; color: #dce8ec; background: rgba(255,255,255,.08); font-size: 9px; }
+.map-caption, .update-stamp { position: absolute; z-index: 400; bottom: 16px; display: flex; align-items: center; gap: 8px; height: 36px; border-radius: 999px; color: #a8bbc4; font-size: 10px; font-weight: 700; }
+.map-caption { left: 16px; bottom: 16px; margin-left: 50px; padding: 0 11px; }
+.update-stamp { right: 72px; padding: 0 12px; font-weight: 500; }
+.caption-separator { color: #4d626c; }
+@media (max-width: 650px) {
+  .top-controls { top: 10px; left: 10px; right: 10px; }
+  .brand-pill { width: 48px; flex: 0 0 auto; padding: 6px; }
+  .brand-name { display: none; }
+  .search-box { width: auto; min-width: 0; flex: 1; }
+  .filter-rail { top: 66px; left: 10px; width: calc(100vw - 20px); max-width: calc(100vw - 20px); }
+  .topic-chip { padding-inline: 10px; }
+  .map-caption { bottom: 12px; left: 10px; margin-left: 46px; }
+  .update-stamp { display: none; }
+}

@@ -1,121 +1,125 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
+import { useEffect, useState } from 'react'
+import MoroccoMap from './components/MoroccoMap.jsx'
+import CityDrawer from './components/CityDrawer.jsx'
 import './App.css'
 
+const topics = ['all', 'economy', 'sports', 'society', 'culture', 'weather', 'politics', 'justice', 'technology', 'general']
+
+function matchesArticle(article, normalizedQuery, topic) {
+  const text = `${article.title || ''} ${article.summary || ''}`.toLocaleLowerCase()
+  return (!normalizedQuery || text.includes(normalizedQuery)) && (topic === 'all' || article.topic === topic)
+}
+
 function App() {
-  const [count, setCount] = useState(0)
+  const [cities, setCities] = useState([])
+  const [articles, setArticles] = useState([])
+  const [updatedAt, setUpdatedAt] = useState('')
+  const [selectedCity, setSelectedCity] = useState(null)
+  const [nationalOpen, setNationalOpen] = useState(false)
+  const [query, setQuery] = useState('')
+  const [topic, setTopic] = useState('all')
+  const [loadError, setLoadError] = useState(false)
+
+  useEffect(() => {
+    Promise.all([
+      fetch('/data/cities.json').then((response) => {
+        if (!response.ok) throw new Error('Could not load cities')
+        return response.json()
+      }),
+      fetch('/data/news.json').then((response) => {
+        if (!response.ok) throw new Error('Could not load news')
+        return response.json()
+      }),
+    ])
+      .then(([cityData, newsData]) => {
+        setCities(cityData)
+        setArticles(newsData.articles || [])
+        setUpdatedAt(newsData.updated_at || '')
+      })
+      .catch(() => setLoadError(true))
+  }, [])
+
+  const normalizedQuery = query.trim().toLocaleLowerCase()
+  const visibleArticles = articles.filter((article) => matchesArticle(article, normalizedQuery, topic))
+  const cityCounts = Object.fromEntries(cities.map((city) => [city.id, 0]))
+  visibleArticles.forEach((article) => {
+    if (article.city_id in cityCounts) cityCounts[article.city_id] += 1
+  })
+  const visibleCities = normalizedQuery ? cities.filter((city) => {
+    const cityText = `${city.name_en} ${city.name_fr} ${city.name_ar} ${city.region}`.toLocaleLowerCase()
+    return cityText.includes(normalizedQuery) || articles.some((article) =>
+      article.city_id === city.id && matchesArticle(article, normalizedQuery, topic),
+    )
+  }) : cities
+  const drawerArticles = nationalOpen
+    ? visibleArticles.filter((article) => article.city_id === 'national')
+    : selectedCity
+      ? visibleArticles.filter((article) => article.city_id === selectedCity.id)
+      : [...visibleArticles].sort((a, b) => new Date(b.published_at || 0) - new Date(a.published_at || 0)).slice(0, 30)
+
+  const selectCity = (city) => {
+    setNationalOpen(false)
+    setSelectedCity(city)
+  }
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
+    <main className="app-shell">
+      <MoroccoMap cities={visibleCities} counts={cityCounts} selectedCityId={selectedCity?.id} onSelectCity={selectCity} />
+      <header className="top-controls">
+        <div className="brand-pill">
+          <span className="brand-mark" aria-hidden="true">و</span>
+          <div className="brand-name"><strong>Achno Waq3</strong><span lang="ar" dir="rtl">أشنو وقع</span></div>
         </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
+        <label className="search-box">
+          <span className="search-icon" aria-hidden="true">⌕</span>
+          <input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search cities or headlines" aria-label="Search cities or headlines" />
+          {query && <button type="button" className="clear-search" onClick={() => setQuery('')} aria-label="Clear search">×</button>}
+        </label>
+      </header>
+      <section className="filter-rail" aria-label="Filter news by topic">
+        {topics.map((item) => {
+          const count = item === 'all'
+            ? articles.filter((article) => matchesArticle(article, normalizedQuery, 'all')).length
+            : articles.filter((article) => matchesArticle(article, normalizedQuery, item)).length
+          return (
+            <button
+              key={item}
+              type="button"
+              className={`topic-chip topic-chip-${item}${topic === item ? ' is-selected' : ''}`}
+              aria-pressed={topic === item}
+              onClick={() => setTopic(item)}
+            >
+              <span>{item === 'all' ? 'All' : item[0].toUpperCase() + item.slice(1)}</span>
+              <span className="topic-count">{count}</span>
+            </button>
+          )
+        })}
+        <button className={`national-button${nationalOpen ? ' is-active' : ''}`} type="button" aria-pressed={nationalOpen} onClick={() => {
+          setSelectedCity(null)
+          setNationalOpen((open) => !open)
+        }}>
+          <span className="national-dot" aria-hidden="true" />National
+          <span className="national-count">{visibleArticles.filter((article) => article.city_id === 'national').length}</span>
         </button>
       </section>
-
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
+      <div className="map-caption"><span className="live-indicator" /><span>{visibleArticles.length} stories</span><span className="caption-separator">/</span><span>{cities.length} cities</span></div>
+      <footer className="update-stamp">{loadError ? 'News data unavailable' : updatedAt ? `Updated ${new Date(updatedAt).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' })}` : 'Loading latest news'}</footer>
+      <CityDrawer
+        city={selectedCity}
+        national={nationalOpen}
+        live={!selectedCity && !nationalOpen}
+        articles={drawerArticles}
+        cities={cities}
+        onClose={() => {
+          setSelectedCity(null)
+          setNationalOpen(false)
+        }}
+        onBackToLive={() => {
+          setSelectedCity(null)
+          setNationalOpen(false)
+        }}
+      />
+    </main>
   )
 }
 

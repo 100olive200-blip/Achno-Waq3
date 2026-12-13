@@ -1,0 +1,35 @@
+name: Update Moroccan news
+
+on:
+  schedule:
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: python -m pip install -r scripts/requirements.txt
+      - name: Fetch feeds
+        run: python scripts/fetch_news.py
+      - name: Commit and push news when changed
+        run: |
+          if git diff --quiet -- public/data/news.json; then
+            echo "No news changes to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/news.json
+          git commit -m "Update Moroccan news feed"
+          git push
