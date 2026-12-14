@@ -186,11 +186,11 @@
 .app-shell { position: relative; width: 100%; height: 100vh; height: 100svh; overflow: hidden; background: #0b1117; }
 .top-controls { position: absolute; z-index: 500; top: 16px; left: 16px; display: flex; align-items: center; gap: 8px; }
 .brand-pill, .search-box, .filter-rail, .topic-chip, .national-button, .map-caption, .update-stamp { border: 1px solid rgba(169,193,206,.13); background: rgba(12,20,27,.82); box-shadow: 0 12px 36px rgba(0,0,0,.22); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
-.brand-pill { display: flex; height: 48px; align-items: center; gap: 9px; padding: 6px 12px 6px 7px; border-radius: 999px; }
-.brand-mark { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 50%; color: #07120f; background: #64d6a5; font: 800 19px/1 'Cairo',Tahoma,sans-serif; }
-.brand-name { display: flex; flex-direction: column; line-height: 1.05; }
-.brand-name strong { color: #f4f8fa; font-size: 13px; }
-.brand-name span { margin-top: 3px; color: #91a9b5; font: 600 11px/1 'Cairo',Tahoma,sans-serif; }
+.brand-pill { display: flex; height: 52px; align-items: center; gap: 11px; padding: 6px 14px 6px 7px; border-radius: 999px; }
+.brand-mark { width: 38px; height: 38px; flex: 0 0 auto; object-fit: cover; border: 1px solid rgba(255,255,255,.16); border-radius: 50%; background: #111938; box-shadow: 0 8px 18px rgba(0,0,0,.22); }
+.brand-name { display: flex; flex-direction: column; line-height: 1; }
+.brand-name strong { color: #f4f8fa; font: 800 14px/1 'Reem Kufi','Readex Pro',sans-serif; }
+.brand-name span { margin-top: 5px; color: #b0bdc4; font: 600 12px/1 'Cairo',Tahoma,sans-serif; }
 .search-box { display: flex; width: min(280px,32vw); height: 48px; align-items: center; gap: 8px; padding: 0 12px; border-radius: 999px; color: #91a9b5; }
 .search-icon { font-size: 20px; transform: rotate(-20deg); }
 .search-box input { width: 100%; min-width: 0; border: 0; outline: 0; color: #edf5f8; background: transparent; font-size: 12px; }
@@ -216,7 +216,8 @@
 .caption-separator { color: #4d626c; }
 @media (max-width: 650px) {
   .top-controls { top: 10px; left: 10px; right: 10px; }
-  .brand-pill { width: 48px; flex: 0 0 auto; padding: 6px; }
+  .brand-pill { width: 52px; height: 52px; flex: 0 0 auto; padding: 6px; }
+  .brand-mark { width: 38px; height: 38px; }
   .brand-name { display: none; }
   .search-box { width: auto; min-width: 0; flex: 1; }
   .filter-rail { top: 66px; left: 10px; width: calc(100vw - 20px); max-width: calc(100vw - 20px); }

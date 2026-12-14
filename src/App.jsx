@@ -67,7 +67,7 @@ function App() {
       <MoroccoMap cities={visibleCities} counts={cityCounts} selectedCityId={selectedCity?.id} onSelectCity={selectCity} />
       <header className="top-controls">
         <div className="brand-pill">
-          <span className="brand-mark" aria-hidden="true">و</span>
+          <img className="brand-mark" src="/achno-waq3-logo.jpeg" alt="Achno Waq3 logo" />
           <div className="brand-name"><strong>Achno Waq3</strong><span lang="ar" dir="rtl">أشنو وقع</span></div>
         </div>
         <label className="search-box">
