@@ -124,9 +124,12 @@
 
 /* ---------- Phones: panel becomes a bottom sheet ---------- */
 @media (max-width: 650px) {
+  html, body { overscroll-behavior-y: none; }
+
   .city-drawer {
     top: auto; left: 0; right: 0; bottom: 0; width: auto;
     height: var(--mo-sheet-h); overflow: hidden;
+    overscroll-behavior-y: contain;
     border-top: 1px solid var(--mo-line); border-left: 0; border-radius: 14px 14px 0 0;
     box-shadow: 0 -16px 40px rgba(5, 8, 22, 0.45);
     animation-name: sheet-in;
