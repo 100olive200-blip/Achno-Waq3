@@ -46,13 +46,20 @@ function headingFor({ live, national, city }) {
 }
 
 /* ---------- Mobile bottom sheet ---------- */
-// Three resting heights: just the heading, half the screen, nearly full screen.
-const PEEK_H = 112
-const sheetHeights = () => ({
-  peek: PEEK_H,
-  half: Math.round(Math.min(window.innerHeight * 0.5, 520)),
-  full: Math.round(window.innerHeight * 0.86),
-})
+// News is the primary surface on phones, the map is secondary: the sheet
+// rests expanded (mid, ~68% of the screen) so several stories are readable
+// without expanding, collapses to a peek bar to use the map, and expands
+// to full (leaving the search/filter controls visible) for reading.
+const PEEK_H = 124
+const sheetHeights = () => {
+  const h = window.innerHeight
+  const mid = Math.round(Math.min(h * 0.68, 640))
+  return {
+    peek: PEEK_H,
+    mid,
+    full: Math.round(Math.min(Math.max(mid + 70, h - 138), h - 24)),
+  }
+}
 const isPhone = () => typeof window !== 'undefined' && window.matchMedia('(max-width: 650px)').matches
 const setSheetVar = (px) => document.documentElement.style.setProperty('--mo-sheet-h', `${px}px`)
 
@@ -62,29 +69,43 @@ function CityDrawer({ city, national, live, articles, cities = [], onBackToLive 
   const showPlace = live || national
 
   const placeKey = live ? 'live' : national ? 'national' : city?.id
-  const [snapState, setSnapState] = useState({ name: 'half', placeKey })
-  const snap = snapState.name === 'peek' && snapState.placeKey !== placeKey ? 'half' : snapState.name
+  const [snapState, setSnapState] = useState({ name: 'mid', placeKey })
+  // Opening a city/national while collapsed reopens the sheet to mid.
+  const snap = snapState.name === 'peek' && snapState.placeKey !== placeKey ? 'mid' : snapState.name
   const [dragging, setDragging] = useState(false)
   const drawerRef = useRef(null)
   const drag = useRef(null)
 
   useEffect(() => {
     const sync = () => {
-      if (isPhone()) setSheetVar(sheetHeights()[snap])
-      else document.documentElement.style.removeProperty('--mo-sheet-h')
+      if (isPhone()) {
+        setSheetVar(sheetHeights()[snap])
+        document.documentElement.dataset.sheetSnap = snap
+        window.dispatchEvent(new CustomEvent('mo-sheet-snap', { detail: { name: snap } }))
+      } else {
+        document.documentElement.style.removeProperty('--mo-sheet-h')
+        delete document.documentElement.dataset.sheetSnap
+      }
     }
     sync()
     window.addEventListener('resize', sync)
     return () => window.removeEventListener('resize', sync)
   }, [snap])
 
-  useEffect(() => () => document.documentElement.style.removeProperty('--mo-sheet-h'), [])
+  useEffect(() => () => {
+    document.documentElement.style.removeProperty('--mo-sheet-h')
+    delete document.documentElement.dataset.sheetSnap
+  }, [])
 
-  const nextOnTap = () => (snap === 'half' ? 'peek' : snap === 'peek' ? 'half' : 'half')
+  // Tap cycles up through the snaps and wraps: peek -> mid -> full -> peek.
+  const nextOnTap = () => (snap === 'peek' ? 'mid' : snap === 'mid' ? 'full' : 'peek')
   const goTo = (name) => { setSnapState({ name, placeKey }); setSheetVar(sheetHeights()[name]) }
 
   const onGrabDown = (event) => {
     if (!isPhone()) return
+    // The header is a drag surface too (much bigger than the grab bar), but
+    // taps on the "Latest news" button inside it must still click normally.
+    if (!event.currentTarget.classList.contains('drawer-grab') && event.target.closest('button')) return
     event.currentTarget.setPointerCapture(event.pointerId)
     drag.current = { startY: event.clientY, startH: drawerRef.current.getBoundingClientRect().height, moved: false }
     setDragging(true)
@@ -116,16 +137,17 @@ function CityDrawer({ city, national, live, articles, cities = [], onBackToLive 
     return () => window.removeEventListener('keydown', onKey)
   }, [live, onBackToLive])
 
-  const classes = ['city-drawer', live && 'is-live-feed', snap === 'peek' && 'is-peek', dragging && 'is-dragging']
+  const classes = ['city-drawer', live && 'is-live-feed', snap === 'peek' && 'is-peek', `is-${snap}`, dragging && 'is-dragging']
     .filter(Boolean)
     .join(' ')
+  const grabLabel = snap === 'peek' ? 'Show stories' : snap === 'mid' ? 'Expand stories to full screen' : 'Collapse stories to see the map'
 
   return (
     <aside ref={drawerRef} className={classes} aria-label={`${head.latin} stories`}>
       <button
         className="drawer-grab"
         type="button"
-        aria-label={snap === 'peek' ? 'Show stories' : 'Collapse panel to see the map'}
+        aria-label={grabLabel}
         aria-expanded={snap !== 'peek'}
         onPointerDown={onGrabDown}
         onPointerMove={onGrabMove}
@@ -133,7 +155,13 @@ function CityDrawer({ city, national, live, articles, cities = [], onBackToLive 
         onPointerCancel={onGrabUp}
         onClick={(event) => { if (event.detail === 0) goTo(nextOnTap()) }}
       />
-      <header className="drawer-head" onClick={() => { if (snap === 'peek' && isPhone()) goTo('half') }}>
+      <header
+        className="drawer-head"
+        onPointerDown={onGrabDown}
+        onPointerMove={onGrabMove}
+        onPointerUp={onGrabUp}
+        onPointerCancel={onGrabUp}
+      >
         <div className="drawer-titles">
           {head.kicker && <p className="drawer-region">{head.kicker}</p>}
           <h1>

@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import L from 'leaflet'
 import { AttributionControl, MapContainer, Marker, Polygon, TileLayer, Tooltip, ZoomControl, useMapEvents } from 'react-leaflet'
 import 'leaflet/dist/leaflet.css'
@@ -23,12 +23,49 @@ const escapeHtml = (value) =>
   String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
 
 // Keep Morocco clear of the news panel: it docks right on desktop, bottom on phones.
+// On phones the sheet rests expanded, so fit the country to the top area
+// (north/centre readable, south under the sheet). Collapsing to the peek
+// bar refits the whole country into the freed screen (see FitController).
+const MOROCCO_BOUNDS = [[21.2, -17.2], [35.9, -1.0]]
+const EXPANDED_BOTTOM = () => Math.round(Math.min(window.innerHeight * 0.5, 520)) + 8
+
 function fitPadding() {
   if (typeof window === 'undefined') return { paddingTopLeft: [12, 12], paddingBottomRight: [12, 12] }
   const wide = window.innerWidth > 650
   const right = wide ? Math.round(Math.min(420, Math.max(340, window.innerWidth * 0.3))) + 12 : 12
-  const bottom = wide ? 12 : Math.round(Math.min(window.innerHeight * 0.5, 520)) + 8
-  return { paddingTopLeft: [0, 110], paddingBottomRight: [right, bottom] }
+  const top = wide ? 110 : 140
+  const bottom = wide ? 12 : EXPANDED_BOTTOM()
+  return { paddingTopLeft: [0, top], paddingBottomRight: [right, bottom] }
+}
+
+function FitController() {
+  const map = useMapEvents({})
+  const snapRef = useRef('mid')
+  useEffect(() => {
+    const refit = (name) => {
+      if (window.innerWidth > 650) return
+      snapRef.current = name
+      const bottom = name === 'peek' ? 148 : EXPANDED_BOTTOM()
+      map.fitBounds(MOROCCO_BOUNDS, { paddingTopLeft: [0, 140], paddingBottomRight: [12, bottom], animate: true, duration: 0.35 })
+    }
+    let lastWidth = window.innerWidth
+    let timer
+    const onResize = () => {
+      if (window.innerWidth === lastWidth) return
+      lastWidth = window.innerWidth
+      clearTimeout(timer)
+      timer = setTimeout(() => refit(snapRef.current), 250)
+    }
+    const onSnap = (event) => refit(event.detail?.name || 'mid')
+    window.addEventListener('mo-sheet-snap', onSnap)
+    window.addEventListener('resize', onResize)
+    return () => {
+      clearTimeout(timer)
+      window.removeEventListener('mo-sheet-snap', onSnap)
+      window.removeEventListener('resize', onResize)
+    }
+  }, [map])
+  return null
 }
 
 function emptyIcon(city, selected) {
@@ -91,7 +128,7 @@ function MoroccoMap({ cities, counts = {}, selectedCityId, onSelectCity }) {
 
   return (
     <MapContainer
-      bounds={[[21.2, -17.2], [35.9, -1.0]]}
+      bounds={MOROCCO_BOUNDS}
       boundsOptions={padding}
       minZoom={5}
       maxZoom={11}
@@ -106,6 +143,7 @@ function MoroccoMap({ cities, counts = {}, selectedCityId, onSelectCity }) {
         opacity={0.82}
       />
       <Polygon positions={MOROCCO_SHAPE} pathOptions={LAND_STYLE} />
+      <FitController />
       <ZoomTracker onZoom={setZoom} />
       <ZoomControl position="bottomleft" />
       <AttributionControl position="bottomleft" prefix={false} />
