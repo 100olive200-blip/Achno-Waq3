@@ -257,3 +257,6 @@
   html[data-sheet-snap='full'] .map-caption { display: none; }
   .update-stamp { display: none; }
 }
+@media (max-width: 767px) {
+  .map-caption { display: none; }
+}

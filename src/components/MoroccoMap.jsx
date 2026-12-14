@@ -60,7 +60,7 @@ function FitController() {
       clearTimeout(timer)
       timer = setTimeout(() => refit(snapRef.current), 250)
     }
-    const onSnap = (event) => refit(event.detail?.name || 'mid')
+    const onSnap = (event) => { snapRef.current = event.detail?.name || 'mid' }
     window.addEventListener('mo-sheet-snap', onSnap)
     window.addEventListener('resize', onResize)
     window.visualViewport?.addEventListener('resize', onResize)
