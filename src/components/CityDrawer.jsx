@@ -52,7 +52,7 @@ function headingFor({ live, national, city }) {
 // to full (leaving the search/filter controls visible) for reading.
 const PEEK_H = 124
 const sheetHeights = () => {
-  const h = window.innerHeight
+  const h = window.visualViewport?.height || window.innerHeight
   const mid = Math.round(Math.min(h * 0.68, 640))
   return {
     peek: PEEK_H,
@@ -89,7 +89,11 @@ function CityDrawer({ city, national, live, articles, cities = [], onBackToLive 
     }
     sync()
     window.addEventListener('resize', sync)
-    return () => window.removeEventListener('resize', sync)
+    window.visualViewport?.addEventListener('resize', sync)
+    return () => {
+      window.removeEventListener('resize', sync)
+      window.visualViewport?.removeEventListener('resize', sync)
+    }
   }, [snap])
 
   useEffect(() => () => {
@@ -100,6 +104,18 @@ function CityDrawer({ city, national, live, articles, cities = [], onBackToLive 
   // Tap cycles up through the snaps and wraps: peek -> mid -> full -> peek.
   const nextOnTap = () => (snap === 'peek' ? 'mid' : snap === 'mid' ? 'full' : 'peek')
   const goTo = (name) => { setSnapState({ name, placeKey }); setSheetVar(sheetHeights()[name]) }
+  const onGrabKeyDown = (event) => {
+    const stops = ['peek', 'mid', 'full']
+    const current = stops.indexOf(snap)
+    const next = event.key === 'ArrowUp' ? stops[Math.min(current + 1, stops.length - 1)]
+      : event.key === 'ArrowDown' ? stops[Math.max(current - 1, 0)]
+        : event.key === 'Home' ? 'peek'
+          : event.key === 'End' ? 'full' : null
+    if (next) {
+      event.preventDefault()
+      goTo(next)
+    }
+  }
 
   const onGrabDown = (event) => {
     if (!isPhone()) return
@@ -141,6 +157,7 @@ function CityDrawer({ city, national, live, articles, cities = [], onBackToLive 
     .filter(Boolean)
     .join(' ')
   const grabLabel = snap === 'peek' ? 'Show stories' : snap === 'mid' ? 'Expand stories to full screen' : 'Collapse stories to see the map'
+  const grabHint = snap === 'peek' ? 'Swipe up for stories · tap to expand' : snap === 'mid' ? 'Swipe up to read · down for map' : 'Swipe down to see the map'
 
   return (
     <aside ref={drawerRef} className={classes} aria-label={`${head.latin} stories`}>
@@ -149,12 +166,13 @@ function CityDrawer({ city, national, live, articles, cities = [], onBackToLive 
         type="button"
         aria-label={grabLabel}
         aria-expanded={snap !== 'peek'}
+        onKeyDown={onGrabKeyDown}
         onPointerDown={onGrabDown}
         onPointerMove={onGrabMove}
         onPointerUp={onGrabUp}
         onPointerCancel={onGrabUp}
         onClick={(event) => { if (event.detail === 0) goTo(nextOnTap()) }}
-      />
+      ><span className="grab-hint" aria-hidden="true">{grabHint}</span></button>
       <header
         className="drawer-head"
         onPointerDown={onGrabDown}

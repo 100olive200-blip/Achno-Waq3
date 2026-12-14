@@ -27,7 +27,8 @@ const escapeHtml = (value) =>
 // (north/centre readable, south under the sheet). Collapsing to the peek
 // bar refits the whole country into the freed screen (see FitController).
 const MOROCCO_BOUNDS = [[21.2, -17.2], [35.9, -1.0]]
-const EXPANDED_BOTTOM = () => Math.round(Math.min(window.innerHeight * 0.5, 520)) + 8
+const viewportHeight = () => window.visualViewport?.height || window.innerHeight
+const EXPANDED_BOTTOM = () => Math.round(Math.min(viewportHeight() * 0.5, 520)) + 8
 
 function fitPadding() {
   if (typeof window === 'undefined') return { paddingTopLeft: [12, 12], paddingBottomRight: [12, 12] }
@@ -49,20 +50,25 @@ function FitController() {
       map.fitBounds(MOROCCO_BOUNDS, { paddingTopLeft: [0, 140], paddingBottomRight: [12, bottom], animate: true, duration: 0.35 })
     }
     let lastWidth = window.innerWidth
+    let lastHeight = viewportHeight()
     let timer
     const onResize = () => {
-      if (window.innerWidth === lastWidth) return
+      const height = viewportHeight()
+      if (window.innerWidth === lastWidth && height === lastHeight) return
       lastWidth = window.innerWidth
+      lastHeight = height
       clearTimeout(timer)
       timer = setTimeout(() => refit(snapRef.current), 250)
     }
     const onSnap = (event) => refit(event.detail?.name || 'mid')
     window.addEventListener('mo-sheet-snap', onSnap)
     window.addEventListener('resize', onResize)
+    window.visualViewport?.addEventListener('resize', onResize)
     return () => {
       clearTimeout(timer)
       window.removeEventListener('mo-sheet-snap', onSnap)
       window.removeEventListener('resize', onResize)
+      window.visualViewport?.removeEventListener('resize', onResize)
     }
   }, [map])
   return null
@@ -72,8 +78,8 @@ function emptyIcon(city, selected) {
   return L.divIcon({
     className: 'city-marker-icon city-marker-empty',
     html: `<span class="city-zero-marker" aria-hidden="true"></span>${selected ? `<span class="city-name-label is-selected-name"><b>${escapeHtml(city.name_en)}</b></span>` : ''}`,
-    iconSize: [9, 9],
-    iconAnchor: [4.5, 4.5],
+    iconSize: [44, 44],
+    iconAnchor: [22, 22],
   })
 }
 
@@ -91,7 +97,7 @@ function circleIcon({ city, count, hot, selected, label, tier }) {
     `</span>`
   return {
     size,
-    icon: L.divIcon({ className: 'city-marker-icon', html, iconSize: [size, size], iconAnchor: [size / 2, size / 2] }),
+    icon: L.divIcon({ className: 'city-marker-icon', html, iconSize: [44, 44], iconAnchor: [22, 22] }),
   }
 }
 
