@@ -1,4 +1,4 @@
-import { useEffect, useMemo } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { STAR_PATH } from './starPath.js'
 
 const TOPIC_LABELS = {
@@ -45,10 +45,69 @@ function headingFor({ live, national, city }) {
   return { kicker: city?.region, ar: city?.name_ar, latin: city?.name_en, sub }
 }
 
+/* ---------- Mobile bottom sheet ---------- */
+// Three resting heights: just the heading, half the screen, nearly full screen.
+const PEEK_H = 112
+const sheetHeights = () => ({
+  peek: PEEK_H,
+  half: Math.round(Math.min(window.innerHeight * 0.5, 520)),
+  full: Math.round(window.innerHeight * 0.86),
+})
+const isPhone = () => typeof window !== 'undefined' && window.matchMedia('(max-width: 650px)').matches
+const setSheetVar = (px) => document.documentElement.style.setProperty('--mo-sheet-h', `${px}px`)
+
 function CityDrawer({ city, national, live, articles, cities = [], onBackToLive }) {
   const head = headingFor({ live, national, city })
   const cityNames = useMemo(() => new Map(cities.map((c) => [c.id, c.name_en])), [cities])
   const showPlace = live || national
+
+  const placeKey = live ? 'live' : national ? 'national' : city?.id
+  const [snapState, setSnapState] = useState({ name: 'half', placeKey })
+  const snap = snapState.name === 'peek' && snapState.placeKey !== placeKey ? 'half' : snapState.name
+  const [dragging, setDragging] = useState(false)
+  const drawerRef = useRef(null)
+  const drag = useRef(null)
+
+  useEffect(() => {
+    const sync = () => {
+      if (isPhone()) setSheetVar(sheetHeights()[snap])
+      else document.documentElement.style.removeProperty('--mo-sheet-h')
+    }
+    sync()
+    window.addEventListener('resize', sync)
+    return () => window.removeEventListener('resize', sync)
+  }, [snap])
+
+  useEffect(() => () => document.documentElement.style.removeProperty('--mo-sheet-h'), [])
+
+  const nextOnTap = () => (snap === 'half' ? 'peek' : snap === 'peek' ? 'half' : 'half')
+  const goTo = (name) => { setSnapState({ name, placeKey }); setSheetVar(sheetHeights()[name]) }
+
+  const onGrabDown = (event) => {
+    if (!isPhone()) return
+    event.currentTarget.setPointerCapture(event.pointerId)
+    drag.current = { startY: event.clientY, startH: drawerRef.current.getBoundingClientRect().height, moved: false }
+    setDragging(true)
+  }
+  const onGrabMove = (event) => {
+    const d = drag.current
+    if (!d) return
+    const dy = d.startY - event.clientY
+    if (Math.abs(dy) > 4) d.moved = true
+    const h = sheetHeights()
+    setSheetVar(Math.min(h.full, Math.max(h.peek, d.startH + dy)))
+  }
+  const onGrabUp = (event) => {
+    const d = drag.current
+    if (!d) return
+    drag.current = null
+    setDragging(false)
+    if (!d.moved) { goTo(nextOnTap()); return }
+    const current = d.startH + (d.startY - event.clientY)
+    const h = sheetHeights()
+    const nearest = Object.entries(h).sort((a, b) => Math.abs(a[1] - current) - Math.abs(b[1] - current))[0][0]
+    goTo(nearest)
+  }
 
   useEffect(() => {
     if (live || !onBackToLive) return undefined
@@ -57,10 +116,24 @@ function CityDrawer({ city, national, live, articles, cities = [], onBackToLive 
     return () => window.removeEventListener('keydown', onKey)
   }, [live, onBackToLive])
 
+  const classes = ['city-drawer', live && 'is-live-feed', snap === 'peek' && 'is-peek', dragging && 'is-dragging']
+    .filter(Boolean)
+    .join(' ')
+
   return (
-    <aside className={`city-drawer${live ? ' is-live-feed' : ''}`} aria-label={`${head.latin} stories`}>
-      <div className="drawer-grab" aria-hidden="true" />
-      <header className="drawer-head">
+    <aside ref={drawerRef} className={classes} aria-label={`${head.latin} stories`}>
+      <button
+        className="drawer-grab"
+        type="button"
+        aria-label={snap === 'peek' ? 'Show stories' : 'Collapse panel to see the map'}
+        aria-expanded={snap !== 'peek'}
+        onPointerDown={onGrabDown}
+        onPointerMove={onGrabMove}
+        onPointerUp={onGrabUp}
+        onPointerCancel={onGrabUp}
+        onClick={(event) => { if (event.detail === 0) goTo(nextOnTap()) }}
+      />
+      <header className="drawer-head" onClick={() => { if (snap === 'peek' && isPhone()) goTo('half') }}>
         <div className="drawer-titles">
           {head.kicker && <p className="drawer-region">{head.kicker}</p>}
           <h1>

@@ -27,7 +27,7 @@ function fitPadding() {
   if (typeof window === 'undefined') return { paddingTopLeft: [12, 12], paddingBottomRight: [12, 12] }
   const wide = window.innerWidth > 650
   const right = wide ? Math.round(Math.min(420, Math.max(340, window.innerWidth * 0.3))) + 12 : 12
-  const bottom = wide ? 12 : Math.round(Math.min(window.innerHeight * 0.62, 620)) + 8
+  const bottom = wide ? 12 : Math.round(Math.min(window.innerHeight * 0.5, 520)) + 8
   return { paddingTopLeft: [0, 110], paddingBottomRight: [right, bottom] }
 }
 

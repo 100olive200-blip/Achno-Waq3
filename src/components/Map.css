@@ -12,7 +12,7 @@
   --mo-red: #c8372d;
   --mo-cream: #f3ecd9;
   --mo-drawer-w: clamp(340px, 30vw, 420px);
-  --mo-sheet-h: min(62svh, 620px);
+  --mo-sheet-h: 50svh;
   --mo-font: 'Readex Pro', 'Segoe UI', Tahoma, sans-serif;
   --mo-display: 'Reem Kufi', 'Readex Pro', Tahoma, sans-serif;
 }
@@ -124,16 +124,39 @@
 
 /* ---------- Phones: panel becomes a bottom sheet ---------- */
 @media (max-width: 650px) {
-  .city-drawer { top: auto; left: 0; width: auto; height: var(--mo-sheet-h); border-top: 1px solid var(--mo-line); border-left: 0; border-radius: 14px 14px 0 0; box-shadow: 0 -16px 40px rgba(5, 8, 22, 0.45); animation-name: sheet-in; }
-  .drawer-grab { display: block; flex: 0 0 auto; width: 34px; height: 4px; align-self: center; margin: 8px 0 0; border-radius: 2px; background: rgba(230, 213, 176, 0.3); }
-  .drawer-head { padding: 10px 18px 14px; }
-  .name-ar { font-size: 32px; }
+  .city-drawer {
+    top: auto; left: 0; right: 0; bottom: 0; width: auto;
+    height: var(--mo-sheet-h); overflow: hidden;
+    border-top: 1px solid var(--mo-line); border-left: 0; border-radius: 14px 14px 0 0;
+    box-shadow: 0 -16px 40px rgba(5, 8, 22, 0.45);
+    animation-name: sheet-in;
+    transition: height 0.26s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .city-drawer.is-dragging { transition: none; }
+
+  .drawer-grab {
+    display: flex; flex: 0 0 auto; align-items: center; justify-content: center;
+    width: 100%; height: 30px; padding: 0; border: 0; background: transparent;
+    cursor: grab; touch-action: none; -webkit-tap-highlight-color: transparent;
+  }
+  .drawer-grab::before { content: ''; width: 38px; height: 4px; border-radius: 2px; background: rgba(230, 213, 176, 0.38); }
+  .drawer-grab:focus-visible::before { background: var(--mo-saffron); }
+
+  .drawer-head { padding: 0 18px 12px; }
+  .name-ar { font-size: 30px; }
   .drawer-count { padding: 11px 18px 4px; }
-  .article-list { padding: 0 18px 24px; }
+  .article-list { padding: 0 18px calc(24px + env(safe-area-inset-bottom, 0px)); }
+
+  .city-drawer.is-peek .drawer-region,
+  .city-drawer.is-peek .drawer-count,
+  .city-drawer.is-peek .article-list { visibility: hidden; }
+  .city-drawer.is-peek .drawer-head { padding-bottom: 8px; }
+  .city-drawer.is-peek .name-ar { font-size: 26px; }
+
   .leaflet-bottom { margin-bottom: calc(var(--mo-sheet-h) + 4px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .city-drawer { animation: none; }
+  .city-drawer { animation: none; transition: none; }
   .star-marker, .star-marker path { transition: none; }
 }
