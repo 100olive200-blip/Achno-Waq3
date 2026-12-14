@@ -77,23 +77,25 @@ function App() {
         </label>
       </header>
       <section className="filter-rail" aria-label="Filter news by topic">
-        {topics.map((item) => {
-          const count = item === 'all'
-            ? articles.filter((article) => matchesArticle(article, normalizedQuery, 'all')).length
-            : articles.filter((article) => matchesArticle(article, normalizedQuery, item)).length
-          return (
-            <button
-              key={item}
-              type="button"
-              className={`topic-chip topic-chip-${item}${topic === item ? ' is-selected' : ''}`}
-              aria-pressed={topic === item}
-              onClick={() => setTopic(item)}
-            >
-              <span>{item === 'all' ? 'All' : item[0].toUpperCase() + item.slice(1)}</span>
-              <span className="topic-count">{count}</span>
-            </button>
-          )
-        })}
+        <div className="topic-track">
+          {topics.map((item) => {
+            const count = item === 'all'
+              ? articles.filter((article) => matchesArticle(article, normalizedQuery, 'all')).length
+              : articles.filter((article) => matchesArticle(article, normalizedQuery, item)).length
+            return (
+              <button
+                key={item}
+                type="button"
+                className={`topic-chip topic-chip-${item}${topic === item ? ' is-selected' : ''}`}
+                aria-pressed={topic === item}
+                onClick={() => setTopic(item)}
+              >
+                <span>{item === 'all' ? 'All' : item[0].toUpperCase() + item.slice(1)}</span>
+                <span className="topic-count">{count}</span>
+              </button>
+            )
+          })}
+        </div>
         <button className={`national-button${nationalOpen ? ' is-active' : ''}`} type="button" aria-pressed={nationalOpen} onClick={() => {
           setSelectedCity(null)
           setNationalOpen((open) => !open)
