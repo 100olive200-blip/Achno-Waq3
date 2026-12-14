@@ -50,7 +50,7 @@ function headingFor({ live, national, city }) {
 // rests expanded (mid, ~68% of the screen) so several stories are readable
 // without expanding, collapses to a peek bar to use the map, and expands
 // to full (leaving the search/filter controls visible) for reading.
-const PEEK_H = 124
+const PEEK_H = 164
 const sheetHeights = () => {
   const h = window.visualViewport?.height || window.innerHeight
   const mid = Math.round(Math.min(h * 0.68, 640))
@@ -119,11 +119,15 @@ function CityDrawer({ city, national, live, articles, cities = [], onBackToLive 
 
   const onGrabDown = (event) => {
     if (!isPhone()) return
-    // The header is a drag surface too (much bigger than the grab bar), but
-    // taps on the "Latest news" button inside it must still click normally.
+    // The header and count row are also drag surfaces; buttons keep their own taps.
     if (!event.currentTarget.classList.contains('drawer-grab') && event.target.closest('button')) return
     event.currentTarget.setPointerCapture(event.pointerId)
-    drag.current = { startY: event.clientY, startH: drawerRef.current.getBoundingClientRect().height, moved: false }
+    drag.current = {
+      startY: event.clientY,
+      startH: drawerRef.current.getBoundingClientRect().height,
+      moved: false,
+      isGrabButton: event.currentTarget.classList.contains('drawer-grab'),
+    }
     setDragging(true)
   }
   const onGrabMove = (event) => {
@@ -139,7 +143,10 @@ function CityDrawer({ city, national, live, articles, cities = [], onBackToLive 
     if (!d) return
     drag.current = null
     setDragging(false)
-    if (!d.moved) { goTo(nextOnTap()); return }
+    if (!d.moved) {
+      if (d.isGrabButton) goTo(nextOnTap())
+      return
+    }
     const current = d.startH + (d.startY - event.clientY)
     const h = sheetHeights()
     const nearest = Object.entries(h).sort((a, b) => Math.abs(a[1] - current) - Math.abs(b[1] - current))[0][0]
@@ -192,7 +199,13 @@ function CityDrawer({ city, national, live, articles, cities = [], onBackToLive 
         {!live && <button className="back-live" type="button" onClick={onBackToLive}>Latest news</button>}
       </header>
 
-      <p className="drawer-count">
+      <p
+        className="drawer-count"
+        onPointerDown={onGrabDown}
+        onPointerMove={onGrabMove}
+        onPointerUp={onGrabUp}
+        onPointerCancel={onGrabUp}
+      >
         <span>{articles.length} {articles.length === 1 ? 'story' : 'stories'}</span>
         <span className="count-order">Newest first</span>
       </p>

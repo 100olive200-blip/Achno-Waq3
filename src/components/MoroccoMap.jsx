@@ -144,7 +144,7 @@ function MoroccoMap({ cities, counts = {}, selectedCityId, onSelectCity }) {
       attributionControl={false}
     >
       <TileLayer
-        attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+        attribution='© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://carto.com/attribution/">© CARTO</a>'
         url="https://basemaps.cartocdn.com/rastertiles/dark_nolabels/{z}/{x}/{y}.png?key=cb1_5psf_1_c077cffe619d5f837ba5305f"
         opacity={0.82}
       />
