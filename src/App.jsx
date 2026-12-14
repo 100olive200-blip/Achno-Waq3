@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import MoroccoMap from './components/MoroccoMap.jsx'
 import CityDrawer from './components/CityDrawer.jsx'
 import './App.css'
@@ -19,6 +19,8 @@ function App() {
   const [query, setQuery] = useState('')
   const [topic, setTopic] = useState('all')
   const [loadError, setLoadError] = useState(false)
+  const topicTrackRef = useRef(null)
+  const [topicScroll, setTopicScroll] = useState({ left: false, right: false })
 
   useEffect(() => {
     Promise.all([
@@ -38,6 +40,28 @@ function App() {
       })
       .catch(() => setLoadError(true))
   }, [])
+
+  useEffect(() => {
+    const track = topicTrackRef.current
+    if (!track) return undefined
+    const updateScrollCue = () => {
+      const next = {
+        left: track.scrollLeft > 2,
+        right: track.scrollLeft + track.clientWidth < track.scrollWidth - 2,
+      }
+      setTopicScroll((current) => current.left === next.left && current.right === next.right ? current : next)
+    }
+    updateScrollCue()
+    track.addEventListener('scroll', updateScrollCue, { passive: true })
+    const resizeObserver = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(updateScrollCue)
+    resizeObserver?.observe(track)
+    window.addEventListener('resize', updateScrollCue)
+    return () => {
+      track.removeEventListener('scroll', updateScrollCue)
+      resizeObserver?.disconnect()
+      window.removeEventListener('resize', updateScrollCue)
+    }
+  }, [articles.length, query])
 
   const normalizedQuery = query.trim().toLocaleLowerCase()
   const visibleArticles = articles.filter((article) => matchesArticle(article, normalizedQuery, topic))
@@ -77,24 +101,27 @@ function App() {
         </label>
       </header>
       <section className="filter-rail" aria-label="Filter news by topic">
-        <div className="topic-track">
-          {topics.map((item) => {
-            const count = item === 'all'
-              ? articles.filter((article) => matchesArticle(article, normalizedQuery, 'all')).length
-              : articles.filter((article) => matchesArticle(article, normalizedQuery, item)).length
-            return (
-              <button
-                key={item}
-                type="button"
-                className={`topic-chip topic-chip-${item}${topic === item ? ' is-selected' : ''}`}
-                aria-pressed={topic === item}
-                onClick={() => setTopic(item)}
-              >
-                <span>{item === 'all' ? 'All' : item[0].toUpperCase() + item.slice(1)}</span>
-                <span className="topic-count">{count}</span>
-              </button>
-            )
-          })}
+        <div className="topic-track-wrap" data-scroll-left={topicScroll.left} data-scroll-right={topicScroll.right}>
+          <div className="topic-track" ref={topicTrackRef}>
+            {topics.map((item) => {
+              const count = item === 'all'
+                ? articles.filter((article) => matchesArticle(article, normalizedQuery, 'all')).length
+                : articles.filter((article) => matchesArticle(article, normalizedQuery, item)).length
+              return (
+                <button
+                  key={item}
+                  type="button"
+                  className={`topic-chip topic-chip-${item}${topic === item ? ' is-selected' : ''}`}
+                  aria-pressed={topic === item}
+                  onClick={() => setTopic(item)}
+                >
+                  <span>{item === 'all' ? 'All' : item[0].toUpperCase() + item.slice(1)}</span>
+                  <span className="topic-count">{count}</span>
+                </button>
+              )
+            })}
+          </div>
+          <span className="topic-scroll-cue" aria-hidden="true">&gt;</span>
         </div>
         <button className={`national-button${nationalOpen ? ' is-active' : ''}`} type="button" aria-pressed={nationalOpen} onClick={() => {
           setSelectedCity(null)
