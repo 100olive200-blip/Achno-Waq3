@@ -184,7 +184,7 @@
 }
 
 .app-shell { position: relative; width: 100%; height: 100vh; height: 100svh; overflow: hidden; background: #0b1117; }
-.top-controls { position: absolute; z-index: 500; top: 16px; left: 16px; display: flex; align-items: center; gap: 8px; }
+.top-controls { position: fixed; z-index: 500; top: 16px; left: 16px; display: flex; align-items: center; gap: 8px; }
 .brand-pill, .search-box, .filter-rail, .topic-chip, .national-button, .map-caption, .update-stamp { border: 1px solid rgba(169,193,206,.13); background: rgba(12,20,27,.82); box-shadow: 0 12px 36px rgba(0,0,0,.22); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 .brand-pill { display: flex; height: 52px; align-items: center; gap: 11px; padding: 6px 14px 6px 7px; border-radius: 999px; }
 .brand-mark { width: 38px; height: 38px; flex: 0 0 auto; object-fit: cover; border: 1px solid rgba(255,255,255,.16); border-radius: 50%; background: #111938; box-shadow: 0 8px 18px rgba(0,0,0,.22); }
@@ -196,7 +196,7 @@
 .search-box input { width: 100%; min-width: 0; border: 0; outline: 0; color: #edf5f8; background: transparent; font-size: 12px; }
 .search-box input::placeholder { color: #7f969f; }
 .clear-search { border: 0; color: #91a9b5; background: transparent; cursor: pointer; font-size: 18px; }
-.filter-rail { position: absolute; z-index: 500; top: 72px; left: 16px; display: flex; width: max-content; max-width: calc(100vw - var(--mo-drawer-w, 420px) - 32px); align-items: center; gap: 4px; overflow-x: auto; overflow-y: hidden; padding: 5px; border-radius: 999px; overscroll-behavior-inline: contain; scrollbar-width: none; }
+.filter-rail { position: fixed; z-index: 500; top: 72px; left: 16px; display: flex; width: max-content; max-width: calc(100vw - var(--mo-drawer-w, 420px) - 32px); align-items: center; gap: 4px; overflow-x: auto; overflow-y: hidden; padding: 5px; border-radius: 999px; overscroll-behavior-inline: contain; scrollbar-width: none; }
 .filter-rail::-webkit-scrollbar { display: none; }
 .filter-rail::-webkit-scrollbar { height: 3px; }
 .filter-rail::-webkit-scrollbar-thumb { border-radius: 999px; background: rgba(230,213,176,.22); }
