@@ -157,7 +157,6 @@ function CityDrawer({ city, national, live, articles, cities = [], onBackToLive 
     .filter(Boolean)
     .join(' ')
   const grabLabel = snap === 'peek' ? 'Show stories' : snap === 'mid' ? 'Expand stories to full screen' : 'Collapse stories to see the map'
-  const grabHint = snap === 'peek' ? 'Swipe up for stories · tap to expand' : snap === 'mid' ? 'Swipe up to read · down for map' : 'Swipe down to see the map'
 
   return (
     <aside ref={drawerRef} className={classes} aria-label={`${head.latin} stories`}>
@@ -172,7 +171,7 @@ function CityDrawer({ city, national, live, articles, cities = [], onBackToLive 
         onPointerUp={onGrabUp}
         onPointerCancel={onGrabUp}
         onClick={(event) => { if (event.detail === 0) goTo(nextOnTap()) }}
-      ><span className="grab-hint" aria-hidden="true">{grabHint}</span></button>
+      />
       <header
         className="drawer-head"
         onPointerDown={onGrabDown}
@@ -183,18 +182,17 @@ function CityDrawer({ city, national, live, articles, cities = [], onBackToLive 
         <div className="drawer-titles">
           {head.kicker && <p className="drawer-region">{head.kicker}</p>}
           <h1>
-            {head.ar && <span className="name-ar" lang="ar">{head.ar}</span>}
             <span className="name-latin">
               {head.latin}
               {head.sub && <span className="name-sub">{head.sub}</span>}
             </span>
+            {head.ar && <span className="name-ar" lang="ar">{head.ar}</span>}
           </h1>
         </div>
         {!live && <button className="back-live" type="button" onClick={onBackToLive}>Latest news</button>}
       </header>
 
       <p className="drawer-count">
-        <Star className="count-star" />
         <span>{articles.length} {articles.length === 1 ? 'story' : 'stories'}</span>
         <span className="count-order">Newest first</span>
       </p>

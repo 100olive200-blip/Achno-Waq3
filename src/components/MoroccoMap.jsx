@@ -34,7 +34,7 @@ function fitPadding() {
   if (typeof window === 'undefined') return { paddingTopLeft: [12, 12], paddingBottomRight: [12, 12] }
   const wide = window.innerWidth > 650
   const right = wide ? Math.round(Math.min(420, Math.max(340, window.innerWidth * 0.3))) + 12 : 12
-  const top = wide ? 110 : 140
+  const top = wide ? 110 : 82
   const bottom = wide ? 12 : EXPANDED_BOTTOM()
   return { paddingTopLeft: [0, top], paddingBottomRight: [right, bottom] }
 }
@@ -47,7 +47,7 @@ function FitController() {
       if (window.innerWidth > 650) return
       snapRef.current = name
       const bottom = name === 'peek' ? 148 : EXPANDED_BOTTOM()
-      map.fitBounds(MOROCCO_BOUNDS, { paddingTopLeft: [0, 140], paddingBottomRight: [12, bottom], animate: true, duration: 0.35 })
+      map.fitBounds(MOROCCO_BOUNDS, { paddingTopLeft: [0, 82], paddingBottomRight: [12, bottom], animate: true, duration: 0.35 })
     }
     let lastWidth = window.innerWidth
     let lastHeight = viewportHeight()
