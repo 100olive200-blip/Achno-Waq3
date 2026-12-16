@@ -1,6 +1,692 @@
 {
-  "updated_at": "2026-12-16T06:45:29.594104Z",
+  "updated_at": "2026-12-16T10:21:11.254526Z",
   "articles": [
+    {
+      "title": "Organisée par l’AMMC à Rabat : 1ère édition du «Campus – le marché des capitaux pour tous»",
+      "link": "https://aujourdhui.ma/economie/organisee-par-lammc-a-rabat-1ere-edition-du-campus-le-marche-des-capitaux-pour-tous",
+      "summary": "Conférence : L’Autorité marocaine du marché des capitaux (AMMC) a tenu, le 10 décembre 2026 à la Bibliothèque Nationale du Royaume du Maroc (BNRM) à Rabat, la 1ère édition du «Campus – Le Marché des capitaux pour tous». Destinée aux étudiants de l’enseignement supérieur, cette journée vise à les sensibiliser au marché des capitaux et […]",
+      "published_at": "2026-12-16T10:17:23Z",
+      "source": "Aujourd'hui le Maroc",
+      "city_id": "rabat",
+      "topic": "economy",
+      "lang": "fr"
+    },
+    {
+      "title": "Pour la 3ème année consécutive : Bank of Africa élue «Banque marocaine de l’année 2026»",
+      "link": "https://aujourdhui.ma/economie/pour-la-3eme-annee-consecutive-bank-of-africa-elue-banque-marocaine-de-lannee-2026",
+      "summary": "«The Banker» : Pour la 3ème année consécutive et pour la 12ème fois depuis l’an 2000, Bank of Africa a été nommée «Bank of the Year 2026 for Morocco – Banque marocaine de l’année 2026» par le magazine «The Banker» du Groupe Financial Times. «Bank of Africa s’est distinguée par la solidité et la dynamique […]",
+      "published_at": "2026-12-16T10:15:52Z",
+      "source": "Aujourd'hui le Maroc",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr"
+    },
+    {
+      "title": "Moins de consommation, plus de performance : L’ONDA accélère la transition énergétique à l’aéroport Mohammed V",
+      "link": "https://aujourdhui.ma/economie/moins-de-consommation-plus-de-performance-londa-accelere-la-transition-energetique-a-laeroport-mohammed-v",
+      "summary": "Cette initiative vise à instaurer une gestion plus structurée et plus efficiente des ressources énergétiques. Optimisation : L’Office national des aéroports (ONDA) s’active en matière de transition énergétique à travers la mise en place d’un système de management de l’énergie (SMÉ) au sein de l’aéroport Mohammed V de Casablanca. Ce projet vise à optimiser la […]",
+      "published_at": "2026-12-16T10:14:24Z",
+      "source": "Aujourd'hui le Maroc",
+      "city_id": "casablanca",
+      "topic": "general",
+      "lang": "fr"
+    },
+    {
+      "title": "La Bourse de Casablanca démarre dans le vert",
+      "link": "https://fr.hespress.com/500615-la-bourse-de-casablanca-demarre-dans-le-vert-62.html",
+      "summary": "La Bourse de Casablanca a démarré en bonne mine mercredi, son indice principal, le MASI, progressant de 0,3% à 16.273,13 points (pts). Le MASI 20, qui regroupe les 20 valeurs les plus liquides, gagnait 0,58% à 1.208,05 pts et le MASI ESG, indice des entreprises ayant la meilleure notation ESG selon Moody’s ESG Solutions, avançait […] The post La Bourse de Casablanca démarre dans le vert appeared…",
+      "published_at": "2026-12-16T10:12:28Z",
+      "source": "Hespress FR",
+      "city_id": "casablanca",
+      "topic": "economy",
+      "lang": "fr",
+      "image": "https://f2.hespress.com/wp-content/uploads/2025/01/BOURSE_MASI.jpg"
+    },
+    {
+      "title": "ONCF : plus de 36 milliards de dirhams d’investissements prévus en 2027",
+      "link": "https://telquel.ma/instant-t/2026/12/16/oncf-plus-de-36-milliards-de-dirhams-dinvestissements-prevus-en-2027_2023127/",
+      "summary": "L’Office national des chemins de fer (ONCF) prévoit de clôturer l’année 2026 avec 56,3 millions de voyageurs et un chiffre d’affaires de 5,2 milliards de dirhams. Le programme d’investissement de l’Office atteint désormais 134 milliards de dirhams à l’horizon 2030, tandis que les travaux d’infrastructure de la LGV Kénitra-Marrakech affichent un taux d’avancement de 50...",
+      "published_at": "2026-12-16T10:11:02Z",
+      "source": "TelQuel",
+      "city_id": "marrakech",
+      "topic": "economy",
+      "lang": "fr",
+      "image": "https://static.telquel.ma/content/uploads/2018/07/oncf.jpeg"
+    },
+    {
+      "title": "Accompagnée par Atos et Backbase : Umnia Bank accélère sa mutation numérique",
+      "link": "https://aujourdhui.ma/economie/accompagnee-par-atos-et-backbase-umnia-bank-accelere-sa-mutation-numerique",
+      "summary": "Atos accompagnera Umnia Bank dans la mise en place d’un environnement numérique conçu pour garantir évolutivité, sécurité et innovation à long terme. Transformation digitale : L’innovation technologique s’invite au cœur de la stratégie d’Umnia Bank. La banque participative s’associe à Atos et Backbase pour déployer une nouvelle plateforme bancaire digitale basée sur l’intelligence artificielle et…",
+      "published_at": "2026-12-16T10:08:33Z",
+      "source": "Aujourd'hui le Maroc",
+      "city_id": "national",
+      "topic": "technology",
+      "lang": "fr"
+    },
+    {
+      "title": "L’ONCF dévoile ses prévisions pour 2027 et accélère ses investissements",
+      "link": "https://www.lesiteinfo.com/maroc/689049-loncf-devoile-ses-previsions-pour-2027-et-accelere-ses-investissements.html",
+      "summary": "Le Conseil d’Administration de l’Office National des Chemins de Fer (ONCF) s’est réuni sous la présidence de Abdessamad KAYOUH, Ministre du Transport et de la Logistique, pour examiner les prévisions de clôture de l’exercice 2026 et approuver les budgets au titre de l’année 2027. L’article L’ONCF dévoile ses prévisions pour 2027 et accélère ses investissements est apparu en premier sur…",
+      "published_at": "2026-12-16T10:07:55Z",
+      "source": "Le Site Info",
+      "city_id": "national",
+      "topic": "society",
+      "lang": "fr",
+      "image": "https://www.lesiteinfo.com/wp-content/uploads/2026/12/oncf-660x330.jpg"
+    },
+    {
+      "title": "زلزال بقوة 6 درجات يضرب قبالة سواحل اليابان وسط ترقب تطورات الوضع",
+      "link": "https://agadir24.info/%d8%b2%d9%84%d8%b2%d8%a7%d9%84-%d8%a8%d9%82%d9%88%d8%a9-6-%d8%af%d8%b1%d8%ac%d8%a7%d8%aa-%d9%8a%d8%b6%d8%b1%d8%a8-%d9%82%d8%a8%d8%a7%d9%84%d8%a9-%d8%b3%d9%88%d8%a7%d8%ad%d9%84-%d8%a7%d9%84%d9%8a%d8%a7.html",
+      "summary": "ضرب زلزال بلغت قوته 6 درجات، اليوم الأربعاء 16 دجنبر 2026، المنطقة الواقعة قبالة الساحل الغربي لجزر أوغاساوارا اليابانية، في أحدث هزة أرضية تشهدها المنطقة المعروفة بنشاطها الزلزالي المكثف. وأفادت وكالة الأرصاد الجوية اليابانية، وفق المعطيات الأولية، بأن الزلزال وقع على عمق يصل إلى 560 كيلومتراً، دون ورود معطيات تشير إلى احتمال حدوث موجات مد [...]",
+      "published_at": "2026-12-16T10:07:20Z",
+      "source": "Agadir24",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "ar"
+    },
+    {
+      "title": "Devises vs Dirham: les cours du mercredi 16 décembre",
+      "link": "https://leseco.ma/maroc/devises-vs-dirham-les-cours-du-mercredi-16-decembre.html",
+      "summary": "Voici les cours des devises étrangères contre le dirham établis par Bank Al-Maghrib pour la journée du mercredi 16 décembre. The post Devises vs Dirham: les cours du mercredi 16 décembre appeared first on LesEco.ma .",
+      "published_at": "2026-12-16T10:07:09Z",
+      "source": "L'Economiste",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr"
+    },
+    {
+      "title": "La Bourse de Casablanca démarre en bonne mine",
+      "link": "https://leseco.ma/business/la-bourse-de-casablanca-demarre-en-bonne-mine-2.html",
+      "summary": "La Bourse de Casablanca a démarré en bonne mine mercredi, son indice principal, le MASI, progressant de 0,3% à 16.273,13 points (pts). The post La Bourse de Casablanca démarre en bonne mine appeared first on LesEco.ma .",
+      "published_at": "2026-12-16T10:03:56Z",
+      "source": "L'Economiste",
+      "city_id": "casablanca",
+      "topic": "economy",
+      "lang": "fr"
+    },
+    {
+      "title": "Un net ralentissement anticipé par Bank Al-Maghrib : Une croissance de 3% attendue en 2027",
+      "link": "https://aujourdhui.ma/economie/un-net-ralentissement-anticipe-par-bank-al-maghrib-une-croissance-de-3-attendue-en-2027",
+      "summary": "Le rythme de l’activité non agricole devrait s’accélérer, bénéficiant notamment de la poursuite de l’effort d’investissement et de la normalisation progressive attendue des chaînes d’approvisionnement mondiales. Conjoncture économique : Entre reprise des activités non agricoles, incertitudes agricoles et pressions sur les équilibres extérieurs, les nouvelles projections de Bank Al-Maghrib…",
+      "published_at": "2026-12-16T10:01:56Z",
+      "source": "Aujourd'hui le Maroc",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "fr"
+    },
+    {
+      "title": "Commerce extérieur : en dix ans, le Maroc a gagné 16.000 importateurs pour seulement 700 exportateurs",
+      "link": "https://telquel.ma/instant-t/2026/12/16/commerce-exterieur-en-dix-ans-le-maroc-a-gagne-16-000-importateurs-pour-seulement-700-exportateurs_2023125/",
+      "summary": "Le déficit commercial du Maroc a atteint 372 milliards de dirhams à fin octobre 2026, en hausse de 25,9% sur un an. Face aux déséquilibres structurels du commerce extérieur, le gouvernement mise sur l’élargissement de la base des exportateurs et le développement de la production locale, selon Omar Hejira. Ce qu’il s’est passé Interpellé mardi...",
+      "published_at": "2026-12-16T10:00:50Z",
+      "source": "TelQuel",
+      "city_id": "national",
+      "topic": "politics",
+      "lang": "fr",
+      "image": "https://static.telquel.ma/content/uploads/2026/01/e57ac43a4b0d0f9aa1536cf31d38be83.jpg"
+    },
+    {
+      "title": "وثائق أمريكية تكشف ملامح مشروع استثماري في الصناعة العسكرية بالمغرب",
+      "link": "https://www.hespress.com/%d9%88%d8%ab%d8%a7%d8%a6%d9%82-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%aa%d9%83%d8%b4%d9%81-%d9%85%d9%84%d8%a7%d9%85%d8%ad-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%a7%d8%b3%d8%aa%d8%ab%d9%85%d8%a7-1856046.html",
+      "summary": "جدّدت مجموعة “فورافريك غلوبال” (Forafric Global)، المرتبطة برجل الأعمال ياريف الباز والمدرجة في بورصة “ناسداك” الأمريكية، تأكيد توجهها نحو الاستثمار في الصناعات الدفاعية بالمغرب؛ من خلال مشروع للاستحواذ على 100 في المائة من رأسمال شركة “النصر للصناعات والأنظمة” (Al Nasr Industries & Systems)، التي تمتلك مساهمات أقلية في رأسمال شركتين تعملان على تطوير وحدتين صناعيتين […] The post وثائق أمريكية…",
+      "published_at": "2026-12-16T10:00:27Z",
+      "source": "Hespress",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/far-defense.jpg"
+    },
+    {
+      "title": "الحكومة تراهن على زيادة المصدرين وتعويض الواردات بالإنتاج المحلي",
+      "link": "https://le12.ma/%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%aa%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d8%b2%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d9%85%d8%b5%d8%af%d8%b1%d9%8a%d9%86-%d9%88%d8%aa%d8%b9%d9%88/",
+      "summary": "أكد الوزير المنتدب لدى وزير الصناعة والتجارة والاستثمار والإدماج الاقتصادي المكلف بالتجارة الخارجية، عمر حجيرة، الثلاثاء بمجلس المستشارين، أن الحكومة تضع ضمن أولويات برنامجها الحكومي توسيع قاعدة المصدرين وتقليص الواردات، ما أمكن، وتعويضها بصناعات محلية. وأوضح حجيرة، في معرض جوابه عن سؤال حول “ارتفاع العجز التجاري”، خلال جلسة الأسئلة الشفهية، أن الحكومة تولي الأولوية لبناء […]",
+      "published_at": "2026-12-16T10:00:00Z",
+      "source": "Le12",
+      "city_id": "national",
+      "topic": "politics",
+      "lang": "ar"
+    },
+    {
+      "title": "Un premier Forum Data-Territoires organisé par le HCP lundi à Tanger : La donnée au cœur de l’intelligence territoriale",
+      "link": "https://aujourdhui.ma/actualite/un-premier-forum-data-territoires-organise-par-le-hcp-lundi-a-tanger-la-donnee-au-coeur-de-lintelligence-territoriale",
+      "summary": "Ce rendez-vous a réuni des producteurs et utilisateurs de données, des décideurs publics, des chercheurs, des représentants du secteur privé, des acteurs de la société civile et des partenaires internationaux. Dimension territoriale : Ce rendez-vous a réuni des producteurs et utilisateurs de données, des décideurs publics, des chercheurs, des représentants du secteur privé, des acteurs […]",
+      "published_at": "2026-12-16T09:59:06Z",
+      "source": "Aujourd'hui le Maroc",
+      "city_id": "tangier",
+      "topic": "society",
+      "lang": "fr",
+      "image": "https://aujourdhui.ma/wp-content/uploads/2026/12/Benmoussa-HCP-Forum-Data-Territoires.jpg"
+    },
+    {
+      "title": "LabelVie et Enabel s’allient pour l’emploi et l’entrepreneuriat au Maroc",
+      "link": "https://www.lesiteinfo.com/economie/689046-labelvie-et-enabel-sallient-pour-lemploi-et-lentrepreneuriat-au-maroc.html",
+      "summary": "Ce partenariat s'inscrit dans le cadre du programme «Maroc Horizons Emploi», mis en œuvre par Enabel avec le soutien de la Coopération belge. L’article LabelVie et Enabel s’allient pour l’emploi et l’entrepreneuriat au Maroc est apparu en premier sur LeSiteinfo.com .",
+      "published_at": "2026-12-16T09:59:05Z",
+      "source": "Le Site Info",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "fr",
+      "image": "https://www.lesiteinfo.com/wp-content/uploads/2026/12/label-660x330.jpg"
+    },
+    {
+      "title": "Coopération financière: la KfW engage 501 millions d’euros au Maroc",
+      "link": "https://leseco.ma/business/cooperation-financiere-la-kfw-engage-501-millions-deuros-au-maroc.html",
+      "summary": "Le Maroc bénéficie d’une nouvelle enveloppe de financement de 501 millions d’euros auprès de la Banque allemande de développement (KfW). The post Coopération financière: la KfW engage 501 millions d’euros au Maroc appeared first on LesEco.ma .",
+      "published_at": "2026-12-16T09:52:01Z",
+      "source": "L'Economiste",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr"
+    },
+    {
+      "title": "البطولة الاحترافية إنوي.. مواجهات حاسمة تنتظر حسنية أكادير وأمل تيزنيت وديربي البيضاء يتصدر الجولة 11 (البرنامج الكامل)",
+      "link": "https://agadir24.info/%d8%a7%d9%84%d8%a8%d8%b7%d9%88%d9%84%d8%a9-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d8%b1%d8%a7%d9%81%d9%8a%d8%a9-%d8%a5%d9%86%d9%88%d9%8a-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a7%d8%aa-%d8%ad%d8%a7%d8%b3%d9%85.html",
+      "summary": "تعود عجلة البطولة الاحترافية «إنوي» للقسم الأول لكرة القدم إلى الدوران، نهاية الأسبوع الجاري، بإجراء مباريات الجولة الحادية عشرة من الموسم الرياضي 2026-2027، التي تتوزع مواجهاتها على الفترة الممتدة من الجمعة 18 إلى الخميس 24 دجنبر 2026. وتحمل هذه الجولة في طياتها مواجهات قوية، سواء على مستوى الصراع على صدارة الترتيب أو المنافسة على تحسين [...]",
+      "published_at": "2026-12-16T09:50:00Z",
+      "source": "Agadir24",
+      "city_id": "agadir",
+      "topic": "sports",
+      "lang": "ar"
+    },
+    {
+      "title": "Pêche maritime: vers une nouvelle stratégie de développement",
+      "link": "https://leseco.ma/maroc/peche-maritime-vers-une-nouvelle-strategie-de-developpement.html",
+      "summary": "Ahmed El Mehdi Mezouari, ministre délégué chargé de la Pêche maritime, a tenu une réunion avec les délégués territoriaux du secteur afin d’examiner leurs contraintes opérationnelles et de définir les priorités des prochaines réformes. The post Pêche maritime: vers une nouvelle stratégie de développement appeared first on LesEco.ma .",
+      "published_at": "2026-12-16T09:47:47Z",
+      "source": "L'Economiste",
+      "city_id": "national",
+      "topic": "politics",
+      "lang": "fr"
+    },
+    {
+      "title": "SuperNova inaugure sa première Nova House et lance la commercialisation de LEPAS au Maroc",
+      "link": "https://www.lesiteinfo.com/economie/689040-supernova-inaugure-sa-premiere-nova-house-et-lance-la-commercialisation-de-lepas-au-maroc.html",
+      "summary": "SuperNova inaugure au Vélodrome, à Casablanca, sa première Nova House, un showroom qui incarne sa vision de la mobilité et de l’expérience client. L’article SuperNova inaugure sa première Nova House et lance la commercialisation de LEPAS au Maroc est apparu en premier sur LeSiteinfo.com .",
+      "published_at": "2026-12-16T09:47:39Z",
+      "source": "Le Site Info",
+      "city_id": "casablanca",
+      "topic": "general",
+      "lang": "fr",
+      "image": "https://www.lesiteinfo.com/wp-content/uploads/2026/12/super-660x330.jpg"
+    },
+    {
+      "title": "Économie mondiale : Bank Al-Maghrib anticipe un ralentissement et pointe les risques géopolitiques",
+      "link": "https://fr.hespress.com/500578-economie-mondiale-bank-al-maghrib-anticipe-un-ralentissement-et-pointe-les-risques-geopolitiques.html",
+      "summary": "Bank Al-Maghrib a livré sa lecture des incertitudes économiques mondiales et des pressions sur les équilibres extérieurs du Maroc. Dans son état des lieux, l’institution monétaire marocaine anticipe un ralentissement de la croissance mondiale et une hausse de la facture énergétique marocaine. Bank Al-Maghrib explique notamment que les conflits, les tensions commerciales et les perturbations […]…",
+      "published_at": "2026-12-16T09:45:59Z",
+      "source": "Hespress FR",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "fr",
+      "image": "https://f2.hespress.com/wp-content/uploads/2026/12/Gemini_Generated_Image_9cf894a4bc624d7f-scaled.jpeg"
+    },
+    {
+      "title": "Villa Sahrai signe ses fêtes de fin d’année «Sous les palmiers»",
+      "link": "https://www.lesiteinfo.com/maroc/689037-villa-sahrai-signe-ses-fetes-de-fin-dannee-sous-les-palmiers.html",
+      "summary": "Pour sa première saison des fêtes, Villa Sahrai Casablanca imagine « Sous les palmiers », une lecture casablancaise de la fin d’année, fidèle à ce qui fonde la maison : un lieu ouvert sur l’Atlantique L’article Villa Sahrai signe ses fêtes de fin d’année «Sous les palmiers» est apparu en premier sur LeSiteinfo.com .",
+      "published_at": "2026-12-16T09:44:55Z",
+      "source": "Le Site Info",
+      "city_id": "casablanca",
+      "topic": "general",
+      "lang": "fr",
+      "image": "https://www.lesiteinfo.com/wp-content/uploads/2026/12/villa-660x330.jpg"
+    },
+    {
+      "title": "Affaires notariales : Formation pour 159 juges à l’Institut supérieur de la magistrature",
+      "link": "https://aujourdhui.ma/emploi/formation/affaires-notariales-formation-pour-159-juges-a-linstitut-superieur-de-la-magistrature",
+      "summary": "La formation vise à développer une vision globale et intégrée des attributions du juge chargé des affaires notariales à la lumière de la loi n° 051.26 et des textes y afférents. Justice : Quelque 159 magistrats ont participé, mardi à Rabat, à une session de formation initiée par l’Institut supérieur de la Magistrature (ISM) sur […]",
+      "published_at": "2026-12-16T09:40:31Z",
+      "source": "Aujourd'hui le Maroc",
+      "city_id": "rabat",
+      "topic": "justice",
+      "lang": "fr"
+    },
+    {
+      "title": "Agroforesterie: un fonds néerlandais lorgne le Maroc",
+      "link": "https://leseco.ma/maroc/agroforesterie-un-fonds-neerlandais-lorgne-le-maroc.html",
+      "summary": "Faire de l’arbre une source de revenus pour les petits agriculteurs. C’est le pari d’un mécanisme de financement néerlandais qui ambitionne de mobiliser 70 millions de dollars pour développer l’agroforesterie, notamment au Maroc. The post Agroforesterie: un fonds néerlandais lorgne le Maroc appeared first on LesEco.ma .",
+      "published_at": "2026-12-16T09:38:18Z",
+      "source": "L'Economiste",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr"
+    },
+    {
+      "title": "Messi sacré meilleur joueur de MLS pour la 3ème année consécutive",
+      "link": "https://www.lesiteinfo.com/sport/689035-messi-sacre-meilleur-joueur-de-mls-pour-la-3eme-annee-consecutive.html",
+      "summary": "La star argentine Lionel Messi, qui évolue sous les couleurs de l'Inter Miami depuis juillet 2023, a été désignée mardi meilleur joueur (MVP) du championnat nord-américain (MLS) pour la troisième année consécutive. L’article Messi sacré meilleur joueur de MLS pour la 3ème année consécutive est apparu en premier sur LeSiteinfo.com .",
+      "published_at": "2026-12-16T09:36:46Z",
+      "source": "Le Site Info",
+      "city_id": "national",
+      "topic": "sports",
+      "lang": "fr",
+      "image": "https://www.lesiteinfo.com/wp-content/uploads/2023/12/Messi-660x330.jpg"
+    },
+    {
+      "title": "Eliesse Ben Seghir vers un départ de Leverkusen, la Ligue 1 à l’affût",
+      "link": "https://fr.hespress.com/500602-eliesse-ben-seghir-vers-un-depart-de-leverkusen-la-ligue-1-a-laffut.html",
+      "summary": "En manque de temps de jeu au Bayer Leverkusen, Eliesse Ben Seghir pourrait quitter l’Allemagne dès le mercato hivernal. Un prêt est privilégié par son club, tandis que plusieurs formations de Ligue 1 pourraient être séduites par le profil de l’international marocain de 21 ans, en quête de relance. La situation d’Eliesse Ben Seghir au […] The post Eliesse Ben Seghir vers un départ de Leverkusen…",
+      "published_at": "2026-12-16T09:36:13Z",
+      "source": "Hespress FR",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr",
+      "image": "https://f2.hespress.com/wp-content/uploads/2026/10/ben-seghirrrrr.jpg"
+    },
+    {
+      "title": "Tourisme : la SMIT vise plus de 50 milliards de dirhams d’investissements à l’horizon 2031",
+      "link": "https://telquel.ma/instant-t/2026/12/16/tourisme-la-smit-vise-plus-de-50-milliards-de-dirhams-dinvestissements-a-lhorizon-2031_2023131/",
+      "summary": "La Société marocaine d’ingénierie touristique (SMIT) a présenté, mardi 15 décembre, sa nouvelle stratégie « Invest to Impact 2027-2031 », qui ambitionne de contribuer à la mobilisation de plus de 50 milliards de dirhams d’investissements touristiques. Le tourisme rural et interne figure parmi les priorités. Ce qu’il s’est passé Le ministre du Tourisme, de l’Artisanat...",
+      "published_at": "2026-12-16T09:30:42Z",
+      "source": "TelQuel",
+      "city_id": "national",
+      "topic": "society",
+      "lang": "fr",
+      "image": "https://static.telquel.ma/content/uploads/2026/12/86a0fd2b5acff90ec025a7c0e3f409e0.jpeg"
+    },
+    {
+      "title": "Inclusion économique et développement durable : Partenariat entre LabelVie et Enabel",
+      "link": "https://aujourdhui.ma/economie/inclusion-economique-et-developpement-durable-partenariat-entre-labelvie-et-enabel",
+      "summary": "MoU: Le Groupe LabelVie, représenté par Kenza Bennani, directrice impact et durabilité, et Enabel, l’Agence belge de coopération internationale, représentée par son directeur pays pour le Maroc et la Tunisie, Benoit Legrand, ont signé lundi un Memorandum of Understanding (MoU) en faveur de l’emploi, de l’entrepreneuriat et du développement des compétences. Ce MoU fournit un […]",
+      "published_at": "2026-12-16T09:30:22Z",
+      "source": "Aujourd'hui le Maroc",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "fr"
+    },
+    {
+      "title": "Revue de presse de ce mercredi 16 décembre 2026",
+      "link": "https://fr.hespress.com/500604-revue-de-presse-de-ce-mercredi-16-decembre-2026.html",
+      "summary": "Voici les principaux titres développés par la presse nationale ce mercredi 16 décembre 2026: L’Economiste Le marché automobile marocain est en passe de battre un nouveau record des ventes. Tout prête à croire que, d’ici la fin de l’année, le cumul des ventes de véhicules neufs franchira la barre des 250.000 unités. Selon des membres […] The post Revue de presse de ce mercredi 16 décembre 2026…",
+      "published_at": "2026-12-16T09:27:02Z",
+      "source": "Hespress FR",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "fr",
+      "image": "https://f2.hespress.com/wp-content/uploads/2022/11/PRESSE-MAROCAINE.jpg"
+    },
+    {
+      "title": "Pensions de retraite et droits des veuves: trois projets de loi adoptés",
+      "link": "https://www.lesiteinfo.com/maroc/689033-pensions-de-retraite-et-droits-des-veuves-trois-projets-de-loi-adoptes.html",
+      "summary": "La Chambre des conseillers a adopté, mardi, à l'unanimité, lors d'une séance législative, trois projets de loi visant à relever le montant minimum des pensions de retraite et à porter à 100% la part des veuves dans la pension de leur conjoint décédé. L’article Pensions de retraite et droits des veuves: trois projets de loi adoptés est apparu en premier sur LeSiteinfo.com .",
+      "published_at": "2026-12-16T09:25:54Z",
+      "source": "Le Site Info",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr",
+      "image": "https://www.lesiteinfo.com/wp-content/uploads/2024/04/Salaires-660x330.jpg"
+    },
+    {
+      "title": "Investissement: la région Souss-Massa met le cap sur l’industrie",
+      "link": "https://leseco.ma/maroc/investissement-la-region-souss-massa-met-le-cap-sur-lindustrie.html",
+      "summary": "La région Souss-Massa donne rendez-vous aux acteurs économiques le 22 décembre 2026 pour la troisième édition du forum «Back to Business», placée sous le thème «L’industrie en avant». The post Investissement: la région Souss-Massa met le cap sur l’industrie appeared first on LesEco.ma .",
+      "published_at": "2026-12-16T09:25:02Z",
+      "source": "L'Economiste",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "fr"
+    },
+    {
+      "title": "أطر المركز الصحي أغروض ببنسركاو أكادير ترد على الاتهامات المجانية وتكشف حقيقة أوضاع العمل",
+      "link": "https://agadir24.info/%d8%a3%d8%b7%d8%b1-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d9%84%d8%b5%d8%ad%d9%8a-%d8%a3%d8%ba%d8%b1%d9%88%d8%b6-%d8%a8%d8%a8%d9%86%d8%b3%d8%b1%d9%83%d8%a7%d9%88-%d8%a3%d9%83%d8%a7%d8%af%d9%8a.html",
+      "summary": "أعربت الأطر الصحية العاملة بالمركز الصحي أغروض في منطقة بنسركاو بمدينة أكادير عن استيائها الشديد من الاتهامات المجانية التي تطالها، مؤكدة التزامها الكامل بالسهر على تقديم مختلف الخدمات الصحية للمرتفقين رغم الإكراهات اليومية. وفي السياق ذاته، أعرب عدد من المرتفقين عن ارتياحهم الكبير لإحداث هذا المرفق القريب من منازلهم، بينما كشفت مصادر مطلعة عن قرب [...]",
+      "published_at": "2026-12-16T09:25:00Z",
+      "source": "Agadir24",
+      "city_id": "agadir",
+      "topic": "general",
+      "lang": "ar"
+    },
+    {
+      "title": "بعد جدل \"التحول الجنسي\" .. الملاكمة إيمان خليف تعود إلى الحلبة",
+      "link": "https://www.hespress.com/%d8%a8%d8%b9%d8%af-%d9%85%d8%b2%d8%a7%d8%b9%d9%85-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%ac%d9%86%d8%b3%d9%8a-%d8%a7%d9%84%d9%85%d9%84%d8%a7%d9%83%d9%85%d8%a9-%d8%a5%d9%8a%d9%85-1856587.html",
+      "summary": "عادت الملاكمة الجزائرية إيمان خليف إلى الحلبة بفوز على الفرنسية إلسا إيمات، مساء الثلاثاء بالعاصمة باريس، في أول نزال لها في عالم الاحتراف، بعد أكثر من عامين على تتويجها بالذهب الأولمبي وسط جدل عالمي بشأن جنسها ومزاعم حول تحولها الجنسي. وحسمت خليف، البالغة من العمر 27 سنة، المواجهة لصالحها بعدما قرر الحكم إيقاف النزال في […] The post بعد جدل \"التحول الجنسي\" .. الملاكمة إيمان خليف تعود إلى الحلبة…",
+      "published_at": "2026-12-16T09:21:22Z",
+      "source": "Hespress",
+      "city_id": "rabat",
+      "topic": "general",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/Imane-Khelif.jpg"
+    },
+    {
+      "title": "Province d’Essaouira : L’ANEF Marrakech-Safi mise sur l’innovation et l’approche participative pour restaurer l’écosystème arganier",
+      "link": "https://aujourdhui.ma/economie/province-dessaouira-lanef-marrakech-safi-mise-sur-linnovation-et-lapproche-participative-pour-restaurer-lecosysteme-arganier",
+      "summary": "Gestion forestière : Allier restauration des écosystèmes forestiers, innovation technique et implication des populations locales : telle est l’approche adoptée par la direction régionale de l’Agence nationale des eaux et des forêts (ANEF) de Marrakech-Safi dans le cadre d’un projet de régénération de l’arganeraie, mis en œuvre au niveau du territoire d’Ida Ou Guelloul, dans […]",
+      "published_at": "2026-12-16T09:20:37Z",
+      "source": "Aujourd'hui le Maroc",
+      "city_id": "marrakech",
+      "topic": "general",
+      "lang": "fr"
+    },
+    {
+      "title": "Électricité: un corridor stratégique à 821 MDH pour le réseau Sud",
+      "link": "https://leseco.ma/business/electricite-un-corridor-strategique-a-821-mdh-pour-le-reseau-sud.html",
+      "summary": "L’ONEE – Branche Électricité a lancé un appel d’offres international pour la réalisation d’une nouvelle ligne très haute tension 400 kV double reliant Tensift II à Agadir II. The post Électricité: un corridor stratégique à 821 MDH pour le réseau Sud appeared first on LesEco.ma .",
+      "published_at": "2026-12-16T09:19:53Z",
+      "source": "L'Economiste",
+      "city_id": "agadir",
+      "topic": "general",
+      "lang": "fr"
+    },
+    {
+      "title": "أسعار الذهب تتراجع عالمياً اليوم الأربعاء 16 دجنبر 2026.. انخفاض جماعي للمعادن النفيسة",
+      "link": "https://agadir24.info/%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d8%b0%d9%87%d8%a8-%d8%aa%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a7%d9%8b-%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d8%a7%d9%84%d8%a3%d8%b1.html",
+      "summary": "سجلت أسعار الذهب تراجعاً خلال التعاملات المبكرة، اليوم الأربعاء 16 دجنبر 2026، بالتزامن مع انخفاض أسعار باقي المعادن النفيسة، في ظل استمرار التقلبات التي تشهدها الأسواق العالمية. وانخفض الذهب في المعاملات الفورية بنسبة 0.5 في المائة، ليصل إلى 3687.67 دولاراً للأوقية، فيما تراجعت العقود الآجلة الأمريكية للذهب بنسبة 0.8 في المائة، لتبلغ 3708.70 دولارات للأوقية. [...]",
+      "published_at": "2026-12-16T09:19:36Z",
+      "source": "Agadir24",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "ar"
+    },
+    {
+      "title": "أسعار النفط ترتفع عالمياً بعد انخفاض مفاجئ في المخزونات الأمريكية.. وبرنت يقترب من 84 دولاراً",
+      "link": "https://agadir24.info/%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d8%aa%d8%b1%d8%aa%d9%81%d8%b9-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a7%d9%8b-%d8%a8%d8%b9%d8%af-%d8%a7%d9%86%d8%ae%d9%81%d8%a7%d8%b6-%d9%85.html",
+      "summary": "سجلت أسعار النفط ارتفاعاً خلال بداية التعاملات الآسيوية، اليوم الأربعاء 16 دجنبر 2026، مدعومة ببيانات أظهرت انخفاضاً غير متوقع في مخزونات النفط الخام الأمريكية، ما ساهم في دعم أسعار الخام بالأسواق العالمية. وارتفعت العقود الآجلة لخام برنت بمقدار 41 سنتاً، أي بنسبة 0.49 في المائة، لتصل إلى 83.58 دولاراً للبرميل. كما صعدت العقود الآجلة لخام [...]",
+      "published_at": "2026-12-16T09:14:59Z",
+      "source": "Agadir24",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "ar"
+    },
+    {
+      "title": "انتقادات إنجليزية تطال أداء نصير مزراوي",
+      "link": "https://www.hespress.com/%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d8%af%d8%a7%d8%aa-%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d8%a9-%d8%aa%d8%b7%d8%a7%d9%84-%d8%a3%d8%af%d8%a7%d8%a1-%d9%86%d8%b5%d9%8a%d8%b1-%d9%85%d8%b2%d8%b1%d8%a7-1856487.html",
+      "summary": "سلط تقرير لصحيفة “ذا صن” البريطانية الضوء على وضع الدولي المغربي نصير مزراوي داخل مانشستر يونايتد، في سياق الانتقادات الموجهة إلى إدارة النادي بسبب اختياراتها في سوق الانتقالات، والتي اعتبر التقرير أنها ساهمت في تفاقم المشاكل التي يعاني منها الخط الدفاعي للفريق. وأشار التقرير، الذي أعده الصحافي صامويل لوكهيرست، إلى أن مزراوي كان من بين […] The post انتقادات إنجليزية تطال أداء نصير مزراوي appeared…",
+      "published_at": "2026-12-16T09:14:17Z",
+      "source": "Hespress",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2025/05/mezraoui-manchester.jpg"
+    },
+    {
+      "title": "Commerce extérieur: le Maroc élargit le dispositif de l’opérateur économique agréé",
+      "link": "https://leseco.ma/business/commerce-exterieur-le-maroc-elargit-le-dispositif-de-loperateur-economique-agree.html",
+      "summary": "Une convention de partenariat visant à instaurer un système national élargi de l’opérateur économique agréé (OEA) a été signée, mardi 15 décembre à Casablanca, sous la présidence d’Omar Hejira, ministre délégué chargé du Commerce extérieur. The post Commerce extérieur: le Maroc élargit le dispositif de l’opérateur économique agréé appeared first on LesEco.ma .",
+      "published_at": "2026-12-16T09:13:09Z",
+      "source": "L'Economiste",
+      "city_id": "casablanca",
+      "topic": "economy",
+      "lang": "fr"
+    },
+    {
+      "title": "رئيس إنفيديا يقر بعلاقات جنسية إضافية",
+      "link": "https://www.hespress.com/%d9%87%d9%88%d8%a7%d9%86%d8%ba-%d9%8a%d8%b9%d8%aa%d8%b1%d9%81-%d8%a8%d9%85%d8%b2%d9%8a%d8%af-%d9%85%d9%86-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%ac%d9%86%d8%b3%d9%8a%d8%a9-1856585.html",
+      "summary": "كشفت صحيفة “نيويورك تايمز” الأمريكية، الثلاثاء، أن جنسن هوانغ، الرئيس التنفيذي لشركة “إنفيديا” المتخصصة في صناعة الرقائق الإلكترونية، أقر خلال جلسة استماع مغلقة أمام الكونغرس بإقامة علاقات جنسية مع عدد من النساء الأجنبيات يفوق ما اعترف به سابقا. ويواجه هوانغ فضيحة تجمع بين الخيانات الزوجية وشبهات التجسس، عقب الكشف عن علاقته بامرأة صينية تدعى أليس […] The post رئيس إنفيديا يقر بعلاقات جنسية إضافية…",
+      "published_at": "2026-12-16T09:11:36Z",
+      "source": "Hespress",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/11/Huang.jpg"
+    },
+    {
+      "title": "Commerce extérieur : Le Maroc veut élargir sa base d’exportateurs et renforcer la production locale",
+      "link": "https://www.lavieeco.com/affaires/commerce-exterieur-le-maroc-veut-elargir-sa-base-dexportateurs-et-renforcer-la-production-locale/",
+      "summary": "La réduction des déséquilibres du commerce extérieur passe notamment par une diversification des exportations, une meilleure répartition géographique des activités exportatrices et un renforcement du tissu productif national. À la Chambre des conseillers, Omar Hejira a également détaillé l'évolution du déficit commercial et les principaux facteurs qui pèsent sur les échanges du Royaume. L’article…",
+      "published_at": "2026-12-16T09:11:23Z",
+      "source": "La Vie éco",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr",
+      "image": "https://www.lavieeco.com/wp-content/uploads/2026/12/Commerce-exterieur-1280x720-1-1024x576.jpg"
+    },
+    {
+      "title": "Devises-Dirham: les cours de change de ce mercredi 16 décembre",
+      "link": "https://www.lesiteinfo.com/economie/689031-devises-dirham-les-cours-de-change-de-ce-mercredi-16-decembre.html",
+      "summary": "Voici les cours des devises étrangères contre le dirham établis par Bank Al-Maghrib pour la journée du mercredi 16 décembre L’article Devises-Dirham: les cours de change de ce mercredi 16 décembre est apparu en premier sur LeSiteinfo.com .",
+      "published_at": "2026-12-16T09:10:51Z",
+      "source": "Le Site Info",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr",
+      "image": "https://www.lesiteinfo.com/wp-content/uploads/2025/09/change-660x330.jpg"
+    },
+    {
+      "title": "وجبة من لحوم أفراس النهر تتحول إلى مأساة",
+      "link": "https://www.hespress.com/%d9%88%d8%ac%d8%a8%d8%a9-%d9%85%d9%86-%d9%84%d8%ad%d9%88%d9%85-%d8%a3%d9%81%d8%b1%d8%a7%d8%b3-%d8%a7%d9%84%d9%86%d9%87%d8%b1-%d8%aa%d8%aa%d8%ad%d9%88%d9%84-%d8%a5%d9%84%d9%89-%d9%85%d8%a3%d8%b3%d8%a7-1856579.html",
+      "summary": "لقي خمسة أشخاص مصرعهم ونُقل 23 آخرون إلى المستشفى، إثر تناولهم لحوم أفراس نهر مصابة بالجمرة الخبيثة في مقاطعة كيليفي الساحلية بكينيا، وفق ما أفاد به مسؤول صحي محلي. ويخضع 156 شخصا آخرين من سكان القرى المجاورة لنهر ساباكي للمراقبة الطبية، بعدما أفادت تقارير بظهور أعراض المرض عليهم، فيما يُعتقد أن أكثر من ألف شخص […] The post وجبة من لحوم أفراس النهر تتحول إلى مأساة appeared first on Hespress…",
+      "published_at": "2026-12-16T09:05:19Z",
+      "source": "Hespress",
+      "city_id": "national",
+      "topic": "society",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/hippopotamus.jpg"
+    },
+    {
+      "title": "Opération Marhaba : vers de nouvelles liaisons maritimes avec l’Europe",
+      "link": "https://aujourdhui.ma/societe/operation-marhaba-vers-de-nouvelles-liaisons-maritimes-avec-leurope",
+      "summary": "Catalogne, Marseille, Gênes, les autorités miseront sur les long-courriers pour décongestionner l’Andalousie Transit: A plusieurs mois de l’opération de transit des Marocains résidant à l’étranger organisée annuellement durant la saison estivale de nouvelles lignes sont à l’étude. Premières indiscrétions. C’est la plus grande opération de transit au monde. L’opération Marhaba entre le Vieux…",
+      "published_at": "2026-12-16T09:00:58Z",
+      "source": "Aujourd'hui le Maroc",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr",
+      "image": "https://aujourdhui.ma/wp-content/uploads/2026/12/Operation-Marhaba-1.jpg"
+    },
+    {
+      "title": "نظام الصرف.. بنك المغرب يؤجل الانتقال إلى استهداف التضخم إلى يناير 2028",
+      "link": "https://le12.ma/%d9%86%d8%b8%d8%a7%d9%85-%d8%a7%d9%84%d8%b5%d8%b1%d9%81-%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%a4%d8%ac%d9%84-%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d9%84-%d8%a5%d9%84/",
+      "summary": "أعلن والي بنك المغرب، عبد اللطيف الجواهري، الثلاثاء بالرباط، عن قرار البنك المركزي تأجيل تفعيل آلية استهداف التضخم إلى يناير 2028، بعدما كانت مرتقبة في البداية خلال الشهر المقبل. وأوضح الجواهري، خلال ندوة صحافية عقدت عقب الاجتماع الفصلي الرابع والأخير لمجلس بنك المغرب برسم سنة 2026، أن هذا القرار يأتي في سياق يتسم بمستوى مرتفع […]",
+      "published_at": "2026-12-16T09:00:26Z",
+      "source": "Le12",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "ar"
+    },
+    {
+      "title": "الرباط تعيد توزيع الأوراق الدبلوماسية بسفراء جدد في \"عواصم استراتيجية\"",
+      "link": "https://www.hespress.com/%d8%a7%d9%84%d8%b1%d8%a8%d8%a7%d8%b7-%d8%aa%d8%b9%d9%8a%d8%af-%d8%aa%d9%88%d8%b2%d9%8a%d8%b9-%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d8%af%d8%a8%d9%84%d9%88%d9%85%d8%a7%d8%b3%d9%8a-1856122.html",
+      "summary": "أقر الملك محمد السادس، خلال المجلس الوزاري المنعقد أمس الاثنين بالقصر الملكي بالرباط، تعيينات دبلوماسية جديدة شملت 17 منصبا؛ من بينها 16 سفارة تضاف إلى مهمة التمثيل الدائم للمملكة لدى الاتحاد الإفريقي، مع إسناد سبعة من هذه المناصب إلى نساء بما يمثل نحو 41 في المائة من مجموع التعيينات. الحركة الجديدة تهمّ إعادة توزيع التمثيل […] The post الرباط تعيد توزيع الأوراق الدبلوماسية بسفراء جدد في \"عواصم…",
+      "published_at": "2026-12-16T09:00:07Z",
+      "source": "Hespress",
+      "city_id": "rabat",
+      "topic": "politics",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/majeste-le-roi.jpg"
+    },
+    {
+      "title": "Météo Maroc: temps froid et nuageux ce mercredi",
+      "link": "https://www.lesiteinfo.com/maroc/689029-meteo-maroc-temps-froid-et-nuageux-ce-mercredi.html",
+      "summary": "Voici les prévisions météorologiques établies par la Direction générale de la météorologie pour le mercredi 16 décembre 2026 L’article Météo Maroc: temps froid et nuageux ce mercredi est apparu en premier sur LeSiteinfo.com .",
+      "published_at": "2026-12-16T09:00:00Z",
+      "source": "Le Site Info",
+      "city_id": "national",
+      "topic": "weather",
+      "lang": "fr",
+      "image": "https://www.lesiteinfo.com/wp-content/uploads/2026/11/Meteo-Maroc-660x330.jpg"
+    },
+    {
+      "title": "Au Maroc, des automobilistes pourront effacer des années de vignettes impayées en conservant leur voiture",
+      "link": "https://www.bladi.net/maroc-automobilistes-pourront-effacer-annees-vignettes-impayees,125610.html",
+      "summary": "Les propriétaires de voitures de plus de dix ans pourront bénéficier en 2027 d'un effacement de leurs vignettes impayées jusqu'à fin 2025, sans avoir à retirer leur véhicule de la circulation.",
+      "published_at": "2026-12-16T09:00:00Z",
+      "source": "Bladi.net",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr",
+      "image": "https://www.bladi.net/img/logo/automobilistes-vignettes-impayees-maroc.webp"
+    },
+    {
+      "title": "أسعار العملات الأجنبية بالمغرب اليوم الأربعاء 16 دجنبر 2026.. الدولار يواصل الصعود والفرنك السويسري يتراجع",
+      "link": "https://agadir24.info/%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%a3%d8%ac%d9%86%d8%a8%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d9%8a%d9%88%d9%85-2.html",
+      "summary": "سجلت أسعار صرف العملات الأجنبية مقابل الدرهم المغربي، اليوم الأربعاء 16 دجنبر 2026، تحركات متباينة، اتسمت باستمرار ارتفاع الدولار الأمريكي والعملات الخليجية، مقابل تراجع اليورو والجنيه الإسترليني والفرنك السويسري والدولار الكندي والين الياباني. وحسب جدول أسعار صرف الأوراق البنكية الأجنبية لبنك المغرب، بلغ سعر شراء اليورو من الزبناء 9.91230 دراهم، مقابل 11.5197 درهماً للبيع، فيما [...]",
+      "published_at": "2026-12-16T08:56:23Z",
+      "source": "Agadir24",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "ar"
+    },
+    {
+      "title": "حزب \"الكتاب\" يتفاعل مع التنبيه الملكي",
+      "link": "https://www.hespress.com/%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%8a%d8%aa%d9%81%d8%a7%d8%b9%d9%84-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d9%86%d8%a8%d9%8a%d9%87-%d8%a7%d9%84%d9%85%d9%84%d9%83%d9%8a-1856549.html",
+      "summary": "دعا حزب التقدم والاشتراكية إلى إحداث “رجّة إصلاحية سريعة وناجعة” في المنظومة الصحية الوطنية، على إثر التنبيه الملكي بشأن الأوضاع المزرية لقطاع الصحة، بشقيه العمومي والخاص، بما يضمن الولوج العادل والمتكافئ للمواطنات والمواطنين إلى الحق في العلاج. وأشاد المكتب السياسي لحزب “الكتاب”، في بلاغ صادر عقب اجتماعه أمس الثلاثاء، بمخرجات المجلس الوزاري الأخير، الذي ترأسه […] The post حزب \"الكتاب\" يتفاعل مع…",
+      "published_at": "2026-12-16T08:43:04Z",
+      "source": "Hespress",
+      "city_id": "national",
+      "topic": "politics",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/PPS-BP.jpeg"
+    },
+    {
+      "title": "لاعب كرة القدم المحلي",
+      "link": "https://www.hespress.com/%d9%84%d8%a7%d8%b9%d8%a8-%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d8%af%d9%85-%d8%a7%d9%84%d9%85%d8%ad%d9%84%d9%8a-1856127.html",
+      "summary": "The post لاعب كرة القدم المحلي appeared first on Hespress - هسبريس جريدة إلكترونية مغربية .",
+      "published_at": "2026-12-16T08:36:51Z",
+      "source": "Hespress",
+      "city_id": "national",
+      "topic": "sports",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/Le-joueur-local.jpg"
+    },
+    {
+      "title": "51 مليون مسافر اختاروا القطار في تنقلاتهم حتى متم نونبر 2026",
+      "link": "https://le12.ma/51-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d9%85%d8%b3%d8%a7%d9%81%d8%b1-%d8%a7%d8%ae%d8%aa%d8%a7%d8%b1%d9%88%d8%a7-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b1-%d9%81%d9%8a-%d8%aa%d9%86%d9%82%d9%84%d8%a7%d8%aa%d9%87/",
+      "summary": "أعلن المكتب الوطني للسكك الحديدية عن نقل 51 مليون مسافر خلال الأحد عشر شهرا الأولى من سنة 2026، وهو نشاط يرتقب أن يبلغ 56,3 مليون مسافر عند متم هذه السنة. وأفاد المكتب الوطني للسكك الحديدية، في بلاغ أصدره عقب انعقاد مجلسه الإداري اجتماعه الثلاثاء بالرباط برئاسة وزير النقل واللوجيستيك، عبد الصمد قيوح، بأنه ” إلى […]",
+      "published_at": "2026-12-16T08:30:04Z",
+      "source": "Le12",
+      "city_id": "rabat",
+      "topic": "society",
+      "lang": "ar"
+    },
+    {
+      "title": "Industrie : Seuls 12 % des déchets produits au Maroc sont valorisés",
+      "link": "https://fr.hespress.com/500545-industrie-seuls-12-des-dechets-produits-au-maroc-sont-valorises.html",
+      "summary": "La transition vers une industrie plus sobre en ressources se heurte encore à un obstacle majeur au Maroc : la faible valorisation des déchets. Alors que l’économie nationale produit chaque année près de 27 millions de tonnes de déchets, les mécanismes de recyclage et de réutilisation restent limités. Le taux moyen de valorisation ne dépasse […] The post Industrie : Seuls 12 % des déchets produits…",
+      "published_at": "2026-12-16T08:21:52Z",
+      "source": "Hespress FR",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "fr",
+      "image": "https://f2.hespress.com/wp-content/uploads/2026/01/dechet-menagers-tri.jpg"
+    },
+    {
+      "title": "أبرز عناوين الصحف الوطنية الصادرة اليوم الأربعاء 16 دجنبر 2026",
+      "link": "https://agadir24.info/%d8%a3%d8%a8%d8%b1%d8%b2-%d8%b9%d9%86%d8%a7%d9%88%d9%8a%d9%86-%d8%a7%d9%84%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d8%b5%d8%a7%d8%af%d8%b1%d8%a9-%d8%a7%d9%84-124.html",
+      "summary": "في ما يلي عرض لأبرز عناوين الصحف الوطنية الصادرة اليوم الأربعاء: سعر الفائدة الرئيسي.. بنك المغرب يراهن على الحذر (ليكونوميست) كان قرار بنك المغرب متوقعا على نطاق واسع من قبل السوق، إذ قرر البنك الإبقاء على سعر الفائدة الرئيسي دون تغيير، مستقرا عند 2,25 في المائة، وهو المستوى المعتمد منذ مارس 2025. وخلال اجتماعه المنعقد [...]",
+      "published_at": "2026-12-16T08:15:50Z",
+      "source": "Agadir24",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "ar"
+    },
+    {
+      "title": "تسوية استثنائية تنتظر محلات تجارية",
+      "link": "https://www.hespress.com/%d8%aa%d8%b3%d9%88%d9%8a%d8%a9-%d8%a7%d8%b3%d8%aa%d8%ab%d9%86%d8%a7%d8%a6%d9%8a%d8%a9-%d8%aa%d9%86%d8%aa%d8%b8%d8%b1-%d9%85%d8%ad%d9%84%d8%a7%d8%aa-%d8%aa%d8%ac%d8%a7%d8%b1%d9%8a%d8%a9-1856349.html",
+      "summary": "كشف وزير الداخلية، عبد الوافي لفتيت، عن شروع مصالح وزارته في اتخاذ الإجراءات اللازمة لتفعيل “مسطرة استثنائية وآلية مبسطة” تهدف إلى تسوية الوضعية الإدارية للمحلات التجارية والحرفية والصناعية “غير المنظمة”، وذلك عبر إحداث نافذة رقمية مؤقتة على منصة “رخص”. وأوضح لفتيت، في جواب كتابي عن سؤال للنائب البرلماني رشيد اجكيني، أن هذه الإجراءات تأتي في […] The post تسوية استثنائية تنتظر محلات تجارية…",
+      "published_at": "2026-12-16T08:10:23Z",
+      "source": "Hespress",
+      "city_id": "national",
+      "topic": "politics",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2022/05/commercant.jpeg"
+    },
+    {
+      "title": "Commerce extérieur : Hejira annonce le cap sur la production nationale et les exportations à forte valeur ajoutée",
+      "link": "https://fr.hespress.com/500571-commerce-exterieur-hejira-annonce-le-cap-sur-la-production-nationale-et-les-exportations-a-forte-valeur-ajoutee.html",
+      "summary": "En séance de questions orales devant la Chambre des Conseillers, Omar Hejira, ministre délégué chargé du Commerce extérieur, a détaillé des orientations envisagées par le gouvernement pour produire davantage que la consommation. L’objectif serait de faire du Maroc un pays qui exporte des produits à plus forte valeur ajoutée, plutôt que de dépendre excessivement des […] The post Commerce extérieur…",
+      "published_at": "2026-12-16T08:03:55Z",
+      "source": "Hespress FR",
+      "city_id": "national",
+      "topic": "politics",
+      "lang": "fr",
+      "image": "https://f2.hespress.com/wp-content/uploads/2025/11/Omar-Hejira.jpeg"
+    },
+    {
+      "title": "بورصة البيضاء تحت ضغط التصحيح .. تقييمات مرتفعة وسيولة محدودة",
+      "link": "https://www.hespress.com/%d8%a8%d9%88%d8%b1%d8%b5%d8%a9-%d8%a7%d9%84%d8%a8%d9%8a%d8%b6%d8%a7%d8%a1-%d8%aa%d8%ad%d8%aa-%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d8%aa%d8%b5%d8%ad%d9%8a%d8%ad-%d8%aa%d9%82%d9%8a%d9%8a%d9%85%d8%a7%d8%aa-1855759.html",
+      "summary": "تطرح التحولات التي تشهدها بورصة الدار البيضاء على مستوى تدفقات السيولة وإعادة توزيع استثمارات الفاعلين المؤسساتيين تحديات متزايدة أمام المستثمرين الأفراد، في ظل اتساع الفجوة بين التقييمات السوقية لعدد من الشركات المدرجة ومؤشراتها المالية الفعلية، وتصاعد تأثير الرهانات الاستباقية على نتائجها المستقبلية في تحديد أسعار أسهمها، بما يعزز مخاطر تشكل فقاعات سعرية ظرفية، خصوصا في […] The post بورصة…",
+      "published_at": "2026-12-16T08:00:23Z",
+      "source": "Hespress",
+      "city_id": "casablanca",
+      "topic": "economy",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2025/08/bourse-casablanca-5.jpg"
+    },
+    {
+      "title": "Cet enfant de Rabat fait désormais partie de ceux qui choisissent les prix Nobel de médecine",
+      "link": "https://www.bladi.net/enfant-rabat-desormais-partie-ceux-choisissent-prix-nobel-medecine,125615.html",
+      "summary": "Depuis 2016, le Marocain Abdeljabbar El Manira siège parmi les 50 professeurs qui décernent le prix Nobel de médecine. Le 10 décembre dernier, à Stockholm, c'est lui qui a présenté les trois lauréats devant le roi de Suède.",
+      "published_at": "2026-12-16T08:00:00Z",
+      "source": "Bladi.net",
+      "city_id": "rabat",
+      "topic": "economy",
+      "lang": "fr",
+      "image": "https://www.bladi.net/img/logo/abdeljabbar-el-manira-prix-nobel-medecine.webp"
+    },
+    {
+      "title": "توقعات أحوال الطقس لليوم الأربعاء 16 دجنبر 2026",
+      "link": "https://agadir24.info/%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa-%d8%a3%d8%ad%d9%88%d8%a7%d9%84-%d8%a7%d9%84%d8%b7%d9%82%d8%b3-%d9%84%d9%84%d9%8a%d9%88%d9%85-%d8%a7%d9%84%d8%a3%d8%b1%d8%a8%d8%b9%d8%a7%d8%a1-16-%d8%af%d8%ac%d9%86.html",
+      "summary": "تتوقع المديرية العامة للأرصاد الجوية، بالنسبة لليوم الأربعاء، أن تتميز الحالة الجوية عامة، بطقس بارد نسبيا فوق مرتفعات الأطلس، والريف، والهضاب العليا، والجنوب-الشرقي للبلاد، مع تكون صقيع أو ما يسمى بالجريحة محليا. ويرتقب تشكل سحب منخفضة، خلال الصباح والليل، مصحوبة بكتل ضبابية أو بأمطار جد خفيفة محليا بكل من سواحل البحر الأبيض المتوسط، وشمال المنطقة [...]",
+      "published_at": "2026-12-16T07:57:28Z",
+      "source": "Agadir24",
+      "city_id": "national",
+      "topic": "weather",
+      "lang": "ar"
+    },
+    {
+      "title": "الجواهري يدعو القطاع البنكي إلى تسريع الرقمنة",
+      "link": "https://le12.ma/%d8%a7%d9%84%d8%ac%d9%88%d8%a7%d9%87%d8%b1%d9%8a-%d9%8a%d8%af%d8%b9%d9%88-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%a8%d9%86%d9%83%d9%8a-%d8%a5%d9%84%d9%89-%d8%aa%d8%b3%d8%b1%d9%8a%d8%b9/",
+      "summary": "دعا والي بنك المغرب، عبد اللطيف الجواهري،الثلاثاء بالرباط، البنوك المغربية إلى الانخراط بشكل أكبر في دينامية التحول الرقمي والتطور نحو نماذج البنوك الرقمية، من أجل تقديم حلول رقمية تسهل العمليات والولوج إلى الخدمات المالية، مع ضمان السرعة والموثوقية. وأفاد الجواهري، خلال ندوة صحافية عقدت عقب الاجتماع الفصلي الرابع والأخير لمجلس بنك المغرب برسم سنة 2026، […]",
+      "published_at": "2026-12-16T07:45:58Z",
+      "source": "Le12",
+      "city_id": "national",
+      "topic": "technology",
+      "lang": "ar"
+    },
+    {
+      "title": "Les températures attendues ce mercredi 16 décembre 2026",
+      "link": "https://fr.hespress.com/500590-les-temperatures-attendues-ce-mercredi-16-decembre-2026.html",
+      "summary": "Voici les températures minimales et maximales prévues par la Direction générale de la météorologie pour le mercredi 16 décembre 2026 Min Max – Oujda 04 20 – Bouarfa 02 14 – Al Hoceïma 07 16 – Tétouan 07 17 – Sebta 12 17 – Mellilia 10 18 – Tanger 11 19 – Kénitra 06 21 […] The post Les températures attendues ce mercredi 16 décembre 2026 appeared first on Hespress Français - Actualités du Maroc .",
+      "published_at": "2026-12-16T07:27:46Z",
+      "source": "Hespress FR",
+      "city_id": "tangier",
+      "topic": "general",
+      "lang": "fr",
+      "image": "https://f2.hespress.com/wp-content/uploads/2026/11/TEMPERATURES.jpg"
+    },
+    {
+      "title": "استمرار الأجواء الباردة مع تكون صقيع في عدد من مناطق المملكة",
+      "link": "https://le12.ma/%d8%a7%d8%b3%d8%aa%d9%85%d8%b1%d8%a7%d8%b1-%d8%a7%d9%84%d8%a3%d8%ac%d9%88%d8%a7%d8%a1-%d8%a7%d9%84%d8%a8%d8%a7%d8%b1%d8%af%d8%a9-%d9%85%d8%b9-%d8%aa%d9%83%d9%88%d9%86-%d8%b5%d9%82%d9%8a%d8%b9-%d9%81/",
+      "summary": "تتوقع المديرية العامة للأرصاد الجوية، بالنسبة لليوم الأربعاء، أن تتميز الحالة الجوية عامة، بطقس بارد نسبيا فوق مرتفعات الأطلس، والريف، والهضاب العليا، والجنوب-الشرقي للبلاد، مع تكون صقيع أو ما يسمى بالجريحة محليا. ويرتقب تشكل سحب منخفضة، خلال الصباح والليل، مصحوبة بكتل ضبابية أو بأمطار جد خفيفة محليا بكل من سواحل البحر الأبيض المتوسط، وشمال المنطقة […]",
+      "published_at": "2026-12-16T07:26:09Z",
+      "source": "Le12",
+      "city_id": "national",
+      "topic": "weather",
+      "lang": "ar"
+    },
+    {
+      "title": "توقعات طقس اليوم الأربعاء بالمغرب",
+      "link": "https://www.hespress.com/%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa-%d8%b7%d9%82%d8%b3-%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d8%a7%d9%84%d8%a3%d8%b1%d8%a8%d8%b9%d8%a7%d8%a1-%d8%a8%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-110-1856548.html",
+      "summary": "تتوقع المديرية العامة للأرصاد الجوية، بالنسبة لليوم الأربعاء، أن تتميز الحالة الجوية عامة، بطقس بارد نسبيا فوق مرتفعات الأطلس، والريف، والهضاب العليا، والجنوب-الشرقي للبلاد، مع تكون صقيع أو ما يسمى بالجريحة محليا. ويرتقب تشكل سحب منخفضة، خلال الصباح والليل، مصحوبة بكتل ضبابية أو بأمطار جد خفيفة محليا بكل من سواحل البحر الأبيض المتوسط، وشمال المنطقة […] The post توقعات طقس اليوم الأربعاء بالمغرب…",
+      "published_at": "2026-12-16T07:12:13Z",
+      "source": "Hespress",
+      "city_id": "national",
+      "topic": "weather",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2025/07/neige-froid-rural-7.jpg"
+    },
+    {
+      "title": "العلوي: \"أفريكا بلانكا\" ينتصر لقضية إنسانية.. والتوزيع يخنق السينما المغربية",
+      "link": "https://www.hespress.com/%d8%a7%d9%84%d8%b9%d9%84%d9%88%d9%8a-%d8%a3%d9%81%d8%b1%d9%8a%d9%83%d8%a7-%d8%a8%d9%84%d8%a7%d9%86%d9%83%d8%a7-%d9%8a%d9%86%d8%aa%d8%b5%d8%b1-%d9%84%d9%82%d8%b6%d9%8a%d8%a9-%d8%a5%d9%86%d8%b3-1856484.html",
+      "summary": "قال المخرج السينمائي المغربي عز العرب العلوي إن النجاح الذي حققه فيلم “أفريكا بلانكا: لون المنفى” يرتبط، في المقام الأول، بالقضية التي يحملها، بوصفها من القضايا التي ظلت مهمشة إلى حدود الآن، في ظل محدودية وصول معاناة المصابين بالمهق في أفريقيا إلى التداول العمومي لدى الرأي العام. وأوضح العلوي، في حديث لهسبريس على هامش المهرجان […] The post العلوي: \"أفريكا بلانكا\" ينتصر لقضية إنسانية.. والتوزيع…",
+      "published_at": "2026-12-16T07:00:39Z",
+      "source": "Hespress",
+      "city_id": "national",
+      "topic": "culture",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/Azlarabe-Alaoui.jpeg"
+    },
+    {
+      "title": "Au Maroc, voici combien vous économiserez réellement sur vos impôts dès janvier",
+      "link": "https://www.bladi.net/maroc-voici-combien-economiserez-reellement-impots-janvier,125614.html",
+      "summary": "Avec un salaire brut de 8 000 dirhams par mois, un salarié du privé pourra économiser près de 277 dirhams dès janvier 2027. À 10 000 dirhams, le gain atteindra 443 dirhams. Bladi.net a calculé les effets de la réforme fiscale sur sept niveaux de salaire.",
+      "published_at": "2026-12-16T07:00:00Z",
+      "source": "Bladi.net",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr",
+      "image": "https://www.bladi.net/img/logo/impots-salaires-maroc.webp"
+    },
     {
       "title": "« Je soulageais les pieds de ma maman à l’hôpital » : Carole change de vie pour prendre soin des autres et se spécialise dans le cancer",
       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQbkVwamRMRFNWRS1rRmR4M0xEOHpfYnQ2Z1g2U1BtVTBmeEhyb2RzU1lEMTJsdGNPcTJmVGpNTW0wODRLaUhFbEd5Nmt3MkpxQktWN2tvcXpfMmtnUjg4YmsxZ2tGSHpzS1doZjVOZ2lrdHBRNjVNeW1YWjAtTFV1MUFMUzVCNUVNWmF5ZTJkLUR4U3BnNHIwMndkSDEycjZmUGR6V1k1Wmk4V3YyTlgyaTU5ZHU3b19zcmdWYXRHMUdMbkUxZlZNUmZLTWVMSWtfalVFNkJhVkZNQ0JoZ3JDOFJSYlczdm5BcnlhQjB1Zlh6dnV1VVk4bTNlUW9Ed2lZcDd4bThZQkd6MEZoM195SE90bHJncERWS3lyQi12QTRpMWdobUxtYnlR?oc=5",
@@ -3695,7 +4381,7 @@
     {
       "title": "Dakhla : Réunion du Comité de suivi du développement de data centers",
       "link": "https://www.lavieeco.com/au-royaume/dakhla-reunion-du-comite-de-suivi-du-developpement-de-data-centers/",
-      "summary": "Dakhla abrite le développement d'un campus de Data Centers verts d'une capacité cible de 500 MW, un projet au service de la souveraineté numérique du Royaume et du développement de la région Dakhla-Oued Ed-Dahab. L’article Dakhla : Réunion du Comité de suivi du développement de data centers est apparu en premier sur La Vie éco .",
+      "summary": "Dakhla abrite le développement d'un campus de Data Centers verts d'une capacité cible de 500 MW, un projet au service de la souveraineté numérique du Royaume et du développement de la région Dakhla-Oued Eddahab. L’article Dakhla : Réunion du Comité de suivi du développement de data centers est apparu en premier sur La Vie éco .",
       "published_at": "2026-12-15T21:50:46Z",
       "source": "La Vie éco",
       "city_id": "dakhla",
@@ -20174,16 +20860,6 @@
       "lang": "ar"
     },
     {
-      "title": "وفرت 29 مليار دولار للبرازيليين.. امرأة واحدة نافست مصانع الأسمدة بالبكتيريا",
-      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPbldfNUdNajJYcTZoSmRfTk9PaC0tWG1LYnN3NnpiS2pJLUs5dmNPYXlJQTBiVHdNS2xUMTRUZFZuUW53Tzc4S3IyOW9yWWpXR1NMM0Jnb3RWWVc2YjB4Q2ZzX2hhMHJDd3A2a1U5Y2VZSWhWVlVTZmZXdVlpaFBJaXpkYWdGbHZ1bUk1S3l0S3lXcXBlcUZPWngzZ0V2NUNNLUZWLXJxX19qSW5yc2hCcGtDVGtOd3p3OXVrRUljZjZfQTNHbVhHeDZkRFpUQVVTVk1KUTQwck8xVXkzYnBCdGQ4aHBlcTBtOGFEMTI2S1pMSlFNQkc4VXJHa2VjQnFhUVZxcXFJSTVLNVZ2TXNqRDBod2o4VnNUNDcwZTZkTlJENFAwVjlydG9UNjBZVkdCQTVEb0NWYWN3WHRvS0dIeUxPM2RZMUNqWnNvNGNBZUI2dw?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T07:04:00Z",
-      "source": "الجزيرة نت",
-      "city_id": "national",
-      "topic": "technology",
-      "lang": "ar"
-    },
-    {
       "title": "إطلاق فرقة جديدة لشرطة النجدة «UMPS» بولاية أمن أكادير ابتداء من الثلاثاء – اليوم 24",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xTWZXMEZwLWpmdmZxRXNDM0lSY3hoOGU2RTI1OWlrcHA0UkJiWGZ2RmpEN1ZNQUdGVWRXdFo1LTRVN2UyRVRCRlVB?oc=5",
       "summary": "",
@@ -20202,56 +20878,6 @@
       "city_id": "sale",
       "topic": "general",
       "lang": "ar"
-    },
-    {
-      "title": "Le FMI octroie un financement de 1,43 milliard de dollars à la Zambie",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS0E1dFBpWDFxMEYwbEZ3ZXRKcVl1YXRqZ1pXNGJIMVBQQ1dJZlZQOGx4dXJUaGd1LVUyeFJ4STZwYTMyWVFmOWg1M2kySHgwNll4S1YxSXZzaWVWZWhDNjNFa3lOMVFRem9wZTUzMmR3cUJoTjB5dGVtVmFpOHpuVHA0MXdxMjRHTkttWDE0cFFYcVhENU9WekVoRDR5X25UcHR0dnZXUzI5czFMV1ByUnlDTGRTeGxockUydE5mWVdHc2FQQ1RkaWdB?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T07:03:00Z",
-      "source": "Le360 Afrique",
-      "city_id": "national",
-      "topic": "economy",
-      "lang": "fr"
-    },
-    {
-      "title": "في نهاية ولايته.. أميركا توجه انتقادا أخيرا إلى غوتيريش",
-      "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNNm1wNDRxdTN0OTVBMTBTT08wQnhDN1h6NGVoTTBSUXhTa0NEbXYzdnNHeEQwbTFHa3RTUUlFVExPQVQyTTFYUE5yQ1YzWjRBTlpzRHpvaDByRWJXanJQNnJ4NmYyMzdRMGNIR19halFkS0kxMDVlNV82V21tYW1IdDVlbG1KbFNabGh2bXptN2VDbnFtSGZJaWc1aVJaOW44NEhuUjBqbjZsTS1mQ3Z3MkY1MjN5QWk3VGk0OFRrSGE3LURzRkMxYWlmR3VYREp2QWpJc0IydnQtNFJTWGlmTm5aRDVKaDFYYTd0U3ZObTMzRmlRWTlqeVBzeE8wMnpjTmpOeTZob1BvZkFFakhFM2RIc3dXb0FvQksxemlfcldsbXpoQzBsR080WEt5VUlKR050R2pwNFhidkZveGN2by0teElHRi1IcTZ3TDQ5b2RFRjIzVTgwMUFhaXFULW40c2pBaWYxTklOLU5tdlZvQ21PaDRFTW1WZjBOcnVjTUswY2ZMOUNUcHZoLURDUWlTQXRMMGV1RTk1eHFReTNv0gGkA0FVX3lxTE9WLVg5dUhyNFdNNHNpV2pZRGoydEVoOW1oZEJTLU40M0FHSUpqM05iN3hpb3ZPdWNmN0FSOGotYlRJeEdhcjV1YkY5TG1pb1I5NDU0YlJKTFV6bUVLTWd5WVJkdkJQdkFQMkRDdk1xRkxLNlZBZk1TdEMxN0lTcURadVpsVDBYTEwxck42Rm1ET3k2N0JiYnNISENDWFcyT0JNUW4zMVZWdW1BdWpDTGdlWWdRX29KYnJQV3JyYzctUlR1aXE1SWlmMzVVQV84a0VUX09kcjM3d1BUeWVLX3otWHFvM2pHLTFRRGdvaEFPZ0N1ejR2MndPcUtXY3gxYnA3cVdjbEl4MXFhS0tvNVZTZVAtWUw4MWp5MzliaGhkbkNlaDNXTmsxX3VZVHRGOVRVX3hxcUhqN2k1YmI4SFRDNFQ4VF9kOG0wcEtpaWczb0c4UFp5TzBQcUpvX0JQZENYbm9Dd3BocDZHVWhZWHJrUmFRMTBtb09BM3F2WFJmcElubERTb0VCODVMVjRmQkY1YVNqQm56dEFCZ3RkUXNxZ1Rlcg?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T07:02:42Z",
-      "source": "سكاي نيوز عربية",
-      "city_id": "national",
-      "topic": "general",
-      "lang": "ar"
-    },
-    {
-      "title": "Vincent Bolloré campe sur ses positions de patron « pas informé » au cours de son procès pour « corruption »",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOLUVfM0JkdWZfWnJIUjNHdFRZUE9uUWZRUC11OEpoM1dyaFhOQVpQbWtYREZyS1BRb2xvOXVqNW50SEJZREVYay03T19oVFozR1J5N0RxdXQ1NjRQY0RkdjZGdHRNWHZmYV92TGx5M0pSS1NPLWZOcFBZdl9oTjhRbUFLdTgydDBWcDd4ZlJUOU05NFk0UjdBRXAxQmhpRzN4MFlnR3lSSVF0Yk9UdzVLOWR3RkVfU2VCY1V6ZEo2ekpic0o0MXpPaDZMNjA4R0llTHlBeHlTT2pZdHFPazYwRElOa1cyVmIyY0k4cVJtaw?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T07:02:29Z",
-      "source": "Le Monde.fr",
-      "city_id": "national",
-      "topic": "general",
-      "lang": "fr"
-    },
-    {
-      "title": "Triple épidémie pour les fêtes, tirs en plein Paris et fin de la 2G",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSFJoQzctUFRxWGtVNTk1STdzOXY5RUNlYnVvdnkyTTF6aXV5TGFKMHI0ajg2Rk1RVV95U0ViZExwa1pHT1djeGN1NnNtOUVNZGxfODhzc2dKT0x2VnN6WWRHNXhSbTVuMlVVTXpKN2Zxb29iQ2k1bVFhTWQyNXlWSTBDQTl0UGpGbVE5bElWeGctdlh0eUoxR2U2RDZoYWcyelZCbE5nanJ1TGtyX3pwSGlOOHRCcERfTUN2S293aEIzbG8?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T07:02:00Z",
-      "source": "20 Minutes",
-      "city_id": "national",
-      "topic": "society",
-      "lang": "fr"
-    },
-    {
-      "title": "NVIDIA and Google code now points to the next Shield TV with 4GB RAM and Dolby Vision",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOTQ3aXRpSFdvd2QwWXgzeUYtcURkNUFhWW1UTlBiTTNjcUJIaUxWWWJEbW15VzNWOUlEblVUNjJzcG9TN0pEU2VXOGp1S1p4RnBwRUlLZEVyc2NXZDhOdnlzbjloSUxiYnRzLVd3amZtWkZuMURPSC1OOW8zcl9TczFSTUFxZ2ZwT0NVMW5wTlE?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T07:02:00Z",
-      "source": "Android Authority",
-      "city_id": "national",
-      "topic": "technology",
-      "lang": "en"
     },
     {
       "title": "فاس: احتفاء بثلاثة عقود من الفن السابع في مهرجان \"سينما المدينة\" | Page 2 | MAP",
@@ -20274,68 +20900,6 @@
       "lang": "ar"
     },
     {
-      "title": "كوثر براني تكشف المستور .. الوجه الآخر للشهرة وهوس المظاهر و\"البوز\"",
-      "link": "https://www.hespress.com/%d9%83%d9%88%d8%ab%d8%b1-%d8%a8%d8%b1%d8%a7%d9%86%d9%8a-%d8%aa%d9%83%d8%b4%d9%81-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%88%d8%b1-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d8%a7%d9%84%d8%a2%d8%ae%d8%b1-%d9%84-1855840.html",
-      "summary": "كشفت الفنانة المغربية كوثر براني عن الوجه الآخر للشهرة وما يرافقها من ضغوط نفسية واجتماعية، متحدثة بصراحة عن محطات من حياتها الخاصة ومسارها الفني، وعن معاناتها من نوبات الهلع والتوتر المزمن، فضلا عن التحديات التي تواجهها في التوفيق بين الأمومة والتزاماتها المهنية. ولم تتردد براني، خلال حلولها ضيفة على برنامج “حكايات ما تقالتش”، الذي تقدمه […] The post كوثر براني تكشف المستور .. الوجه الآخر للشهرة…",
-      "published_at": "2026-12-15T07:00:58Z",
-      "source": "Hespress",
-      "city_id": "national",
-      "topic": "culture",
-      "lang": "ar",
-      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/berrani.jpg"
-    },
-    {
-      "title": "Météo: quel temps fera-t-il ce mardi 15 décembre?",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xZWpJN2FoSHBvZFFtNHZDR3ZaS3ZSbmFMdXFJR0dGcm9qR1gtY2FkOHQ5bGZFVzFMQ0xRS0hhY3ZDa3plczl2RjhJRkxRQVFmZGoxaklCaFFiUjJ0d2F2ZWV4TUVuMHkyUWhOZzdHZTNTTnFZV1FtOUxnbkZjQQ?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T07:00:56Z",
-      "source": "H24info",
-      "city_id": "national",
-      "topic": "weather",
-      "lang": "fr"
-    },
-    {
-      "title": "Elle revient d'Italie pour entrer au lycée au Maroc sans savoir ni lire ni écrire en arabe",
-      "link": "https://www.bladi.net/revient-italie-entrer-lycee-maroc-savoir-lire-ecrire-arabe,125585.html",
-      "summary": "Hajar Berachad a grandi en Italie avant de retourner au Maroc pour poursuivre sa scolarité. Confrontée à des difficultés linguistiques dans son propre pays, cette jeune Marocaine de 27 ans étudie aujourd'hui les langues et les littératures étrangères à Vérone.",
-      "published_at": "2026-12-15T07:00:00Z",
-      "source": "Bladi.net",
-      "city_id": "national",
-      "topic": "general",
-      "lang": "fr",
-      "image": "https://www.bladi.net/img/logo/hajar-berachad-italie-maroc-2.webp"
-    },
-    {
-      "title": "Le social media manager : comment Duolingo a-t-il transformé la « mort » de sa mascotte en phénomène viral ?",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUjdYZnJoQzQ0Ym1uMVF5MThTcS1Bd2tpdmN2VGVycnZrUGVSZmlwQ18wUDdKSVZsWFJtcDhVWHV3M0J4QmhhSmhPTUV6Sm9BQmU3MWRZaExNdS1aN0s2d09NdWhtc2R0LXUxb0tPZkpja0tzYlgydmlwaGVzN1BjRzdtekVSZGRnOFFLeW1KeGJzN3NUQzZ0MTJVcTNETEV0NGwzWVdJcjI5WFBkVVcwUWNLN0Q5dG1OSzRIcE5INFRCQ2FnbU1PMzZzNUNOdXdaS1QxVkRlemhpME8tek4xbklCTEtUMEpiZFE?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T07:00:00Z",
-      "source": "Le Figaro Etudiant",
-      "city_id": "national",
-      "topic": "society",
-      "lang": "fr"
-    },
-    {
-      "title": "Ethereum : BitMine achète 7 578 ETH malgré 11 milliards $ de perte latente",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaG5mLXc4ZHFaVFlGa1dyN2FXbkw3WTN2bVJvQjU2dmRDb1MtSEJ3WWtxeXJTS1dsUHlKdGlicExab0licUgwdWRTTUhqd3JVWG42ZmZKbFdpLTZFbzk5M21rT1BGU3hscnFucy1aZVZ3T0ZKX1JNazFldDFVaXpsMGVBNG91Y3Z0dE9paFJJbHJkcnJiT2FYUUR0Y0hNMHE1?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T07:00:00Z",
-      "source": "Cointribune",
-      "city_id": "national",
-      "topic": "technology",
-      "lang": "fr"
-    },
-    {
-      "title": "3 cosmic records to watch from new supermassive black hole pair",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdVRUU2ZMaG5yc1hRNVhvSVJia1JfVkw1d2o5VnNSMHQwWFJicDdkVGpmRUNZV0NFdndfNDFWaFJRUC1valdVM2tQMjhXQTJUaTdKdG5ERmV0N2JXQnFwZXlnaFdSYUlnR0w2R0N4U251QnBLb1BIX3pXbEdVX2h4Rllxai1CbWtYS1ZRTmF4SQ?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T07:00:00Z",
-      "source": "Big Think",
-      "city_id": "national",
-      "topic": "technology",
-      "lang": "en"
-    },
-    {
       "title": "إقليم الرشيدية.. حزمة مشاريع لـ (أندزوا) للحفاظ على الموروث الواحي والنهوض بالتنمية المحلية | Page 2889 | MAP",
       "link": "https://news.google.com/rss/articles/CBMiqwVBVV95cUxPbnczNWt1QWt6bWI0Y29iQTUyMnZELXk2Y1VSUHdaMkhnaV8yUWZ1UzFCUm9Od3NtbUV1SXBZX242ZkRNSGp5WXd6Z0M1ZHJUTF9DNkhHTlFNNmpjV2Q5UnM2SHRtUGREZ3E3ZXV5dXFLRnh6alA2M2VYUWg1dV9ydWUwZnRJNmdVZzU1RjNERWRtRG5kR3VCTzJManRsN2NFaVdKTktZUWlhNEVCV2w0U0tycVdKT0VKeFFqdTF5N0lfbjhmZmgxUFFMMU5Tc1JMRDJkYzJ6YzhFbEhpbi1nNk55UlVGUnZDV0V5eFh2YVBIQVljZXhCZzNaZm96MU5xTEowWGZDb3kyMENTZ1BJTm1QU3N3Tld2SGVSZXluWXRWeWpiYXZCS2FmZHdvcEFrVVlmQ3RkQUhSOWR0OUFfZUtCeEx0QkpXMU0wTTlSUFJwQXRqM2w5NjB3ZEluNGViWnBrYnFLWnpfVHVZVUVrYlNRRWd0bUVzUFR5bjk5Nl94Sy1PeGhOZWExZ091TllhMmo0eXpoc2lWQi1URWlTVWxoVTF6bEhhN2FiN0RYN0xyQ09ncnJXV1A3eFFXZFRwTS13QWhobDBQaWg2UDZocVVscm9wYXhCbDBzUUNQYWJzeVlHemFxWUtwcHpVWTJkTV8xMVMxOWRDa2JpcHgwcnJkX3d2S1hEN1VOMndIQ1ZvT0pMRjdUSE41eG5wenM0MFBWMjd6VEZnNVZjcXZOQ213ZW1YdE1nSUVzalc2THVYdWtOUFd6enZQcFpUZ2VMLUs3Sk4zNldIX2Yta2JiZmk1VDkzLWlKeXFJanFmUFhZNFdVQ0tWcHVZZjU1Zk1rVlp2WGhvTXhLR2ZaTEhIWkQxeDZPZkV6N2tKTm9FTjlUUENJRm5scVRzcw?oc=5",
       "summary": "",
@@ -20346,56 +20910,6 @@
       "lang": "ar"
     },
     {
-      "title": "أطعمة يومية تجعلك أكبر من عمرك الحقيقي.. دراسة علمية تفجر مفاجأة",
-      "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxQNEUtakxfUFlSRDV5UXhtTld2N2NtUVh3bk5XbnFRMFJjdXQxVFgyY2U0NUhDdkRaMlBtZEFwU1hVWFlyU1d4N3Q2RVI5Y1BaNnNkY19RUTJKLUJ5X0ExeWVPTVdKbXBva2QyVGkzWThWUnhQQ3phY2did3QyT0pLRFRUUnZ0UnJqcHRIMXk2THhoYXVGX29IVldBQ21USGtvQW0tWGJoZTN2dFVQS0dFMmo0Z29HbTcyR3NubHhxYlBmTlpvVGF4ckdTdFNQV1ZRNW1zMlNYUFF2ZWkwZlJERnJpTjdSZl9uNGkzUk9JWFAxQS1iY2FJeTRmSHhWMFBrZ2xMcTVndGFGOTlETC00N01JbkpOME5qQjJrN1VVQzh6R1k5bHU4bHg4VklEVlVRam5RTG1mR3BQQUpTUHhDMkxpSjgzSjdvRTV0SmliT19tUGZqOC02R0RxOTJXdDZtNlpXRHdtUXBWdjlOTUJ5RkxZcnBMQWRFTy1WbXNEQjBka3pJZWlmVWNQYlNTc2FLMlZqQmxaeWxQUVVaNC1zUi05QjFJSGxZNm8wMWRmdjBQdXB3enFqUVhNQllxb21PTmZYaXBsdkRpTW9IaUhNYlJVUTdOS2xmMHVOUmZpelRzcnN5cnBabEZwYndZcVN1WlhDRmNfNFBsNnkwZ3d4Q2xkQ0UxUdIBiwRBVV95cUxQbGZLVUxtV0ZiOUw3MzBuLW9ocXg2MjhfbVJNN29DQkUtRkZGUmRRRFllcFJudG1qaVVMcUxjeUNqWmx5VjhQTDdFOHBNWHZBWnRCRVE4Y0RtZ3F2ZUhYczVvOHUxRlZ0WWJBNndUT3VKQkJiYk1ubm9WVUFZSjM4cDZXcVpXeExJVVlMZVJCX1dQYjc1d2czOXZUUkNCamc4aWpvYlVJd2FjZ2U5eXNzSDR2ODV1OU84YlFDUGdkdVczS0ZpcnBsZEFLZFNzVkJ0alpTd3JOSHcxdFJVTVJtQU9JSWJnSVpvWE5UTl95MWRPeFdPMkk2VWpORmlqUGhScF9KMTlGODFUUDZkdGRmM3pzeEdNbk5BUXE4RFQtbjNZX2Q4TnRpVjVFdXdvMVRJaEpPdV91UXJtaF9qN1hYeDN1djRqSlN2SU85Z1E1YVBoZEJhUEVZUEdVQjZPN2FoQ05jTXdOZ0ZVdlNrMUFpX1pNM0JLb21aLXRVdFBoQjlDMHdXY3BZUWU1R2NSZW03SnJ2XzRraXN0YjZHWFYzQ1JLMEdsR290TlVhQ05nbG5kT2FGSjRkaHBpZllRVk1VWmRZSGJpVnVfNnlQV21GSkRpcnl5S2xJbEhONllxX0pDZmtYNElISTMxNC01R1otbnI0QU9oWFVVQ0tOWHpkSEdzSi1SNTUxRm5z?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:56:00Z",
-      "source": "العربية",
-      "city_id": "national",
-      "topic": "technology",
-      "lang": "ar"
-    },
-    {
-      "title": "Spalletti sur la corde à la Juventus, Conte se réchauffe",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa0lvampuMElCTS0wdDh0NFFfbE96OXYzQ1F3N0lZTDVfT01DVFRoaHFKT3RnMWpLbkExSXdtVmdfYjFBTFk5cFc5amVObEhhcTY4SEFSTTlaUlZYUldZeFFOX0VBdWpkaEhwOXNCcndHdVlEaHhTczFvRGFKakgyNFhYUGdFaDlxS21URWFJNkVMZFpfQnZMNkZ1dFNsckhRaFZOcENKTQ?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:55:19Z",
-      "source": "Tu Futbolero",
-      "city_id": "national",
-      "topic": "sports",
-      "lang": "fr"
-    },
-    {
-      "title": "Un étrange trou presque parfait à la surface de Mars intrigue les scientifiques",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb0ItYVVZRFo3V0JsQkFKeHl3ek5sMGlGTWt2T2VIam1SaTlqV0JRSkluN0UwSXFWX0d0S0pYdXJlWXlKRkdoMkszWENqYnRXY0JIeHN3NmdEckRzQmtBdDEyd1l3ZXRJN19lM2JaOUUzdVd1bmx1cXpZVFRYNzhiaHdFWDFIVHVKNnhWQ1lOUEFCMkNxVzZ5b1BZQktqSjJaT19BcGliQk9ySlhreHlaLXBEZjJRbjNfMkxBNE54YzJpcElwMG5GU3pJdS1LUmRzblBvY240OW1Cako5d2ZfQWZFRFo1MTA?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:55:06Z",
-      "source": "Slate.fr",
-      "city_id": "national",
-      "topic": "technology",
-      "lang": "fr"
-    },
-    {
-      "title": "Alzheimer : les indices permettant de prédire l'évolution varient selon le sexe",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU1JKeU8tbkNkd3dhai1pck5URC1vMzNrT01kMnBKQVdldWs3NWViQXhYZUMwMXpDbVdwUmUybGlWb1VNUDljemdxZFNQWFNENmRxVTU0dllPcGdEdEZVRGhQN3VTQTI0TnM0OXg2YnZLSk0xekozcE1FMnZscWNPX2VlSllRT2pBQjF0MDhTS2RSbGF2Y2JTY2RVazNmN2tHYlMtbDJ1ZGNqanNJZFg1blJkQmRrMUc2c3EzM1dtbEs?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:55:00Z",
-      "source": "Pourquoi Docteur",
-      "city_id": "national",
-      "topic": "society",
-      "lang": "fr"
-    },
-    {
-      "title": "Dobbins says Jaguars debut shows he was 'done dirty' by Broncos",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWpCM185MnBwbGJZM0NPUC1uUDBrMFVmQmREMzV6c2hkVlZzaXNpM3RXZjBhQjhLbVpLbDJpQXVGb1ZVZkY1TGJlZjZBcDRaU1laSW5TSDAtdXNyUDE3UHZkUm5kRFFMZkg0ZVdmYWhHSnZINXJubGwxUlBIQlV4NG5aUGtkeFpqYVR0MWdWcjZVVThWTTBlUDYzbHg?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:54:00Z",
-      "source": "ESPN",
-      "city_id": "national",
-      "topic": "sports",
-      "lang": "en"
-    },
-    {
       "title": "Marrakech : voici l’un des meilleurs restaurants de la ville",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNTk3MFMtR3p5TDZJLUJXeWhRX2xWdzNCLWw3dFpVd29hT1ltZm81Q0FZRlRyOXhJYzBwVEcyVW1ZTzBtUUZuVFNBNk5mLTM0TlBsNFI5OVMtc0RNdWh4VWxzUlRnenlsakRFWDdVVU13bHpTLWNqWXZaM1hldzM5dDl6RFU0Y19RalZxS0NzUjF6aXVMeUNiNXNKMzFWQ01idzVRaVBR?oc=5",
       "summary": "",
@@ -20403,26 +20917,6 @@
       "source": "MilK Decoration",
       "city_id": "marrakech",
       "topic": "general",
-      "lang": "fr"
-    },
-    {
-      "title": "« Je viens vraiment par plaisir et avec le sourire » : à 62 ans, Yves Collange donne son sang depuis plus de 40 ans à Trouville-sur-Mer",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNdkdqdU11MlVwTDAyZ0QzNDI2M3R2bjRqZjdqQ256NVFGckNXVU1GbWdmdDBWczk1Q0JtVXNzTVJqZHJUSF9HZE1BV1E2S0pyR1hyRlQyT0cxbzh0RGhYb0tLZmJwRzZsd0pHeEItaHZLay1oXzMtZjdPM1FfRFdWYXRPUVNJR0g0UHdVUUtZUXhsekNNSkhjakNHNGhYX0ZUYm1PdkdHTy1Oc3pWb1VXTDB1MVhHemtzeDduS1R0T0xoWU16TTBBUkFfT1p5QzVsRm1nQ1pDaS1welpscUU1NlBjQUYwTVFSbWpXZTdUbFV5TWFNX2RPdFJEOGZoRWVnTXlNLW9JNmQwU3ZtVTNIMjlXZzVzY05jSDI4Qk9WQ1NXT2NwRnc?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:51:01Z",
-      "source": "Ouest-France",
-      "city_id": "national",
-      "topic": "society",
-      "lang": "fr"
-    },
-    {
-      "title": "Windows 11 : une mise à jour dérègle encore le Gestionnaire des tâches",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVDh2NUd2YlgtdUxTWXNMbGdZdUVCYjVfeGxwOVBXdVNUcDFyVW1tNzJac3NFU2E1Y3V2aThUeDlhdTFsdTJSN3dpRzFOdF9LbzBoU08zTGc5ckhVcXl2Vi1rQ082a0J3NnItRTBGNzl2bmhyWnRVc0VHR3FPeVJJbFMxYW1zUzkzMGdlNFVmdGdBTlU0emE2T1k4ZUxNWFYtdFRTR2ZueDRIQQ?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:47:47Z",
-      "source": "01net.com",
-      "city_id": "national",
-      "topic": "technology",
       "lang": "fr"
     },
     {
@@ -20436,16 +20930,6 @@
       "lang": "ar"
     },
     {
-      "title": "Cancer du pancréas : Valérie Paecht, lanceuse d'alerte du Var : \"Le droit de vivre ne doit pas avoir de prix\"",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUThGZFZIajRsQklFSXJqYjlhcGw0amN5LUJ6TGluTy1FM2F1NlJQY3kwRzZQUzZBNWI1RFRQdW1rUVFjdTJ4Y0RyU0NOdk5zVHZzRHhxVWgyak91NUJFbFdHdnkyY0d6UjNsajdWb2NvcHB4YmVBSEFYZnB0d09UbGNjM1VQTVJENGdQSEREeldJbGJPTF9xZlBrRlJfNUM2MmNzT1Q2azI3b0cxMlN6WW1rYmdnbUw2d19OV0xIVDM3S1BiWUw4Y1R1NnhZcjBtT1ktTmo1NVNZTEtxb3l6aTgzOEoxRGpsQm9ROVhsenZydVBEVng3d2lxSGFQVm9uemtz?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:45:00Z",
-      "source": "ici.fr",
-      "city_id": "national",
-      "topic": "economy",
-      "lang": "fr"
-    },
-    {
       "title": "شفشاون وتطوان ضمن يقظة صفراء لموجة برد الثلاثاء",
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBEcGZZVzNZZmNjWUtUT3hzYUQxellnZjl4MGFmUldrbEdXUW52Tm9jVDB1OUQ5cGdSMHpITS10aTk?oc=5",
       "summary": "",
@@ -20454,26 +20938,6 @@
       "city_id": "tetouan",
       "topic": "general",
       "lang": "ar"
-    },
-    {
-      "title": "Nouveau trophée individuel pour Mbappé: l'attaquant du Real récompensé par la presse madrilène",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOREY0eWdSYWpjeHRKbjluOHoydjRYZFliZnZteHVkNVUyRG45Xy1sVjNwNzYyMHNKMVVGcnpfYUQ2bnlpZ3V0amtGZkM1STEtbkJFcHJ6Y1NMTkRXbWNpVmVUZ2RHTTdXeUx4UHZ6d2drcV9JaE9DX2k1MmUtMzhCUVB3UFZncElaTFJrUTQ5ekQyem1LbmxyZXplWWhLaUtKTkJxZHBoYTJTd0picklGSEhVYXpXbzVIUU9adUxMMHNkOVd3Q3I5eUFadXVPenJPdXBtVXRMb2hqRTFWV1Rra1lpcXZMNkNKMEZaWnNuMGhKUjhBbHR3?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:42:33Z",
-      "source": "RMC Sport",
-      "city_id": "national",
-      "topic": "sports",
-      "lang": "fr"
-    },
-    {
-      "title": "Live Raja - Wydad AC la 11e journée de Botola Pro (Maroc) 2026/2027 24/12",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFpSaGZoc0QxWDVwd3Bma0ZTSTVTbTV1M282bllBWTMySkFsci04M0JuaURPWGpCeWs3OEVtSmh3WDQxVHVqekQzRTg2VDQyZHhKU2IydTE4Y2RyMDQ3cS14YWhISWpJZGFmS0U5bnl4Zy1VRjQzNXFhOTRwYzJUV0JKNmZuVHc?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:33:38Z",
-      "source": "Foot Mercato",
-      "city_id": "national",
-      "topic": "sports",
-      "lang": "fr"
     },
     {
       "title": "Live Wydad AC - HUSA la 12e journée de Botola Pro (Maroc) 2026/2027 27/12",
@@ -20496,16 +20960,6 @@
       "lang": "fr"
     },
     {
-      "title": "Cancer du poumon : un nouveau dépistage testé au centre François Baclesse de Caen pour les fumeurs de plus de 50 ans",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQODZ1RlQ4d2V2TFRadzhqTjZ5cTM5LWRCUUpKb3lKU1NZb0JYQllfdVg4TktpWGd1SGxsRE0yb1J5bWQ4aW5aM3F1T1g5VHpuVWY3MnNLaUJZYWJNTUlINjJtSGZhcmE4SFg1NXB3QXVGT1Y3ZjZxVVZocDBVQ00zc2psSmVFc0FROGZ4dDc4VkRLTk5ibkhjdlZ5OGIyaXFpLTRlRm9IOXFLVklkcVdZaUlZV2NqRlV4UXUtc0puSHNjZEF1LWNSZnRLWGt4MHd5ODE5c3gtVFpHVVpHdUt1SVlWaEFwMnQyZlNOcGhFWS1saHBnVjZWTTI5MUZhOFNzWUVNMjdONEd2dVZ0UXJHMElFVHkyU01xa09hV2dFNA?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:32:30Z",
-      "source": "ici.fr",
-      "city_id": "national",
-      "topic": "society",
-      "lang": "fr"
-    },
-    {
       "title": "أفتخر بانتمائي إلى فوج العاصمة البطل.",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ySjBHRmIxUVF6TjU3T2pjTXdQVTVXb1IxTGlYWGl3VzBnZUIxbzZQRmlGNkU0OGpLTEo3ZDI3MWNoajZKeFF3RGhhM3pGNGt4Vk9qbGFfcnNjdWZXYUppUDVlelpCTURuMXNEQkxjdDdfTUFpQW1vYTRUUVRGX3c?oc=5",
       "summary": "",
@@ -20514,36 +20968,6 @@
       "city_id": "rabat",
       "topic": "general",
       "lang": "ar"
-    },
-    {
-      "title": "Pétrole : les producteurs locaux en première ligne pour accélérer la production nigériane en 2027",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUXVPZDZhYW5CRHNhSkJacUJnUE5DQjVnM0s4bDJ6WUcyMHJ1Rk13N0trcnNZX1FlSUtneWNPLTdTNE1HUUZDN0pFM3RjbUdSVXB2T1VLUmVEbnZvMHNiT29KWGdQems3V2dQWEMxZEktUG0xVlNjZDhpbll2cF93eDIzeFU4d0tZUktJbnZ1elE2ZDhoaUlBVGRVYWNSZkp0OFBfRzBFWWt4MTRCOHdtRmZaeGFCTXBiQVlpZ29ldzJnYWJSOXc1ZXhlc21GZ19YVFhEelF0U3JYSC16Y2dkVw?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:31:00Z",
-      "source": "AGENCE ECOFIN",
-      "city_id": "national",
-      "topic": "economy",
-      "lang": "fr"
-    },
-    {
-      "title": "« Ça a changé ma vie » : souffrant d’intenses douleurs au visage, ces patientes ont vu leur calvaire prendre fin grâce à cette technologie",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNemNaRjlWMXdqRVZaU1FOYUpiSmxidUtLLVZKS3RmWXpPREFBdE1La25SWkhjdXliXy1lZ25xWm9VanFBTmZBamxpY3FZS3JlU0pPeW9oV2RjVVlyT01VSXVMajdBc0NrUkVaSFJtb1cyRWNveTBLSC1uMVJJMXlhMld4eXRyQmktU3FVcnRQMVF6eUZTT3BURkhrekt6SDdCNnVnMHJkeEpJVFl1MWRVcnZVT2cyLWowaGlrS1FVS1pMQ1A0ek1GamRzdE52dFZhMDh6UXE3bGpIWmJmc0FwUkdWbkE1aFJmODhtUkxGLVg0OUlIb1FSWVZpYUwxUkpRRkhIRUxwYTJPb09ObVVINVhkM1YzQWZTWGR3MXZtU2RMVFBhenJwMA?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:30:46Z",
-      "source": "Ouest-France",
-      "city_id": "national",
-      "topic": "technology",
-      "lang": "fr"
-    },
-    {
-      "title": "NFL announces change to upcoming Bengals game, moved to different day & time",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeE5MN0k3TEJmTmVwS3pfdURjSHg4aVRlU2w4Z04tWUJNc3FoeGFaRTBTU3NTNHpXdHNEZ25TN0ZucXNRVzNwbWg0YVZVdDJMNEZ0RTlWS1JSOGJ1QXE4Tnpxc1BYVTFEV1dOZE1RTHFYd2xFMko2ZUVhMVZXcTZuREpzWVhGalg2OHNacWJ4dEJraWgwbVh2V3BhWXJWbmR3MmwwUmdNdU80TVVSTC1FWW9lQXF6UQ?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:30:34Z",
-      "source": "WKRC",
-      "city_id": "national",
-      "topic": "sports",
-      "lang": "en"
     },
     {
       "title": "جولات الطعام تصبح «مشاهدة المعالم» الجديدة مع توقع طفرة في السياحة الغذائية عام 2027",
@@ -20556,86 +20980,6 @@
       "lang": "ar"
     },
     {
-      "title": "En 2027, les circuits gastronomiques devraient doper le tourisme culinaire",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjNhSlBJR19jbkpPS1pobkUzQl9xc3hDQ0JObDNkaFExRExDWDBUcmZCemZRVHRmdGRWWkdJc213WGJwSFU0dEZOSG5YUHdGNVVLamdCdDVBbGt3cHd3WnZCaFpFR2NiREl6U2dGZjNwNThCOEp3Z21XdzJLUF9rZ19XbU9mVWY3NHNkMjJYY05jaEFUc3BSZnpvdTZENEpDUHNLME9EMms1YmJk?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:30:13Z",
-      "source": "Euronews.com",
-      "city_id": "national",
-      "topic": "culture",
-      "lang": "fr"
-    },
-    {
-      "title": "Exposition photo « Métamorphoses silencieuses - - Ville de Paris",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdlBYdklLTlY3UWI3ckxnV1ZqcFNJVGlobDNpTHVlSm9hck1QZDFEb1NCZ0drT043WExhVmpYQ1Jia19YSk9MUDV2S1REY1huLThxY08wc0hNSThtWktPSlpnTGRRd2R1WGllUTNaTk5rY0Q3aUhLTXhmTG5tQjVoS1d3RjNHSjEzSFMtNjNOVkdrSlNGNGpGYzRndlItX0VP?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:29:55Z",
-      "source": "Ville de Paris",
-      "city_id": "national",
-      "topic": "culture",
-      "lang": "fr"
-    },
-    {
-      "title": "Le bébé a été diagnostiqué atteint de syphilis peu après sa naissance.",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WS3RJUjhwand4RG5tdXR6eDEyeUdNWmpSbnppWDZad3ByeTFrOVltNllkbFI4NDBQRWJ4U01jM1FGN0VySGNwaGtQSFpKZFprczVxSHJ2YV9XSWFaV0VyNlN5Wmt3OWEyQUNlOUx3?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:29:18Z",
-      "source": "Vietnam.vn",
-      "city_id": "national",
-      "topic": "society",
-      "lang": "fr"
-    },
-    {
-      "title": "\"ولي العهد قال كل شيء\".. هكذا رد وزير خارجية السعودية على سؤال مفاجئ لترامب في قمة الـ20",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUU1YdmMwVWlwdVJlVXdxWDdsd0ZtZHI0UzF4RTROdm9DbkloT3Rka00zREppT2hTbmgwdFNvVGdhZDV0VzN5aTBPa3R0NW9Fa0pheXpBVXdFa0lmWUZxXzMxNDItVWRkMUlsSkZmUy1YYjNZMXE2aU5xNEVFbnd4MmUzanE0Q09UcEZQN1pCZ2Z0MUYtQWZIdU05TG1sel9GbHlQTmhMS3hzVThxVDI3NlRfaVY?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:28:09Z",
-      "source": "CNN Arabic",
-      "city_id": "national",
-      "topic": "politics",
-      "lang": "ar"
-    },
-    {
-      "title": "'Avengers: Doomsday' First Reactions Judge Robert Downey's MCU Return",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUE9CNS16R21qb3RXWU5LUUlPS3hPUVVvOTkwTkx6MFpiaXR5M25LZEpPWXhHNUxRcWRmT24wNHFuZ0d5bUZSeUYwekppaTU2UUdHUzRXbm1NbklVLTdFMFB5d1VxNXdyWUZKX3NaM0lYTzJ3aVMtdFh4VkpFZWFCUWYta241TGdpNXhCeHpxUWdvNUd6RGNnZUtJTVlUQQ?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:27:00Z",
-      "source": "Variety",
-      "city_id": "national",
-      "topic": "culture",
-      "lang": "en"
-    },
-    {
-      "title": "Bray-Saint-Aignan soutient Novembre bleu avec un don de 700 € pour la Ligue contre le cancer",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTTBWdVVhR3hVRHNERHhYVmJJa2VIRzZ4dzRHSVlJNmhwNjZUTVN4TlVHNGVNVWgyU01uczdOd3Q1MVFsTmtJUXdzNWNkT1diMjdNbi13c29nZFNRUDdiWnNvalluY0ZuNFJmWUM2ZkV3X25abmNSM0UtTTZhZXZOTmhhdVdGYkxPMlRPM1hMYkhBU3hxOElGQjJ5WHpuM0l0ZEpiQWJmZFNJR2toSmpJNnRFWEFMMHY1Rkc1STRQb28wWWVTMk9wbThyS2laWFI2WW00eHRMdDlqZldRSkxVVE80NTgzakU4Q056aw?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:26:00Z",
-      "source": "La République du Centre",
-      "city_id": "national",
-      "topic": "society",
-      "lang": "fr"
-    },
-    {
-      "title": "Asymétrie buccale au réveil : les médecins préviennent que ce phénomène est fréquent pendant la saison froide.",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTV9CU2s3Z3BrS3YxU0dhZHplT3loVl9GblNOc3haOUFHbGgzM1g1eHM1ZHJscGFUaWVUV3EzdnItSUI5NFNPYkJ2Qm5td3l6aTZzLVhWdGlPS2NFMWJ1SS1fRVAtVG56VWNvOWNWekNYWk9tbHpWeGJxYWtLOHdJOGF1TS1xYWtULVp5TjRPWlYtcWsweTBEcDlLMXloUQ?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:25:26Z",
-      "source": "Vietnam.vn",
-      "city_id": "national",
-      "topic": "society",
-      "lang": "fr"
-    },
-    {
-      "title": "L’APROCIDE plaide pour une résolution de l’ONU en faveur des détenus vivant avec le VIH en RDC",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMWEtZVh2Z0pFa1FXNFJORFdKZ09scFdmR3kxQUNZcHFPN1JVTGVvMFJxN3RMX1BqYUhROFFtSTZfdVNOTTFzRzhsUWVMbE1LWVdSc3JuRGFYV1M0TzQ3b29IeWFZWXI3TmxJcTlEY3ZmdWMzSURvTjBvdi1hc1ZZUTZaVFlBU1ZGTUQwMHFzS0IxOFZBTjJ2TE5iTTBManBWSmIxRjFqdzJzZzdaeTh4SGpDdXczVUlrcExtdV9PNlk2dDNpaGc?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:23:50Z",
-      "source": "Radio Okapi |",
-      "city_id": "national",
-      "topic": "society",
-      "lang": "fr"
-    },
-    {
       "title": "صفقة توسع شبكة التطهير السائل بوجدة",
       "link": "https://www.hespress.com/%d8%b5%d9%81%d9%82%d8%a9-%d8%aa%d9%88%d8%b3%d8%b9-%d8%b4%d8%a8%d9%83%d8%a9-%d8%a7%d9%84%d8%aa%d8%b7%d9%87%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d8%a7%d8%a6%d9%84-%d8%a8%d9%88%d8%ac%d8%af%d8%a9-1855695.html",
       "summary": "أطلقت الشركة الجهوية متعددة الخدمات بالشرق طلب عروض لإنجاز فروع جديدة مرتبطة بمجمع التطهير السائل المعروف بالرمز “PA2” بمدينة وجدة، بكلفة تقديرية تصل إلى 3 ملايين و931 ألفا و200 درهم، في إطار تعزيز البنية التحتية لشبكة التطهير بالمدينة. وتهم الصفقة إنجاز أشغال مرتبطة بمنشآت التطهير السائل، بهدف استكمال أجزاء من الشبكة المتصلة بهذا المجمع، وفق […] The post صفقة توسع شبكة التطهير السائل بوجدة…",
@@ -20645,26 +20989,6 @@
       "topic": "economy",
       "lang": "ar",
       "image": "https://i1.hespress.com/wp-content/uploads/2026/12/SRML-Oriental.jpeg"
-    },
-    {
-      "title": "Fleury-la-Montagne : la psychiatrie et la psychanalyse au cœur des Causeries fleurandines",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdjNMdXF0Qk12ZFdLY3RYNnd2LVdGcDJQRXlDT3NubUhRVWpNUlNPMHJHUGk3c1E3VEJxUXRPd1diVnBVdU5VMUMxcmZUY1ExZkdMRkdsYmVRMUh1bkdZNGxwM3JIVVJULUM4NUlOeUNnQTJRQmhxQnNGUTlhWlpKa3FUeDR6MDJJMjBWb3ZsY2FkV1F1Mk1OSkFrZ090eFB2Q3FEbjRQWk9fUTlUWDBhRjNjak1XbmRDUEdQMFRMMUU0dWJiYjd2NXFBNmlfOTQ3NWhuaDBReUxGeEFISmNfWXl5YVpZYlI3eTVn?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:19:00Z",
-      "source": "Le Pays Roannais",
-      "city_id": "national",
-      "topic": "society",
-      "lang": "fr"
-    },
-    {
-      "title": "الذكاء الاصطناعي للجميع.. هل تتجه الحكومات إلى توفيره مجانا؟",
-      "link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxQMFVwSHVwYjZrOFFGT2s3Sll0S2p6NkRpZjg4WmZvcmFlUW1GQ25Fby1OSk1YcERORC12N09QRFFiTXBjOGpDTTUtRVNsc1dob2k0THFJTWZCS2V4WjF6Zk0tSjBMZ3ZvQ2ZWeWtMVGJPLUN4VjBGR3N0MmVHMk95TEdHcWc5UG0zc0N1S2tiUkxWbXZXN2Z0MVV0OEc1NTNVNnYxQ3dRaXpKdDctZzlMNHVrNldRZjhYR2hGb2hNZWpiNVp5WVkxdFZVbFhwazdMQzRrX0txRFBTc2VNNlMtZWc5enBEUDgxR1VteGhxV0lrTlJiTzZ3bzFrMlJWNVBUY2JQY1NUcDVsSWtHUHlVd1lxU1NUNXh2clhLUVFEVmNSaUx1M3k0UF82WHlod0FtNnI1TnR0czllNHNqa0g2VlpsWTB3MlR6MGVMcUhPelpoeGtWUWQ0dzN3X0hJNi1BV1V4amg4b2tyWV91RW13ZlZTYklvNTg5RnNtZ3hLcElTZmdTcVZvOW9RSTd6MldSUmFHTXBhT1hVdVRzMEZkLXlRU0lhZlJRb2xVSTVpX0d3VG9LTzZZWHpma2FNLTFoM0RGNnd30gHLA0FVX3lxTE9VUlJVYXMzWW45Y2dZcXZUZEwydHJucjFhRHNzVUthNlkzVllBNjYwNmIzRVBFU2FaSFc0V0ZzeXNjN09wd3RrNFJyNHlkcTYzbjdBWURiZnJYYkJ3VTgxRkRBTnFvTkxiQ3p1X191Y01mczV5TnZPQUJXUjBZSW9JS0dpdXUwNW1Dd1IxUEJJMnNNOWdndWRLS0staFNUQ3VZY1dkb3ZZSHg4R2tscHMyNkhRbFJGM3VvVkNlMkd5SU5QRW1UeEp4ckZWUHNabGtIWUJWUzZNc1JvWjdNa3A0cWtBUWNFbWFRRnFHVF9qaVdZUGlCTDVVd2VzZm41RHlLNVYxeTd0bzlLbDNhcjVGaEItYXY1SS1PZnFBNXYtVllnYTM4YnN6a2hYeEZWeThpRnJySTNiNzJKa3F0MllzTHd2UERCdDdXTzFOcVpDOGdBV0JXWlNRQk1NbzVkVXE5T2RZWC02VWY1cmY1M2Jsc3hmTVAxUW1ONHR1WHhWMG1GVGdNNTVNQjlVU25FVnE0REZvMlpNU204M1ZQa2lNTEFua21HSnMzdEJMM1Bmb0xpLWx4Nnc4aGwtX2U0YkRWaGVPRklScDFkdw?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:17:24Z",
-      "source": "سكاي نيوز عربية",
-      "city_id": "national",
-      "topic": "technology",
-      "lang": "ar"
     },
     {
       "title": "وجدة.. افتتاح فعاليات الدورة الـ 15 للمهرجان الدولي للفيلم المغاربي | Page 1419 | MAP",
@@ -20717,26 +21041,6 @@
       "lang": "ar"
     },
     {
-      "title": "Voilà pourquoi votre Wi-Fi est lent en ce moment (le coupable est sous vos yeux)",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcWFxUTlqQzV6WHVPQkplaFVubDJBV2RaSlJTeDVVTkNMYlk1N2VjbWVSNE84U2RXajg2RTZNX1c0YlphZms2R28xRjV5S0FJMl8zWmo4RllpLWp5RzV6Vmg1aHVjZFhqcXU0TTZUdWVqU2RGRmx2ZTZzWWxEOWZMY0FuMA?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:05:03Z",
-      "source": "CCM - Comment Ça Marche",
-      "city_id": "national",
-      "topic": "technology",
-      "lang": "fr"
-    },
-    {
-      "title": "Pendant la Seconde Guerre mondiale, des Britanniques rêvent de construire des porte-avions en glace : cette idée a inspiré un matériau qui rivalise avec le béton",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxORk1ENXdPMERmcldVMEROTFdiTGFPaTN0bjBPdVkwUnZPdi1rWWhJU1Q3WWdmRnNRaVhuQ0VBd29RY05HN1ZFbFd5OWczZVV4UHQzdVZsc2tKa1FuUy1KSnBiNzdoM29VWF9abnFPOUlkRndFY1ZmTUZnRnRfanFTN21TZGRDcVZ6R0d5bXpRbnlDNmJURFNJcTg4VzQ0ZVNHNGxJRmstdWJXVnJPY3hrWG1FanhEMloxd3BHRjZJZnJHaHpoOWszc1ZESG83SzBIVHlMVFNsZkF6OUZpeWNCazBmNzJvb09nV3FCS1ZzZVVLRHZ5SVBBVGRaOWJWQnY3bl91UGZoSEdxS0czRkpoS052M0ZlTG1uRzF5MA?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:03:00Z",
-      "source": "Futura, le média qui explore le monde",
-      "city_id": "national",
-      "topic": "technology",
-      "lang": "fr"
-    },
-    {
       "title": "الداخلية ترفض التأشير على ميزانية جماعة فاس",
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9tR3dkVzhOR3FOV3UwdFI1V3Bkb1Z4YVNSLXEtb1RmNW9JV2Q3YU9VamkyNGQ5dnV5VlF3dkc1UDZ4b3RU?oc=5",
       "summary": "",
@@ -20745,36 +21049,6 @@
       "city_id": "fes",
       "topic": "economy",
       "lang": "ar"
-    },
-    {
-      "title": "Elon Musk, Sam Altman And Other Tech Billionaires Attend Trump’s G20 Dinner At Mar-a-Lago",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOekJGblEyYnNxME0wWDZlSlJEMjR4Ymx5dk1WZmNYcERRTWM1VTRsVEVnbFhZU2JmU0s1UndXbkVqRjVaUDdMRi1VT0FBNFZZNF9vaU9hWWM4UEJuT1prVDBLLWlrNzZpZWZyLW1DVi13SWVhcVI2dmEtWTRVZFRCeU0zNTdnUlA2TmxKU3VHamNwV0pZTXdvOHVJdXFPUEdnVnpCS3lyYzIydFFxV1Z2Ui1tdUcyRlc4UjhodU5WalRFSWhIZ0tnWVpEci1qenY3RGlUMHVuWEkyS1JXNWQ1azhB?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:01:20Z",
-      "source": "Forbes",
-      "city_id": "national",
-      "topic": "economy",
-      "lang": "en"
-    },
-    {
-      "title": "Horoscope for Tuesday, December 15, 2026",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQUIzN0pUVnJFcmVjV0FsdV9nV3g3Szh2a1cyVjE1RVgtZHZfLURqSE5LQXdvaW9yeTFBSXMwdk5CZm16TGl1MVZIbHpuWko2ZnRRZmx0MUlFX0NsOUZObDd1T2l6Q29KOUJ4M0xUODcxWmFsNGxVMGFyYzlDdUNmTG54WlhmU2gyRFRoUW5pNU9pS3dTbktZ?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:01:00Z",
-      "source": "Chicago Sun-Times",
-      "city_id": "national",
-      "topic": "culture",
-      "lang": "en"
-    },
-    {
-      "title": "Physicists Have 'Squeezed' The Largest Object Yet to The Edge of The Quantum Realm",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNm9SeklaWlhMSDBTMHM3WVFndkhuMHNtMHFWUi0zSTEwTHBXYnhYTkFCd2dvX1pLc0hhelNDRXpoOU1RR1JvNDNncWp4Z3ByQnQ3QlVGaXhQSkVxMENwMWVYTThEXzhLeTNjR0FhZWlOaVZFdGJ4SEtTX0hHbWxfendVMzFGaWQ4dXdRSVdJRlV5NzRNdTRIQjFsdVFvdzQ3cTRfdE1fSGdNRVJiYnc?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:00:47Z",
-      "source": "ScienceAlert",
-      "city_id": "national",
-      "topic": "technology",
-      "lang": "en"
     },
     {
       "title": "Conservation de la Nadorcott : date de récolte et porte-greffe",
@@ -20787,17 +21061,6 @@
       "lang": "fr"
     },
     {
-      "title": "النظام الجزائري .. من إرث القرصنة إلى استمرارية \"المشروع الكولونيالي\"",
-      "link": "https://www.hespress.com/%d8%a7%d9%84%d9%86%d8%b8%d8%a7%d9%85-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a-%d9%85%d9%86-%d8%a5%d8%b1%d8%ab-%d8%a7%d9%84%d9%82%d8%b1%d8%b5%d9%86%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d8%b3-1855958.html",
-      "summary": "تعيد محاولات قرصنة التراث المغربي إلى الأذهان تاريخ القرصنة الطويل في إيالة الجزائر، فيما تشكل سياسة العداء التي تنتهجها الدولة الجزائرية تجاه المغرب منذ استقلالها، من دعم الانفصال والمواجهة الدبلوماسية إلى التضييق الاقتصادي والاستهداف الإعلامي والثقافي، امتدادا للمشروع الكولونيالي الذي كرس تجزئة المنطقة المغاربية وأضاع عليها فرصا تاريخية للتنمية والتكامل. ويعود تاريخ القرصنة في إيالة […] The…",
-      "published_at": "2026-12-15T06:00:22Z",
-      "source": "Hespress",
-      "city_id": "national",
-      "topic": "economy",
-      "lang": "ar",
-      "image": "https://i1.hespress.com/wp-content/uploads/2026/11/Maladie-chronique-des-caporaux.jpeg"
-    },
-    {
       "title": "100 عارض ينعشون ذاكرة الزربية الواوزكيتية",
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBrZ2RKVWVLLWIyRDNILTZjQ0Ztb3JtNlZYeVRVdzFSY3VUX1VFUDhpUE1zMkU0YXFQRVk1aDNtalkwME5D?oc=5",
       "summary": "",
@@ -20806,37 +21069,6 @@
       "city_id": "ouarzazate",
       "topic": "general",
       "lang": "ar"
-    },
-    {
-      "title": "Si « Dune 3 » et « Avengers : Doomsday » sortent le même jour, le choc des titans annoncé n’aura pas lieu",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYWpJT3p1SjQzVVlfSVcxdFdvR1IwRkZQZ2I4bmsyMkNYZEl1Y205T0E2UGpMbFdkTGxydlp6SUVJdGZiZXprMjFXeExaZEY5RnJUWWpJMU92LS1BLXlUbTN6R1VhQ1Zsa0tzVVlZbWUyUlN5UXZ5akVGTXN5RW5CYXpRZkFpQkRhWS0xaU92TnNGbVVqZS0yQXhDQkEtWnkyaUtWNGxWZF9ONGNvbk9XaU5zUk1XVHh2bHhLbTBmZGRMamptMW9BQkRKVjdCZm44V2VZYTRwbzZlOFgtWXo4bzhiVjBRaUE?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:00:03Z",
-      "source": "Le HuffPost",
-      "city_id": "national",
-      "topic": "culture",
-      "lang": "fr"
-    },
-    {
-      "title": "Au Maroc, l'armée américaine teste un avion qui parcourt 1 106 km sans intervention du pilote",
-      "link": "https://www.bladi.net/maroc-armee-americaine-teste-avion-parcourt-km-intervention-pilote,125590.html",
-      "summary": "Un avion équipé d'un système de pilotage autonome a parcouru 1 106 kilomètres dans le sud du Maroc sans intervention humaine aux commandes. Menée conjointement par les armées marocaine et américaine, cette expérimentation vise à réduire les délais d'évacuation des blessés.",
-      "published_at": "2026-12-15T06:00:00Z",
-      "source": "Bladi.net",
-      "city_id": "national",
-      "topic": "general",
-      "lang": "fr",
-      "image": "https://www.bladi.net/img/logo/avion-autonome-maroc-armee.webp"
-    },
-    {
-      "title": "Faire goûter de l'alcool à son enfant, bonne ou mauvaise idée ?",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOHRWUzJYMU9CVEJLVUZlZDBCNHhXQ1dUVDh2T0VNTEpLVXh6WHBPTzdLS3B3Yzd1SHdXTVNyUjlDSDFQZDdvTlZjMHI3TDYwTDVLc2w0bXpweGF5WHhJQ2lVR0hubTVmNXNwN3B4WkVCZVlCVGVHNnQ3a2hVZV9IRUNQRHY0aTdESTJIRzFLa1ZRNDlnN2VueGtvMThyc0g5T0NnRV9IRmJLTWM0MVhJM0IxUHRuTUpsVVE?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T06:00:00Z",
-      "source": "Le Figaro Santé",
-      "city_id": "national",
-      "topic": "society",
-      "lang": "fr"
     },
     {
       "title": "اعتقال المتورطين في قتل شرطي وادي زم",
@@ -26484,16 +26716,6 @@
       "lang": "fr"
     },
     {
-      "title": "مجلس التعبئة والإسناد بأمانة العاصمة يسيّر قافلة شتوية إلى جبهات مأرب",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBucjd5dEN3ZFlLYWpDb3FUZ3pSWHdINE8tbktCcUtiQjY5SE1JZ0N3Y1VkSDhySWxGV1VqbWE5RXRRNFhIS1NNeHdhWGI3ZTg?oc=5",
-      "summary": "",
-      "published_at": "2026-12-14T16:04:00Z",
-      "source": "www.sabanew.net",
-      "city_id": "rabat",
-      "topic": "general",
-      "lang": "ar"
-    },
-    {
       "title": "مكناس بين واقع التنمية ورهانات المستقبل.. الأنصاري ينصت لانتظارات الساكنة",
       "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOcHh4bkFNV1JBYmFEMkhSbVZ4UzJBRk1SdTZYLUx4WW1TNHMxMEszVGh4VU95RGJ1REt6NjBLLWFLS19rVDltMklPVWJJeEhiMjNyR1RnQkpkYU5PRkl1a2V6azhmZ255eWh2STMyQkVTQzJIdkFOZzdiaFcyZGplcEFaeGx4U2JJTDRyenpZbWJlcmNNenhPdklQd0sybEJrcHF4bkNaVE4xTVpCZGZhR0psVTBGdm1weVpGV05uNmRRMkxoR3FnSHUzS3puWFhzOUJ0YzBlNi1vcHZ6ai1mSEtJU3k2dEdaeldVZzF4SndlRnF3aWVjVWZKQVhJMDhPSTYzYTlmdXZlWTlrLUpaNWRVUUlvSWc0SFA3RTdWaWFqbVZhXzZnX1FrM2VVdERoeGdqX1NwR0hpMmVJWHc?oc=5",
       "summary": "",
@@ -26555,16 +26777,6 @@
       "image": "https://i1.hespress.com/wp-content/uploads/2021/12/ciment.jpg"
     },
     {
-      "title": "Lancement à Rabat du 11e Forum arabe sur les énergies renouvelables",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcUkwcXpsUWRpQlVIQThKQnlKT2FTS3V6VUJhTUxtSVNaMWd3SC1EcTlSMHVaUGk2NklhSENYWGI0QkhhbUxzUUx3N1FJOUhaVXExb0ZDM0gtNmplWWZsWEJFSF9pNlRNSWtnUzM3VEpuSG9pZmNqWS1sUm1TZkJjcHhvZ1NCTUhhcjVEYVdlSlAxSW9xMHJsWUlSUHZsRzRCbE92X09WamhVSnlUVVpuQzYyS0dUamhXSXNF?oc=5",
-      "summary": "",
-      "published_at": "2026-12-14T16:00:34Z",
-      "source": "| MapNews",
-      "city_id": "rabat",
-      "topic": "general",
-      "lang": "fr"
-    },
-    {
       "title": "توغل إسرائيلي بـ15 آلية عسكرية في ريف القنيطرة ودرعا",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8ya3JQYzNRRGdoS3lYUXYtSU1MQXJIb2VNZ2o3aEg2MWk5SFFsQmpBcnNOX0R2c0owYjhxaExVOE5kTFZJb09sQg?oc=5",
       "summary": "",
@@ -26613,17 +26825,6 @@
       "city_id": "tetouan",
       "topic": "society",
       "lang": "ar"
-    },
-    {
-      "title": "Énergies renouvelables : Rabat accueille le 11e Forum arabe",
-      "link": "https://www.lavieeco.com/au-royaume/energies-renouvelables-rabat-accueille-le-11e-forum-arabe/",
-      "summary": "Le 11e Forum arabe sur les énergies renouvelables s’est ouvert, ce lundi à Rabat, avec pour ambition de renforcer la coopération régionale, d’accélérer la transition énergétique et de consolider la souveraineté énergétique des pays arabes. L’article Énergies renouvelables : Rabat accueille le 11e Forum arabe est apparu en premier sur La Vie éco .",
-      "published_at": "2026-12-14T15:59:02Z",
-      "source": "La Vie éco",
-      "city_id": "rabat",
-      "topic": "general",
-      "lang": "fr",
-      "image": "https://www.lavieeco.com/wp-content/uploads/2026/12/EnR.webp"
     },
     {
       "title": "ندوة بجامعة سوهاج حول التوسع فى مشروعات الطاقة الجديدة وتطوير البنية التحتية",
@@ -26817,16 +27018,6 @@
       "lang": "fr"
     },
     {
-      "title": "مؤسسة RESO تنظم أسبوع الرؤية والعلم والتضامن من 14 إلى 20 دجنبر بالرباط وسلا",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWmF5SUl3aWptbzlEcm1ObWJGU3VRZjB2UVZvWjFtQXlhd2ZWcWNOWEVRUzU4LXRQa0lPU29LXzBPN3gwV2VuZ2RYemlhbFlCb21acTlBdUQ5ak9BTjhvbkJBc0loenZ5NER5Zk43UVFLMXd6Smg4WXhadW5lUlZaaVNRRXljcklsbWhSSGNYWEJQQnhmSWMtTUV1TTgzQy05b3RoT0xOb1dxcTlZdmdDOUtCU19vRk8zUF9WYWt3bGMzSDhXdHRCQ0pUeEtzT0hOMFJ3MjQ3Vms4QQ?oc=5",
-      "summary": "",
-      "published_at": "2026-12-14T15:40:01Z",
-      "source": "Attasiaa",
-      "city_id": "rabat",
-      "topic": "justice",
-      "lang": "ar"
-    },
-    {
       "title": "الحسيمة.. 8 سنوات سجناً نافذاً للص محترف في سرقة المنازل",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCZXpScFhSVkN0Zy1HbGhsQVRqS3lxM09XNWV0U2ZPNklLYnEweER6TzZaeWpLUTVzNFg5Z29FOXBNdDRWTXhlUG0wTHZOQWNOckZvWA?oc=5",
       "summary": "",
@@ -26835,16 +27026,6 @@
       "city_id": "al-hoceima",
       "topic": "general",
       "lang": "ar"
-    },
-    {
-      "title": "Royal Air Maroc lance un vol quotidien entre Rabat et Paris-Charles-de-Gaulle",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNks3WWhLdVNVMWRQSzUxdWlUbEpCQUNZbjl0alo2UUIzVl9UVTR6UXlRZnk2Y01SZGdCM0p1ZXZKdHZwUWlBbEJRMHJpNl9tT3RRc2V6SjRDSk43V2Qya3RTRlpzYnJqd2FWeTJzTHRVcy1xQ2pQQUxpM2p3X0ExM3NOdllZbWgxUmJKUzZPUVktN0lmOVlhUnVKSFBzMFZnRkE?oc=5",
-      "summary": "",
-      "published_at": "2026-12-14T15:37:43Z",
-      "source": "Industrie du Maroc",
-      "city_id": "rabat",
-      "topic": "general",
-      "lang": "fr"
     },
     {
       "title": "فئة جديدة من الهواتف.. \"سامسونغ\" تسجل علامة تجارية لهاتف قد يكون بشاشة قابلة للتمدد",
@@ -26945,16 +27126,6 @@
       "city_id": "marrakech",
       "topic": "justice",
       "lang": "ar"
-    },
-    {
-      "title": "L’AIDSMO recrute 2 spécialistes en géologie, mines et intelligence artificielle à Rabat",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0hNdTYxXzlYdGJMSFpPOGtZQ1N3MTRxUU05RDNORzExZUFRMWNUTmcyTk1yV2FIdFdIR0ptRU9rUkhLUGh0X0gwQlV0Y0xBcGdjaEhfbUoyRklSQXA5QWRNNXdfeHc1RnNoVHZIYzZKZ3hUR1A0LS0tMTJOOTdrMmUyVGFGZzEwQ0dJV0ZUendGMG9OUnVwRmlNRENiMXJka20zT01IMHlaSnZuYTgzS1ZRUGJ1c3Et?oc=5",
-      "summary": "",
-      "published_at": "2026-12-14T15:21:47Z",
-      "source": "Dreamjob.ma",
-      "city_id": "rabat",
-      "topic": "technology",
-      "lang": "fr"
     },
     {
       "title": "Industrie : Mehdi Tazi plaide pour l’accélération de la création de valeur ajoutée locale",
@@ -29249,17 +29420,6 @@
       "lang": "ar"
     },
     {
-      "title": "Hakima Himmich, une femme d’action au fil des combats…",
-      "link": "https://www.lavieeco.com/influences/societe/hakima-himmich-une-femme-daction-au-fil-des-combats/",
-      "summary": "Dans son autobiographie « Femme d’action et de conviction », présentée à Casablanca, la Pr. Hakima Himmich est revenue sur un parcours marqué par l’engagement, la résistance aux inégalités et une lutte de longue haleine contre le sida. Un témoignage qui retrace autant une histoire personnelle qu’une page importante du combat associatif et sanitaire au Maroc. L’article Hakima Himmich, une femme…",
-      "published_at": "2026-12-14T11:50:42Z",
-      "source": "La Vie éco",
-      "city_id": "casablanca",
-      "topic": "general",
-      "lang": "fr",
-      "image": "https://www.lavieeco.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-11.32.37-1024x555.jpeg"
-    },
-    {
       "title": "العيون الساهرة يكسر حاجز مليون تذكرة في 12 يوماً",
       "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPVXRYSmljWGt1MzdaclVHWWk1dzBiRUtqcjRFV0tHak1YQ2RadVNjLU5fUmhXSzRvX0h1dnNSQlMtNkxORnVBTXZFWC1HRUFSbURRSkFlQjl6LXFKRk9rMC0yQ3dFT2RTamNxcXNxUzRiM0tFbkZPNUhrUGgtbTBtR0Z6OUtwMGJHZ1dpTkxmbmRYY2Rod0dXQXNtSF9pWGVvWFIxY2xvRDhOaUdpSzY4bVpmcHZuWU1SUFVseDNlMHpvdUpVVDBuZ3BDU0hnbkM4MndRZUh6OWZXU2lBbUxmTDEyc3loU2kzWGFiclpjRHc5XzdVT1hoYzBvaExxeTdxWVZUU04yZGFYaC1yX0hFMWxfX0tJcU1uR0duamNScXR6TTg0enRXandqLVRZMWhROFh2MmxqcGczWl8xc0xEZVZqX0J3bXR1dTFuZVI0Y2ladk5iNWFJQ1hFY25iY0ltcW51MkplOElORTVsQzBSUVJaZk5fbDRob1VSeDZiVjE2TzRwX3dOMFU0WURXSmV1bXfSAZcDQVVfeXFMTi1OWTlXMmFHODV6OExwZGtFZEFwRUFtSkJCRllCZ3JfdFdZVkNXWlpwVXI5cHVvTEw4MWMtNWkzaWhuSkZaNGpBZGJEaGJBVDJVUF9CTHNidU5oa1gtOFpFVmxRWXRTOXJYck1HWlZiU1ZyMlh3dWVkZkI2QV9GQ2poUW5JOFVGaV92cHdyazZwOUF1N3lIUmZpdUU1SEtYdmJXaTVmZ3V3VmhzR014NTUyckUydDk1a2M0S0ZLT1BnblNkVW5ES3VwVDBHcGQ0TnJWUDQ4MkMtSy1QeXUwbVMxYkppUjlPa0F4c3R3NUpEZzM3VUJzNS1kNDgtRDVDb3g1TlFNMVQyd19kWU51WVFjQmN6c3dEMm85SENjX091TjZRMjNFYklmb2xVRGNNb0o0TDVOSHMyaUFUVWVJTEhDTW1xTi1mdjFwQ2VjTnBYMFhBVHhVMWRJQWhPY1cyOS11U3dkbDMyWXlsT1dqYXpYczRzQXRSYUxZaUYtQmpnWmRNbGZ0MTNZX2VPSE53MWZRbWRQY2s?oc=5",
       "summary": "",
@@ -29421,16 +29581,6 @@
       "lang": "ar"
     },
     {
-      "title": "الوداد والرجاء... من يحارب فرق كازابلانكا؟",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpMm9EOXFXNDU5cjRlclZkVGI5V3JUZ2pQTzROWnFNcGxHUFlPbTJIQlBEUVZ3LWZWUEpSMG9RVHpUMWF3ckZZNFpTUE90ZXlE?oc=5",
-      "summary": "",
-      "published_at": "2026-12-14T11:36:30Z",
-      "source": "mowatine",
-      "city_id": "casablanca",
-      "topic": "sports",
-      "lang": "ar"
-    },
-    {
       "title": "الصويرة: إحباط رحلة هجرة سرية وتوقيف أزيد من عشرة مرشحين",
       "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNY3FmNzUyTkJQbThHNzNjQ0ZIVVE5WjVFQjZkZ05SQy1kbWdJbDk4VmttWEQxeU96NEZVRWE2TWZwNWVaSGVTTl90M1ZuOG14bXlDel85a2NrdGpOcnBaaVJibzBScF95bUg5Z01MWmF1aDdMRmJkOGFRS3R5NFQ5YWVHS3REVWpsZndOTjZDU2t5OG9STThQNGM3bU1rak9nN0RQQ0lFUUJwRlB1b1dzUUtNcnBaTmQxWUdNaHdGWmxET2lpVjBsMEhpT1VLOXlNMHVDX2oyOHhzQVByWDFRXy0weERkT3FZYlRJeDFUa0FHXzlHb1RZLUY4NEVvckVIRlRHQk5kalVwOEJkYzNrYnM1NnlYM0JhSlAyRHFHeERPZlVNYzc5c3oxNEctbFBuRk9remZBZw?oc=5",
       "summary": "",
@@ -29499,16 +29649,6 @@
       "source": "العمق المغربي",
       "city_id": "taroudant",
       "topic": "general",
-      "lang": "ar"
-    },
-    {
-      "title": "بورصة الدار البيضاء.. \"مناجم\" تتصدر قائمة القيم الأكثر نشاطا",
-      "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPMmI0cVRKa19rMU5faVhDZ0VBVkF2V1VNTnBNcWhNQ1hSdGs5RmJPTk01LUNvRlFNT2ZodnlTMEs4R1ZIN0pNZmhkbVliaURPWXlGZWJxYkEtUEpSczd3ZFpJVEpuaHU1SjZCdTdsMUkxNzBrOHpHQ3ZfOEFMWE5fcUp1N1dLSlZzSTVGVWk2dnJzQkMxd1k3bDlTaXpXeVBEcUF1SlA1ZXpkZjBoeXRBZzRSVmdUbl9yTmJNNm9DdXJqbWxHYlRvYlAxZDJkWDFQcVl0RnhLUUVaLVNqQnFKamJnOW0yYWVPV3BiNG9xbHVFTl9yUlRZUEE5Y0FuY1FvTUJYNFVLZWdaWURqSS16SzB2WHdMRS1lMk02WG1jNTBybkhBekxBVGRPT2tuSVdmVVdLdUpuU1FfYXI0QlZTTUlBejdTLTZJdFhGYkZHQzJMMXZ1OXVIZXBFM1dTdG1FWlFoaFA5WEpERVpqeWVGVUNTYUpKWXlZRTRaT2R4d0N0dHkyQUxWOU4tT0JObkpVaUREUWdkRTctMkY3VUNyaVNHOW91Y0FibW5ZQko1YnBITVk0OFAzZEtEWVZCekFVUFhoZm1VNGtvWTZod0lEQQ?oc=5",
-      "summary": "",
-      "published_at": "2026-12-14T11:30:00Z",
-      "source": "2M.ma",
-      "city_id": "casablanca",
-      "topic": "economy",
       "lang": "ar"
     },
     {
@@ -29638,16 +29778,6 @@
       "published_at": "2026-12-14T11:16:56Z",
       "source": "الأيام نيوز",
       "city_id": "dakhla",
-      "topic": "general",
-      "lang": "ar"
-    },
-    {
-      "title": "مشروع كهربائي جديد يرسم ملامح مرحلة مختلفة بجهة الدار البيضاء-سطات..",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RaTJLSlQ5U0hOak9sdW1IeWxWbmZ0N0hIT2NWVGlUeDgyV1R1dWVGX2RzaDQtZS1CalU1ZHR1NVhHa1JMUVBDQVFYWERBNFdL?oc=5",
-      "summary": "",
-      "published_at": "2026-12-14T11:13:21Z",
-      "source": "اكسبريس TV",
-      "city_id": "casablanca",
       "topic": "general",
       "lang": "ar"
     },
@@ -29794,16 +29924,6 @@
       "lang": "fr"
     },
     {
-      "title": "بورصة الدار البيضاء تستهل تداولات الأسبوع..",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xaXJxbk1ocERvdDZJa3d6M19ZRDdYLWkwcjVUM0lhVGM5cUVfb1RJcFFFcFpldjZ1UXFMdmJnOWtuUFZtcUREdEJCelg2X3lL?oc=5",
-      "summary": "",
-      "published_at": "2026-12-14T10:58:44Z",
-      "source": "اكسبريس TV",
-      "city_id": "casablanca",
-      "topic": "economy",
-      "lang": "ar"
-    },
-    {
       "title": "فاس .. جلالة الملك يدعو إلى تغيير جوهري في النموذج الصناعي",
       "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNXzc5SWVtYnFzX0Y3YmxmTldCYUtUc2VhNGxvOE1FRjk2TEdsU245VlpmTFc2QWROeVNqOEV3aDd1cE5mX3dqZUJHTGI5empTZlNIZ2ktbF84bUZsTWFzNGIzVW4yR3h1aHc4TDU4QUpSYWRnQkZDX1dxcW5yZTZtMlJjTmVHY1hYMEhwUGQ0T1V6bGRjQXdPVHIyV05SZHoxVU01YXpVTmJwNnhMN1dCTEkzX1FyVDhNVW85dWFPODRIVFM2ZTZLOFpvVHQwY1ZXd1E3QTZCaHh0eVhPNW5PMW9wdFI4NnR6X3RkTVJ2U2RHWU9YeE1LZzduLUpBbjZlc0plelEzZTBCajlRMlJnWEp1UWo1YXpQbHFDaVNaaGJkZjB3VW5GTXo1WFo3eGpSeHo3akQzbmNwd1JxRXc?oc=5",
       "summary": "",
@@ -29842,17 +29962,6 @@
       "city_id": "el-jadida",
       "topic": "sports",
       "lang": "ar"
-    },
-    {
-      "title": "Ouverture: la Bourse de Casablanca débute ses échanges en hausse ce lundi",
-      "link": "https://www.lesiteinfo.com/sport/688913-ouverture-la-bourse-de-casablanca-debute-ses-echanges-en-hausse-ce-lundi.html",
-      "summary": "La Bourse de Casablanca a entamé ses échanges en hausse lundi, son indice phare, le MASI, progressant de 1,2% à 16.379,9 points (pts). L’article Ouverture: la Bourse de Casablanca débute ses échanges en hausse ce lundi est apparu en premier sur LeSiteinfo.com .",
-      "published_at": "2026-12-14T10:54:11Z",
-      "source": "Le Site Info",
-      "city_id": "casablanca",
-      "topic": "economy",
-      "lang": "fr",
-      "image": "https://www.lesiteinfo.com/wp-content/uploads/2025/03/bourse-660x330.jpg"
     },
     {
       "title": "حسنية أكادير يجدد الثقة في هلال الطير بعد هزيمة الجديدة",
@@ -29961,16 +30070,6 @@
       "published_at": "2026-12-14T10:42:22Z",
       "source": "أنوار بريس",
       "city_id": "nador",
-      "topic": "general",
-      "lang": "ar"
-    },
-    {
-      "title": "الدار البيضاء في سباق مع مدريد لاحتضان مركز البث الدولي لمونديال 2030",
-      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOQmpocERlTnBidGVVUkJjSnpjNVJpa25GOG1XZ1RkMllrN25FM2lLb0lhcVA2blRLUVlZazc3N3FncW1rSTNXaGtZTTFtRFhVLVZvemo2OUgzeUZZWm51Vm03Tl9nSFlGbGV6Z3RxWXNaTGlFWjlEY3dOS1V0WlV6UFBEQlZjck5RWl94X0hhX0tFNkl5aFdsSkJpa3ZtS2lNOEp1TjR5WFkxV0V3SE5CY2tDM1V5c004TmV1b0pXR0dKUW9vazZxNkFXLVJvSlhCNG9ubG4xaTRXWndsNk9oTnVmLVdCaTE0dkZtNFRoeS1zcTYwajE0OVlnWGE1ZVZhZFdFSm52S1RDbktaNWZVcUVTS3FfRnNLbF9XVGNsQ3JjcXFLUkh1eW9PMVd2OGZBcXIzOU5pWG9TSEdMVjJBeC1VTQ?oc=5",
-      "summary": "",
-      "published_at": "2026-12-14T10:42:09Z",
-      "source": "برلمان.كوم",
-      "city_id": "casablanca",
       "topic": "general",
       "lang": "ar"
     },
@@ -34851,16 +34950,6 @@
       "lang": "ar"
     },
     {
-      "title": "Victime de son succès, Marrakech frôle la saturation hôtelière à l'occasion des fêtes de fin d’année",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWjlRR0RyblB3OGlkOUxiU1BWRXhpR1FYMjdoaVRycVVZSXUyWlpWd2xIY0M3YlVpWXVnQkJCTG80bEZ3WWhrblRwVGE5Y3IxYmN6amRVRE9RVWNKSlRlamRKNllmVUZkMW9qclZZSHR0QWhSMzZfX1FkWkc4Um9zcWpuNlpzM2w5S3NSclRIZHlDUUlkWnJzV3hTOTQ2QmtSbFJXcXVLcTFBVlpnSkNkaU5tYkpSc1hKUF9ZS2R2Zk1XQVJUYjJyaWdEV3lITS1MQXJQRA?oc=5",
-      "summary": "",
-      "published_at": "2026-12-13T11:18:00Z",
-      "source": "Medias24",
-      "city_id": "marrakech",
-      "topic": "general",
-      "lang": "fr"
-    },
-    {
       "title": "الحسيمة.. اطلاق مشروع لبناء ملعب لكرة القدم بجماعة كتامة",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wX2VYQXQyU2NFcDJncVBPOVJWaGdYUDc1SEgycEdmckdDQXRhYjlPd0lldTVOVWZZMmFjT2pCYlJBYkF6SHUtT19iLXVoclU5UlF3VQ?oc=5",
       "summary": "",
@@ -34897,16 +34986,6 @@
       "published_at": "2026-12-13T11:11:22Z",
       "source": "سانا",
       "city_id": "kenitra",
-      "topic": "general",
-      "lang": "ar"
-    },
-    {
-      "title": "احتفالات \"رأس السنة\" تنعش السياحة وترفع توقعات الحجوزات في المغرب",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsb05mdm5JeXJ4bF9PbkpYdUtPaFQ1SXI3NFdOVzBrd1lDbEc4bkpzVVF6ZWlGNmRpaEhxd2ppX0xIOEg4bV9YY3hnbGlLZVZyMnlV?oc=5",
-      "summary": "",
-      "published_at": "2026-12-13T11:11:09Z",
-      "source": "شبكة تواصل الإخبارية",
-      "city_id": "marrakech",
       "topic": "general",
       "lang": "ar"
     },
@@ -37252,16 +37331,6 @@
       "lang": "ar"
     },
     {
-      "title": "المغرب يقرر منع صيد الأسماك السطحية الصغيرة مؤقتا من طنجة إلى الداخلة ابتداء من 20 دجنبر",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56NmdlQzZfZGxENGVtVFRtekFHR29MbXRHeHBCV0dJYkpVakxqZnppdGRLYWtUNVBqYWJ6RXFNRDlUWS1YY0xiYmRub0gwTlE?oc=5",
-      "summary": "",
-      "published_at": "2026-12-12T18:25:02Z",
-      "source": "الشمال بريس",
-      "city_id": "tangier",
-      "topic": "general",
-      "lang": "ar"
-    },
-    {
       "title": "قوات الاحتلال تتوغل في القنيطرة جنوبي سورية وتختطف 5 شبان",
       "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxOU1pPVEZPMzlNQjhReWVzRUVHR1lyZnc5aGphX1pxVUFlVGhuY0lJa0dfZEt1VzZHYTQyYnJlS2xlV3hpUWhQeEpsTlhWQTNxdloydEE5Q0xvN1h3MUNsOHgxeTk3a2ZqYlNqLTVlUzBVenpGamhmQmhqUkxmWGwxNkNJLW10aFVmaDVXdHp5UEs2ZWdXMWQ4YVRHQU1SZEdEYlo3d0twV2FBRGx1MW5BLXM4WDBnRW1RaE9hTTdjNnM3OWhfVG1lcWVFNzdPX1pnbzB6SmsxcTZtZGpuM3dqbG5wc2JaS2otbTZuTk5ad1k2RlJlcmpfQjNRcHdzZHZjaDhhbnphVGtzWUdHSnRTQVJKT1pHZnFxcTZZeXVldHlqaWdheWRrenhUYTBtUkFyTlc5V1RvVjBVbEQ1T2Q5TUhMSnZOOUx1TkNLSlFXQ3lsNUpQa2R4MVZoVG1aWDV0dU9KSTR3eXRhZW9STmV4YWpWdnJveE5za3Y3SHRxWFd6VXdsVUxHd0RpS3JIMmd3ZUZUYTFLTE51YlhOc25GSGhOeExmdTA5czYtbC1JdjZkQ29Zc1dLcEVWc2lWWlhrSWk5MmpGdmJxZEtaMjFxdtIB1gNBVV95cUxOYnZsSndLdzVseVFubTRiUFBHRXBXZWpscy1RYVoxTGEwT21NUzZDSlJPaHRKcnRvaks1QzFPc0t4YWFlNWx0bUtvU0dDcUdRbzg0OGduQ1lZRUg3QmlvRjZQWjdkRWZ5V0pLY0tJQmY3bktpaThEMTBQdHJFT1dJSkEwZ1JFWnZlNFhXQUo3ZjVvZ0UwejViM29UcFY2SjE3WGF0dWQtWko2M3ZXQ0xQWXVfTFZBTmRnNVFGM3ZBZ2d2M0IzcGJMajlqXzVWeUI3MXFSbV9qaXZSeVh3NVNlbVYxOE0yQlR3TmlYRXFIUVY0T2hoMDhUU1czSnJhVXltS1lPTmlPMlV2Mk1jZElxZEZtQ3FhQy1lUlJBZU9pMlZDckpKZXdJbjFETWpfak1sYUJxSmpGdW1HVFZWWDhwdzNHYlJDOS1nSTFfU0JrS0dCYmtvWkdUMGt0aU5QTjdIMVk0WEtGeURZTC1NTnhSSUVlTGItRWdsb2oyby05czNpZWxuRjBzbnl6d2tBaS01cnczT2FKX1hENDZseDlGRzVjSEkxSTVZNkhqS2NqVU9EbFJmMVZXZE11YzhhMGU2RFNJRGQ4QUZVTnlhREZfRnllb3lLQQ?oc=5",
       "summary": "",
@@ -37309,16 +37378,6 @@
       "source": "MTV Lebanon",
       "city_id": "errachidia",
       "topic": "sports",
-      "lang": "ar"
-    },
-    {
-      "title": "مطالب بتشديد الرقابة على سوق المحروقات بالمغرب وسط مخاوف من منافسة غير مشروعة تهدد شركات التوزيع",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE8tdWd2bjBfVGxSV1Y3UDRPTVhrR3RPV0RqdVR6LUlxNWFVYTI2T0lnYzZ1a3NfbGdUQnlocjZrV0U?oc=5",
-      "summary": "",
-      "published_at": "2026-12-12T18:13:13Z",
-      "source": "طنجة بوست",
-      "city_id": "tangier",
-      "topic": "general",
       "lang": "ar"
     },
     {
@@ -40231,36 +40290,6 @@
       "source": "lematinsports",
       "city_id": "meknes",
       "topic": "sports",
-      "lang": "ar"
-    },
-    {
-      "title": "توغل إسرائيلي في ريف القنيطرة وآخر في قرية عابدين غربي درعا",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9DY3FyX1QtZTFnNE1lOVVRUjlhZDhoMTBTZl9KWFNGRUcyVklscjB6eG0wVV9MM0NEeDl1VTN3WWZ4aEE4VkFwVUhrZTY?oc=5",
-      "summary": "",
-      "published_at": "2026-12-11T17:11:47Z",
-      "source": "Ronahi TV",
-      "city_id": "kenitra",
-      "topic": "general",
-      "lang": "ar"
-    },
-    {
-      "title": "الداخلة.. سوق السمك يفتح أبوابه بعد إعادة التأهيل",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPcUtKamlzZ04xMHk5WDZWR2ZlTldSWkFITFozMmsteHJDdEptc0MtZWFzUmZYVVM1X1NGVFhZVFNtdVRFbjE0UXpWRTlYdmZLZnNuSnNMN3o3QjA3Y2xDYnlRMEJmWWx4QUxuZU15N3J3c3RhWG9wd3o3a04yb0VKVF94YTNRR0FBU21QUmQ4Z3lmSXVlUXRQRkVGekNoOXJoRjBqQmRBUkdvZ3RiZkxzX3F6azlJTTc3X2t5MVNtblY2dmFNRTJrOXNPY1BycFdBLVZsSnZxUXZiczVqTG1CbFRnXzRfczRGUV81S0R5OGtfZW15YnZJcjk3Q2ZWalNGcVpJSGgyWm5QQnp0YzJuRjJtTC0tVHFucktoRC1XSzh0QXAxM1dBQVBLbWk0WUlPMkRMX3A3bV9mdEJ2bHlYZ3ZiZTdYQU02WWc?oc=5",
-      "summary": "",
-      "published_at": "2026-12-11T17:06:44Z",
-      "source": "كيفاش",
-      "city_id": "dakhla",
-      "topic": "general",
-      "lang": "ar"
-    },
-    {
-      "title": "الخارجية السورية: ندين التوغلات الإسرائيلية بريفي القنيطرة ودرعا واعتقال 3 مواطنين ونطالب بالإفراج عنهم",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5RnFvVFB2Y3BfMlZSV3JvRG9BWGkyVldZcXotelp0Qm81STVjQkxoRkloWHgtMnkwYVYwdWdEWjFlUGhhWG9TR3k5TQ?oc=5",
-      "summary": "",
-      "published_at": "2026-12-11T17:04:28Z",
-      "source": "VDL NEWS",
-      "city_id": "kenitra",
-      "topic": "justice",
       "lang": "ar"
     }
   ]
